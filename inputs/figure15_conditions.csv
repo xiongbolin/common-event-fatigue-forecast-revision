@@ -1,0 +1,96 @@
+family,group,component,pct_of_separate_mae
+NASA 7079,Aluminium,refresh_direct,3.0063484686
+D-8224,Aluminium,refresh_direct,0
+Virkler,Aluminium,refresh_direct,0.016231884481
+Langley +6 mm,Aluminium,refresh_direct,0.514047945199
+Langley +12 mm,Aluminium,refresh_direct,0
+NASA 7079,Aluminium,refresh_later,0
+D-8224,Aluminium,refresh_later,0
+Virkler,Aluminium,refresh_later,0
+Langley +6 mm,Aluminium,refresh_later,0
+Langley +12 mm,Aluminium,refresh_later,0
+NASA 7079,Aluminium,joint_direct,27.5099096466
+D-8224,Aluminium,joint_direct,0
+Virkler,Aluminium,joint_direct,0.640452518249
+Langley +6 mm,Aluminium,joint_direct,0
+Langley +12 mm,Aluminium,joint_direct,0
+NASA 7079,Aluminium,joint_later,0.353215828468
+D-8224,Aluminium,joint_later,0
+Virkler,Aluminium,joint_later,-2.91600381535
+Langley +6 mm,Aluminium,joint_later,0
+Langley +12 mm,Aluminium,joint_later,0
+NASA 7079,Aluminium,benefit,30.8694739437
+D-8224,Aluminium,benefit,0
+Virkler,Aluminium,benefit,-2.25931941262
+Langley +6 mm,Aluminium,benefit,0.514047945199
+Langley +12 mm,Aluminium,benefit,0
+A572,Steel,refresh_direct,22.2071683159
+Welded A572,Steel,refresh_direct,0.353666723769
+S460,Steel,refresh_direct,2.18233070536
+Oklahoma MT,Steel,refresh_direct,0.247285234075
+A572,Steel,refresh_later,-3.37308356694
+Welded A572,Steel,refresh_later,-0.103844533321
+S460,Steel,refresh_later,0
+Oklahoma MT,Steel,refresh_later,0
+A572,Steel,joint_direct,-1.49582797999
+Welded A572,Steel,joint_direct,-3.14176118298e-15
+S460,Steel,joint_direct,11.5719063426
+Oklahoma MT,Steel,joint_direct,0.199479230875
+A572,Steel,joint_later,-0.0597272164822
+Welded A572,Steel,joint_later,6.28352236596e-15
+S460,Steel,joint_later,-1.28512838876
+Oklahoma MT,Steel,joint_later,0
+A572,Steel,benefit,17.2785295525
+Welded A572,Steel,benefit,0.249822190448
+S460,Steel,benefit,12.4691086592
+Oklahoma MT,Steel,benefit,0.44676446495
+Delft CA,Loading,refresh_direct,0
+Delft OL,Loading,refresh_direct,4.25099885383
+Delft CA,Loading,refresh_later,0
+Delft OL,Loading,refresh_later,0
+Delft CA,Loading,joint_direct,0
+Delft OL,Loading,joint_direct,3.55613860627
+Delft CA,Loading,joint_later,0
+Delft OL,Loading,joint_later,0
+Delft CA,Loading,benefit,0
+Delft OL,Loading,benefit,7.8071374601
+FM94,Adhesive,refresh_direct,-18.1150254709
+FM94 80C,Adhesive,refresh_direct,7.71227003136
+FM94 B/C,Adhesive,refresh_direct,8.24609029865
+FM94 series D/E,Adhesive,refresh_direct,2.9287725932
+FM94,Adhesive,refresh_later,0
+FM94 80C,Adhesive,refresh_later,0
+FM94 B/C,Adhesive,refresh_later,-2.8557513505
+FM94 series D/E,Adhesive,refresh_later,2.54334676779
+FM94,Adhesive,joint_direct,-2.38331507278
+FM94 80C,Adhesive,joint_direct,-5.37789173524
+FM94 B/C,Adhesive,joint_direct,0
+FM94 series D/E,Adhesive,joint_direct,-2.22840125055
+FM94,Adhesive,joint_later,-0.879244333986
+FM94 80C,Adhesive,joint_later,-0.339694362822
+FM94 B/C,Adhesive,joint_later,0
+FM94 series D/E,Adhesive,joint_later,-1.16458744483
+FM94,Adhesive,benefit,-21.3775848777
+FM94 80C,Adhesive,benefit,1.99468393329
+FM94 B/C,Adhesive,benefit,5.39033894815
+FM94 series D/E,Adhesive,benefit,2.07913066561
+Block DCB,Delamination,refresh_direct,0
+Block starts,Delamination,refresh_direct,6.52883126986
+Block DCB,Delamination,refresh_later,0
+Block starts,Delamination,refresh_later,-0.458721240096
+Block DCB,Delamination,joint_direct,0
+Block starts,Delamination,joint_direct,8.23658065651
+Block DCB,Delamination,joint_later,0
+Block starts,Delamination,joint_later,-0.0892256475086
+Block DCB,Delamination,benefit,0
+Block starts,Delamination,benefit,14.2174650388
+Zhang,Other records,refresh_direct,6.96337707223
+Lu-Meeker,Other records,refresh_direct,0.133787562872
+Zhang,Other records,refresh_later,-0.125595143396
+Lu-Meeker,Other records,refresh_later,0
+Zhang,Other records,joint_direct,3.61146257804
+Lu-Meeker,Other records,joint_direct,0.122782830131
+Zhang,Other records,joint_later,-2.35578367664
+Lu-Meeker,Other records,joint_later,0
+Zhang,Other records,benefit,8.09346083025
+Lu-Meeker,Other records,benefit,0.256570393003

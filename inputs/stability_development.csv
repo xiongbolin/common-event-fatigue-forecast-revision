@@ -1,0 +1,61 @@
+family,mode,weight,error
+Delft CA,previous fresh,0,0.1670759853963
+Delft CA,previous fresh,0.25,0.1800221091524
+Delft CA,previous fresh,0.5,0.2067888161392
+Delft CA,previous fresh,0.75,0.2383662383101
+Delft CA,previous fresh,1,0.269943660481
+Delft CA,recursive,0,0.1670759853963
+Delft CA,recursive,0.25,0.1814329055204
+Delft CA,recursive,0.5,0.2210647936105
+Delft CA,recursive,0.75,0.3219474225021
+Delft CA,recursive,1,0.5929775791832
+Delft OL,previous fresh,0,0.1387431445796
+Delft OL,previous fresh,0.25,0.1481328434226
+Delft OL,previous fresh,0.5,0.1328326467859
+Delft OL,previous fresh,0.75,0.1249703196538
+Delft OL,previous fresh,1,0.15967594057
+Delft OL,recursive,0,0.1387431445796
+Delft OL,recursive,0.25,0.1400077521899
+Delft OL,recursive,0.5,0.1344047757535
+Delft OL,recursive,0.75,0.1042314417339
+Delft OL,recursive,1,0.04457129275334
+FM94,previous fresh,0,0.1800921606568
+FM94,previous fresh,0.25,0.1967687530596
+FM94,previous fresh,0.5,0.2092478094661
+FM94,previous fresh,0.75,0.279122127722
+FM94,previous fresh,1,0.3670269820069
+FM94,recursive,0,0.1800921606568
+FM94,recursive,0.25,0.200447766607
+FM94,recursive,0.5,0.2227903088602
+FM94,recursive,0.75,0.3418186970777
+FM94,recursive,1,0.542057774749
+Oklahoma MT,previous fresh,0,0.02236171590762
+Oklahoma MT,previous fresh,0.25,0.019281124157
+Oklahoma MT,previous fresh,0.5,0.02321865229418
+Oklahoma MT,previous fresh,0.75,0.02791296328638
+Oklahoma MT,previous fresh,1,0.03261009880125
+Oklahoma MT,recursive,0,0.02236171590762
+Oklahoma MT,recursive,0.25,0.0201373965821
+Oklahoma MT,recursive,0.5,0.02415322757039
+Oklahoma MT,recursive,0.75,0.03158021546661
+Oklahoma MT,recursive,1,0.04639601636707
+S460,previous fresh,0,0.0662950104206
+S460,previous fresh,0.25,0.07131974612602
+S460,previous fresh,0.5,0.07990767680379
+S460,previous fresh,0.75,0.09090012381542
+S460,previous fresh,1,0.1001544977993
+S460,recursive,0,0.0662950104206
+S460,recursive,0.25,0.07255407384974
+S460,recursive,0.5,0.08879634375514
+S460,recursive,0.75,0.1230630541096
+S460,recursive,1,0.1788020304907
+Virkler,previous fresh,0,0.08356632061983
+Virkler,previous fresh,0.25,0.09008284200702
+Virkler,previous fresh,0.5,0.113616358148
+Virkler,previous fresh,0.75,0.1393949512549
+Virkler,previous fresh,1,0.1653877581213
+Virkler,recursive,0,0.08356632061983
+Virkler,recursive,0.25,0.09095875087749
+Virkler,recursive,0.5,0.125693045939
+Virkler,recursive,0.75,0.2274777002925
+Virkler,recursive,1,0.4909428218793

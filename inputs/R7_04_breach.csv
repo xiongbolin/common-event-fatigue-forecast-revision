@@ -1,0 +1,26 @@
+row,k,fraction,over,n
+Block early,2,0,0,43
+Block early,3,0,0,42
+Block early,4,0,0,40
+Block early,5,0,0,40
+Block early,6,0.1478782088477,1,40
+CT early,2,0,0,6
+CT early,3,0,0,6
+CT early,4,0,0,6
+CT early,5,0.07212498702742,1,6
+CT early,6,0,0,3
+CT equal,2,0,0,6
+CT equal,3,0,0,6
+CT equal,4,0.09083691381767,1,6
+CT equal,5,0.283386049908,1,6
+CT equal,6,0,0,3
+CT late,2,0,0,6
+CT late,3,0,0,6
+CT late,4,0,0,6
+CT late,5,0.07346517741155,1,6
+CT late,6,0,0,3
+Remaining,2,2.387423592154e-13,0,1028
+Remaining,3,6.983620031471e-14,0,762
+Remaining,4,2.387423592154e-13,0,563
+Remaining,5,1.276483791962e-13,0,401
+Remaining,6,1.045396208934e-13,0,278

@@ -1,0 +1,21 @@
+{
+  "choice": {
+    "mode": "fixed",
+    "parameter": 0.5,
+    "gain": 0.5,
+    "power_index": 2
+  },
+  "selected": 61,
+  "development": [
+    "Virkler",
+    "Delft CA",
+    "Delft OL",
+    "S460",
+    "FM94",
+    "Oklahoma MT"
+  ],
+  "calibration_specimens_seen": false,
+  "code": "d0bb6229c282fb1e59ca6ed19c97d00e1f7e796f76ac9765c43d0203362e6b09",
+  "plan": "400950adce395295bea8215b8d91f38c1bc21d50792de58cd74e2a5404066579",
+  "scores": "2ad17d3e4c3a3721621271586e736078b33b743c025eb136f743159829428803"
+}

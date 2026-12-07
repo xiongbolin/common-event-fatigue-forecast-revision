@@ -1,0 +1,649 @@
+head,contrast,convention,stock,point,lower,upper,optional
+blend,S-J@0.25,exact-hit,1O,257.1387373660928,-257.1387373660928,257.1387373660928,False
+blend,S-J@0.25,exact-hit,1P,157.8449731678096,-157.8449731678096,157.8449731678096,False
+blend,S-J@0.25,exact-hit,1U,0,0,0,False
+blend,S-J@0.25,exact-hit,2O,-899.5834340368407,-1235.947641570616,1055.972121518716,False
+blend,S-J@0.25,exact-hit,2P,0,0,0,False
+blend,S-J@0.25,exact-hit,2U,0,0,0,False
+blend,S-J@0.25,exact-hit,5O,329.2126226484336,-349.9499825178694,349.9499825178694,False
+blend,S-J@0.25,exact-hit,5P,0,0,0,False
+blend,S-J@0.25,exact-hit,5U,0,0,0,False
+blend,S-J@0.25,exact-hit,6O,0,0,0,False
+blend,S-J@0.25,exact-hit,6P,326.5492294078567,66.32307573434373,326.5492294078567,False
+blend,S-J@0.25,exact-hit,6U,0,0,0,False
+blend,S-J@0.25,last-negative,1O,257.1387373660928,-257.1387373660928,257.1387373660928,False
+blend,S-J@0.25,last-negative,1P,157.8449731678096,-157.8449731678096,157.8449731678096,False
+blend,S-J@0.25,last-negative,1U,0,0,0,False
+blend,S-J@0.25,last-negative,2O,-899.5834340368407,-1235.947641570616,1055.972121518716,False
+blend,S-J@0.25,last-negative,2P,0,0,0,False
+blend,S-J@0.25,last-negative,2U,0,0,0,False
+blend,S-J@0.25,last-negative,5O,329.2126226484336,-349.9499825178694,349.9499825178694,False
+blend,S-J@0.25,last-negative,5P,0,0,0,False
+blend,S-J@0.25,last-negative,5U,0,0,0,False
+blend,S-J@0.25,last-negative,6O,0,0,0,False
+blend,S-J@0.25,last-negative,6P,326.5492294078567,66.32307573434373,326.5492294078567,False
+blend,S-J@0.25,last-negative,6U,0,0,0,False
+blend,S-J@0.5,exact-hit,1O,210.4244423528376,181.3403922847424,210.4244423528376,False
+blend,S-J@0.5,exact-hit,1P,42.51462376212172,-42.51462376212172,42.51462376212172,False
+blend,S-J@0.5,exact-hit,1U,-243.7975969431005,-243.7975969431005,-243.7975969431005,False
+blend,S-J@0.5,exact-hit,2O,810.2016223264145,121.3127334375264,2428.930559577493,False
+blend,S-J@0.5,exact-hit,2P,0,0,0,False
+blend,S-J@0.5,exact-hit,2U,0,0,0,False
+blend,S-J@0.5,exact-hit,5O,1162.545955981767,-1183.283315851203,1183.283315851203,False
+blend,S-J@0.5,exact-hit,5P,0,0,0,False
+blend,S-J@0.5,exact-hit,5U,0,0,0,False
+blend,S-J@0.5,exact-hit,6O,0,0,0,False
+blend,S-J@0.5,exact-hit,6P,0,0,0,False
+blend,S-J@0.5,exact-hit,6U,0,0,0,False
+blend,S-J@0.5,last-negative,1O,210.4244423528376,181.3403922847424,210.4244423528376,False
+blend,S-J@0.5,last-negative,1P,42.51462376212172,-42.51462376212172,42.51462376212172,False
+blend,S-J@0.5,last-negative,1U,-243.7975969431005,-291.3482643918993,-243.7975969431005,False
+blend,S-J@0.5,last-negative,2O,810.2016223264145,121.3127334375264,2428.930559577493,False
+blend,S-J@0.5,last-negative,2P,0,0,0,False
+blend,S-J@0.5,last-negative,2U,0,0,0,False
+blend,S-J@0.5,last-negative,5O,1162.545955981767,-1183.283315851203,1183.283315851203,False
+blend,S-J@0.5,last-negative,5P,0,0,0,False
+blend,S-J@0.5,last-negative,5U,0,0,0,False
+blend,S-J@0.5,last-negative,6O,0,0,0,False
+blend,S-J@0.5,last-negative,6P,0,0,0,False
+blend,S-J@0.5,last-negative,6U,0,0,0,False
+blend,S-J@1,exact-hit,1O,0,0,0,False
+blend,S-J@1,exact-hit,1P,0,0,0,False
+blend,S-J@1,exact-hit,1U,0,0,0,False
+blend,S-J@1,exact-hit,2O,65.88570903891438,38.82100627457779,65.88570903891438,False
+blend,S-J@1,exact-hit,2P,0,0,0,False
+blend,S-J@1,exact-hit,2U,2.767112145210073,-2.767112145210073,2.767112145210073,False
+blend,S-J@1,exact-hit,5O,1251.162140743178,-1271.899500612613,1271.899500612613,False
+blend,S-J@1,exact-hit,5P,0,0,0,False
+blend,S-J@1,exact-hit,5U,713.731481015504,713.731481015504,713.731481015504,False
+blend,S-J@1,exact-hit,6O,0,0,0,False
+blend,S-J@1,exact-hit,6P,0,0,0,False
+blend,S-J@1,exact-hit,6U,0,0,0,False
+blend,S-J@1,last-negative,1O,0,0,0,False
+blend,S-J@1,last-negative,1P,0,0,0,False
+blend,S-J@1,last-negative,1U,0,0,0,False
+blend,S-J@1,last-negative,2O,65.88570903891438,38.82100627457779,65.88570903891438,False
+blend,S-J@1,last-negative,2P,0,0,0,False
+blend,S-J@1,last-negative,2U,2.767112145210073,-2.767112145210073,2.767112145210073,False
+blend,S-J@1,last-negative,5O,1251.162140743178,-1271.899500612613,1271.899500612613,False
+blend,S-J@1,last-negative,5P,0,0,0,False
+blend,S-J@1,last-negative,5U,713.731481015504,713.731481015504,713.731481015504,False
+blend,S-J@1,last-negative,6O,0,0,0,False
+blend,S-J@1,last-negative,6P,0,0,0,False
+blend,S-J@1,last-negative,6U,0,0,0,False
+blend,S-J@2,exact-hit,1O,0,0,0,False
+blend,S-J@2,exact-hit,1P,0,0,0,False
+blend,S-J@2,exact-hit,1U,0,0,0,False
+blend,S-J@2,exact-hit,2O,0,0,0,False
+blend,S-J@2,exact-hit,2P,0,0,0,False
+blend,S-J@2,exact-hit,2U,0,0,0,False
+blend,S-J@2,exact-hit,5O,0,0,0,False
+blend,S-J@2,exact-hit,5P,0,0,0,False
+blend,S-J@2,exact-hit,5U,0,0,0,False
+blend,S-J@2,exact-hit,6O,0,0,0,False
+blend,S-J@2,exact-hit,6P,0,0,0,False
+blend,S-J@2,exact-hit,6U,0,0,0,False
+blend,S-J@2,last-negative,1O,0,0,0,False
+blend,S-J@2,last-negative,1P,0,0,0,False
+blend,S-J@2,last-negative,1U,0,0,0,False
+blend,S-J@2,last-negative,2O,0,0,0,False
+blend,S-J@2,last-negative,2P,0,0,0,False
+blend,S-J@2,last-negative,2U,0,0,0,False
+blend,S-J@2,last-negative,5O,0,0,0,False
+blend,S-J@2,last-negative,5P,0,0,0,False
+blend,S-J@2,last-negative,5U,0,0,0,False
+blend,S-J@2,last-negative,6O,0,0,0,False
+blend,S-J@2,last-negative,6P,0,0,0,False
+blend,S-J@2,last-negative,6U,0,0,0,False
+blend,V-J@0.25,exact-hit,1O,257.1387373660928,-257.1387373660928,257.1387373660928,False
+blend,V-J@0.25,exact-hit,1P,67.5489733128464,-67.5489733128464,67.5489733128464,False
+blend,V-J@0.25,exact-hit,1U,0,0,0,False
+blend,V-J@0.25,exact-hit,2O,-899.5834340368407,-1235.947641570616,1055.972121518716,False
+blend,V-J@0.25,exact-hit,2P,0,0,0,False
+blend,V-J@0.25,exact-hit,2U,0,0,0,False
+blend,V-J@0.25,exact-hit,5O,186.2185281153664,-206.9558879848022,206.9558879848022,False
+blend,V-J@0.25,exact-hit,5P,0,0,0,False
+blend,V-J@0.25,exact-hit,5U,0,0,0,False
+blend,V-J@0.25,exact-hit,6O,0,0,0,False
+blend,V-J@0.25,exact-hit,6P,326.5492294078567,66.32307573434373,326.5492294078567,False
+blend,V-J@0.25,exact-hit,6U,0,0,0,False
+blend,V-J@0.25,last-negative,1O,257.1387373660928,-257.1387373660928,257.1387373660928,False
+blend,V-J@0.25,last-negative,1P,67.5489733128464,-67.5489733128464,67.5489733128464,False
+blend,V-J@0.25,last-negative,1U,0,0,0,False
+blend,V-J@0.25,last-negative,2O,-899.5834340368407,-1235.947641570616,1055.972121518716,False
+blend,V-J@0.25,last-negative,2P,0,0,0,False
+blend,V-J@0.25,last-negative,2U,0,0,0,False
+blend,V-J@0.25,last-negative,5O,186.2185281153664,-206.9558879848022,206.9558879848022,False
+blend,V-J@0.25,last-negative,5P,0,0,0,False
+blend,V-J@0.25,last-negative,5U,0,0,0,False
+blend,V-J@0.25,last-negative,6O,0,0,0,False
+blend,V-J@0.25,last-negative,6P,326.5492294078567,66.32307573434373,326.5492294078567,False
+blend,V-J@0.25,last-negative,6U,0,0,0,False
+blend,V-J@0.5,exact-hit,1O,210.4244423528376,181.3403922847424,210.4244423528376,False
+blend,V-J@0.5,exact-hit,1P,42.51462376212172,-42.51462376212172,42.51462376212172,False
+blend,V-J@0.5,exact-hit,1U,-243.7975969431005,-243.7975969431005,-243.7975969431005,False
+blend,V-J@0.5,exact-hit,2O,810.2016223264145,121.3127334375264,2428.930559577493,False
+blend,V-J@0.5,exact-hit,2P,0,0,0,False
+blend,V-J@0.5,exact-hit,2U,0,0,0,False
+blend,V-J@0.5,exact-hit,5O,1019.5518614487,-1040.289221318136,1040.289221318136,False
+blend,V-J@0.5,exact-hit,5P,0,0,0,False
+blend,V-J@0.5,exact-hit,5U,0,0,0,False
+blend,V-J@0.5,exact-hit,6O,0,0,0,False
+blend,V-J@0.5,exact-hit,6P,0,0,0,False
+blend,V-J@0.5,exact-hit,6U,0,0,0,False
+blend,V-J@0.5,last-negative,1O,210.4244423528376,181.3403922847424,210.4244423528376,False
+blend,V-J@0.5,last-negative,1P,42.51462376212172,-42.51462376212172,42.51462376212172,False
+blend,V-J@0.5,last-negative,1U,-243.7975969431005,-291.3482643918993,-243.7975969431005,False
+blend,V-J@0.5,last-negative,2O,810.2016223264145,121.3127334375264,2428.930559577493,False
+blend,V-J@0.5,last-negative,2P,0,0,0,False
+blend,V-J@0.5,last-negative,2U,0,0,0,False
+blend,V-J@0.5,last-negative,5O,1019.5518614487,-1040.289221318136,1040.289221318136,False
+blend,V-J@0.5,last-negative,5P,0,0,0,False
+blend,V-J@0.5,last-negative,5U,0,0,0,False
+blend,V-J@0.5,last-negative,6O,0,0,0,False
+blend,V-J@0.5,last-negative,6P,0,0,0,False
+blend,V-J@0.5,last-negative,6U,0,0,0,False
+blend,V-J@1,exact-hit,1O,0,0,0,False
+blend,V-J@1,exact-hit,1P,0,0,0,False
+blend,V-J@1,exact-hit,1U,0,0,0,False
+blend,V-J@1,exact-hit,2O,65.88570903891438,38.82100627457779,65.88570903891438,False
+blend,V-J@1,exact-hit,2P,0,0,0,False
+blend,V-J@1,exact-hit,2U,2.767112145210073,-2.767112145210073,2.767112145210073,False
+blend,V-J@1,exact-hit,5O,1108.16804621011,-1128.905406079546,1128.905406079546,False
+blend,V-J@1,exact-hit,5P,0,0,0,False
+blend,V-J@1,exact-hit,5U,713.731481015504,713.731481015504,713.731481015504,False
+blend,V-J@1,exact-hit,6O,0,0,0,False
+blend,V-J@1,exact-hit,6P,0,0,0,False
+blend,V-J@1,exact-hit,6U,0,0,0,False
+blend,V-J@1,last-negative,1O,0,0,0,False
+blend,V-J@1,last-negative,1P,0,0,0,False
+blend,V-J@1,last-negative,1U,0,0,0,False
+blend,V-J@1,last-negative,2O,65.88570903891438,38.82100627457779,65.88570903891438,False
+blend,V-J@1,last-negative,2P,0,0,0,False
+blend,V-J@1,last-negative,2U,2.767112145210073,-2.767112145210073,2.767112145210073,False
+blend,V-J@1,last-negative,5O,1108.16804621011,-1128.905406079546,1128.905406079546,False
+blend,V-J@1,last-negative,5P,0,0,0,False
+blend,V-J@1,last-negative,5U,713.731481015504,713.731481015504,713.731481015504,False
+blend,V-J@1,last-negative,6O,0,0,0,False
+blend,V-J@1,last-negative,6P,0,0,0,False
+blend,V-J@1,last-negative,6U,0,0,0,False
+blend,V-J@2,exact-hit,1O,0,0,0,False
+blend,V-J@2,exact-hit,1P,0,0,0,False
+blend,V-J@2,exact-hit,1U,0,0,0,False
+blend,V-J@2,exact-hit,2O,0,0,0,False
+blend,V-J@2,exact-hit,2P,0,0,0,False
+blend,V-J@2,exact-hit,2U,0,0,0,False
+blend,V-J@2,exact-hit,5O,0,0,0,False
+blend,V-J@2,exact-hit,5P,0,0,0,False
+blend,V-J@2,exact-hit,5U,0,0,0,False
+blend,V-J@2,exact-hit,6O,0,0,0,False
+blend,V-J@2,exact-hit,6P,0,0,0,False
+blend,V-J@2,exact-hit,6U,0,0,0,False
+blend,V-J@2,last-negative,1O,0,0,0,False
+blend,V-J@2,last-negative,1P,0,0,0,False
+blend,V-J@2,last-negative,1U,0,0,0,False
+blend,V-J@2,last-negative,2O,0,0,0,False
+blend,V-J@2,last-negative,2P,0,0,0,False
+blend,V-J@2,last-negative,2U,0,0,0,False
+blend,V-J@2,last-negative,5O,0,0,0,False
+blend,V-J@2,last-negative,5P,0,0,0,False
+blend,V-J@2,last-negative,5U,0,0,0,False
+blend,V-J@2,last-negative,6O,0,0,0,False
+blend,V-J@2,last-negative,6P,0,0,0,False
+blend,V-J@2,last-negative,6U,0,0,0,False
+blend,VJ@1 - VJ@0.25,exact-hit,1O,-257.1387373660928,-257.1387373660928,257.1387373660928,False
+blend,VJ@1 - VJ@0.25,exact-hit,1P,-67.5489733128464,-67.5489733128464,67.5489733128464,False
+blend,VJ@1 - VJ@0.25,exact-hit,1U,0,0,0,False
+blend,VJ@1 - VJ@0.25,exact-hit,2O,965.4691430757551,-1017.151115244139,1301.83335060953,False
+blend,VJ@1 - VJ@0.25,exact-hit,2P,0,0,0,False
+blend,VJ@1 - VJ@0.25,exact-hit,2U,2.767112145210073,-2.767112145210073,2.767112145210073,False
+blend,VJ@1 - VJ@0.25,exact-hit,5O,921.9495180947439,-921.9495180947439,921.9495180947439,False
+blend,VJ@1 - VJ@0.25,exact-hit,5P,0,0,0,False
+blend,VJ@1 - VJ@0.25,exact-hit,5U,713.731481015504,713.731481015504,713.731481015504,False
+blend,VJ@1 - VJ@0.25,exact-hit,6O,0,0,0,False
+blend,VJ@1 - VJ@0.25,exact-hit,6P,-326.5492294078567,-326.5492294078567,-66.32307573434373,False
+blend,VJ@1 - VJ@0.25,exact-hit,6U,0,0,0,False
+blend,VJ@1 - VJ@0.25,last-negative,1O,-257.1387373660928,-257.1387373660928,257.1387373660928,False
+blend,VJ@1 - VJ@0.25,last-negative,1P,-67.5489733128464,-67.5489733128464,67.5489733128464,False
+blend,VJ@1 - VJ@0.25,last-negative,1U,0,0,0,False
+blend,VJ@1 - VJ@0.25,last-negative,2O,965.4691430757551,-1017.151115244139,1301.83335060953,False
+blend,VJ@1 - VJ@0.25,last-negative,2P,0,0,0,False
+blend,VJ@1 - VJ@0.25,last-negative,2U,2.767112145210073,-2.767112145210073,2.767112145210073,False
+blend,VJ@1 - VJ@0.25,last-negative,5O,921.9495180947439,-921.9495180947439,921.9495180947439,False
+blend,VJ@1 - VJ@0.25,last-negative,5P,0,0,0,False
+blend,VJ@1 - VJ@0.25,last-negative,5U,713.731481015504,713.731481015504,713.731481015504,False
+blend,VJ@1 - VJ@0.25,last-negative,6O,0,0,0,False
+blend,VJ@1 - VJ@0.25,last-negative,6P,-326.5492294078567,-326.5492294078567,-66.32307573434373,False
+blend,VJ@1 - VJ@0.25,last-negative,6U,0,0,0,False
+full,S-J@0.25,exact-hit,1O,265.625,-265.625,265.625,False
+full,S-J@0.25,exact-hit,1P,343.6714401957,-343.6714401957,343.6714401957,False
+full,S-J@0.25,exact-hit,1U,0,0,0,False
+full,S-J@0.25,exact-hit,2O,-1677.659315857837,-2182.2056271585,307.4587235811657,False
+full,S-J@0.25,exact-hit,2P,0,0,0,False
+full,S-J@0.25,exact-hit,2U,0,0,0,False
+full,S-J@0.25,exact-hit,5O,108.5115710397531,-586.267570334725,443.2734758016577,False
+full,S-J@0.25,exact-hit,5P,0,0,0,False
+full,S-J@0.25,exact-hit,5U,0,0,0,False
+full,S-J@0.25,exact-hit,6O,0,0,0,False
+full,S-J@0.25,exact-hit,6P,250.6102487351736,-245.1388981604667,638.0112033026671,False
+full,S-J@0.25,exact-hit,6U,0,0,0,False
+full,S-J@0.25,last-negative,1O,265.625,-265.625,265.625,False
+full,S-J@0.25,last-negative,1P,343.6714401957,-343.6714401957,343.6714401957,False
+full,S-J@0.25,last-negative,1U,0,0,0,False
+full,S-J@0.25,last-negative,2O,-1677.659315857837,-2182.2056271585,307.4587235811657,False
+full,S-J@0.25,last-negative,2P,0,0,0,False
+full,S-J@0.25,last-negative,2U,0,0,0,False
+full,S-J@0.25,last-negative,5O,108.5115710397531,-586.267570334725,443.2734758016577,False
+full,S-J@0.25,last-negative,5P,0,0,0,False
+full,S-J@0.25,last-negative,5U,0,0,0,False
+full,S-J@0.25,last-negative,6O,0,0,0,False
+full,S-J@0.25,last-negative,6P,250.6102487351736,-245.1388981604667,638.0112033026671,False
+full,S-J@0.25,last-negative,6U,0,0,0,False
+full,S-J@0.5,exact-hit,1O,289.9613600415782,210.3073368376113,395.6297621970111,False
+full,S-J@0.5,exact-hit,1P,959.8194986339998,-959.8194986339998,959.8194986339998,False
+full,S-J@0.5,exact-hit,1U,-460.8689258295504,-460.8689258295504,-460.8689258295504,False
+full,S-J@0.5,exact-hit,2O,434.201580695358,-943.5761970824182,2194.082389927749,False
+full,S-J@0.5,exact-hit,2P,0,0,0,False
+full,S-J@0.5,exact-hit,2U,0,0,0,False
+full,S-J@0.5,exact-hit,5O,941.8449043730865,-1419.600903668058,1276.606809134991,False
+full,S-J@0.5,exact-hit,5P,0,0,0,False
+full,S-J@0.5,exact-hit,5U,0,0,0,False
+full,S-J@0.5,exact-hit,6O,0,0,0,False
+full,S-J@0.5,exact-hit,6P,573.1065290124945,-186.9985499670938,900.3294871613728,False
+full,S-J@0.5,exact-hit,6U,0,0,0,False
+full,S-J@0.5,last-negative,1O,289.9613600415782,210.3073368376113,395.6297621970111,False
+full,S-J@0.5,last-negative,1P,959.8194986339998,-959.8194986339998,959.8194986339998,False
+full,S-J@0.5,last-negative,1U,-460.8689258295504,-508.4195932783492,-460.8689258295504,False
+full,S-J@0.5,last-negative,2O,434.201580695358,-943.5761970824182,2194.082389927749,False
+full,S-J@0.5,last-negative,2P,0,0,0,False
+full,S-J@0.5,last-negative,2U,0,0,0,False
+full,S-J@0.5,last-negative,5O,941.8449043730865,-1419.600903668058,1276.606809134991,False
+full,S-J@0.5,last-negative,5P,0,0,0,False
+full,S-J@0.5,last-negative,5U,0,0,0,False
+full,S-J@0.5,last-negative,6O,0,0,0,False
+full,S-J@0.5,last-negative,6P,573.1065290124945,-186.9985499670938,900.3294871613728,False
+full,S-J@0.5,last-negative,6U,0,0,0,False
+full,S-J@1,exact-hit,1O,742.2621447353381,742.2621447353381,742.2621447353381,False
+full,S-J@1,exact-hit,1P,0,0,0,False
+full,S-J@1,exact-hit,1U,-211.6443677304997,-211.6443677304997,-211.6443677304997,False
+full,S-J@1,exact-hit,2O,1128.456660050831,-371.0706299762248,2150.226828108991,False
+full,S-J@1,exact-hit,2P,862.1266573692548,261.4541056196103,862.1266573692548,False
+full,S-J@1,exact-hit,2U,1973.303315594555,-1973.303315594555,1973.303315594555,False
+full,S-J@1,exact-hit,5O,3840.323873649128,-566.3504406563181,4175.085778411032,False
+full,S-J@1,exact-hit,5P,91.08770544715007,-91.08770544715007,91.08770544715007,False
+full,S-J@1,exact-hit,5U,1094.949402381308,1094.949402381308,1094.949402381308,False
+full,S-J@1,exact-hit,6O,46.61849910983316,-46.61849910983316,46.61849910983316,False
+full,S-J@1,exact-hit,6P,0,0,0,False
+full,S-J@1,exact-hit,6U,1521.071691992449,1521.071691992449,1521.071691992449,False
+full,S-J@1,last-negative,1O,742.2621447353381,742.2621447353381,742.2621447353381,False
+full,S-J@1,last-negative,1P,0,0,0,False
+full,S-J@1,last-negative,1U,-211.6443677304997,-211.6443677304997,-211.6443677304997,False
+full,S-J@1,last-negative,2O,1128.456660050831,-371.0706299762248,2150.226828108991,False
+full,S-J@1,last-negative,2P,862.1266573692548,261.4541056196103,862.1266573692548,False
+full,S-J@1,last-negative,2U,1973.303315594555,-1973.303315594555,1973.303315594555,False
+full,S-J@1,last-negative,5O,3840.323873649128,-566.3504406563181,4175.085778411032,False
+full,S-J@1,last-negative,5P,91.08770544715007,-91.08770544715007,91.08770544715007,False
+full,S-J@1,last-negative,5U,1094.949402381308,1094.949402381308,1094.949402381308,False
+full,S-J@1,last-negative,6O,46.61849910983316,-46.61849910983316,46.61849910983316,False
+full,S-J@1,last-negative,6P,0,0,0,False
+full,S-J@1,last-negative,6U,1521.071691992449,1521.071691992449,1521.071691992449,False
+full,S-J@2,exact-hit,1O,0,0,0,False
+full,S-J@2,exact-hit,1P,0,0,0,False
+full,S-J@2,exact-hit,1U,0,0,0,False
+full,S-J@2,exact-hit,2O,524.7586774113661,482.6503804649995,524.7586774113661,False
+full,S-J@2,exact-hit,2P,0,0,0,False
+full,S-J@2,exact-hit,2U,0,0,0,False
+full,S-J@2,exact-hit,5O,5941.844904373087,2927.744240599141,6276.606809134991,False
+full,S-J@2,exact-hit,5P,0,0,0,False
+full,S-J@2,exact-hit,5U,1210.826128562642,1210.826128562642,1210.826128562642,False
+full,S-J@2,exact-hit,6O,0,0,0,False
+full,S-J@2,exact-hit,6P,0,0,0,False
+full,S-J@2,exact-hit,6U,0,0,0,False
+full,S-J@2,last-negative,1O,0,0,0,False
+full,S-J@2,last-negative,1P,0,0,0,False
+full,S-J@2,last-negative,1U,0,0,0,False
+full,S-J@2,last-negative,2O,524.7586774113661,482.6503804649995,524.7586774113661,False
+full,S-J@2,last-negative,2P,0,0,0,False
+full,S-J@2,last-negative,2U,0,0,0,False
+full,S-J@2,last-negative,5O,5941.844904373087,2927.744240599141,6276.606809134991,False
+full,S-J@2,last-negative,5P,0,0,0,False
+full,S-J@2,last-negative,5U,1210.826128562642,1210.826128562642,1210.826128562642,False
+full,S-J@2,last-negative,6O,0,0,0,False
+full,S-J@2,last-negative,6P,0,0,0,False
+full,S-J@2,last-negative,6U,0,0,0,False
+full,V-J@0.25,exact-hit,1O,265.625,-265.625,265.625,False
+full,V-J@0.25,exact-hit,1P,72.83810686236666,-72.83810686236666,72.83810686236666,False
+full,V-J@0.25,exact-hit,1U,0,0,0,False
+full,V-J@0.25,exact-hit,2O,-1677.659315857837,-2182.2056271585,307.4587235811657,False
+full,V-J@0.25,exact-hit,2P,0,0,0,False
+full,V-J@0.25,exact-hit,2U,0,0,0,False
+full,V-J@0.25,exact-hit,5O,-34.48252349331415,-443.2734758016577,300.2793812685904,False
+full,V-J@0.25,exact-hit,5P,0,0,0,False
+full,V-J@0.25,exact-hit,5U,0,0,0,False
+full,V-J@0.25,exact-hit,6O,0,0,0,False
+full,V-J@0.25,exact-hit,6P,250.6102487351736,-245.1388981604667,638.0112033026671,False
+full,V-J@0.25,exact-hit,6U,0,0,0,False
+full,V-J@0.25,last-negative,1O,265.625,-265.625,265.625,False
+full,V-J@0.25,last-negative,1P,72.83810686236666,-72.83810686236666,72.83810686236666,False
+full,V-J@0.25,last-negative,1U,0,0,0,False
+full,V-J@0.25,last-negative,2O,-1677.659315857837,-2182.2056271585,307.4587235811657,False
+full,V-J@0.25,last-negative,2P,0,0,0,False
+full,V-J@0.25,last-negative,2U,0,0,0,False
+full,V-J@0.25,last-negative,5O,-34.48252349331415,-443.2734758016577,300.2793812685904,False
+full,V-J@0.25,last-negative,5P,0,0,0,False
+full,V-J@0.25,last-negative,5U,0,0,0,False
+full,V-J@0.25,last-negative,6O,0,0,0,False
+full,V-J@0.25,last-negative,6P,250.6102487351736,-245.1388981604667,638.0112033026671,False
+full,V-J@0.25,last-negative,6U,0,0,0,False
+full,V-J@0.5,exact-hit,1O,289.9613600415782,210.3073368376113,395.6297621970111,False
+full,V-J@0.5,exact-hit,1P,740.8405821208167,-740.8405821208167,740.8405821208167,False
+full,V-J@0.5,exact-hit,1U,-460.8689258295504,-460.8689258295504,-460.8689258295504,False
+full,V-J@0.5,exact-hit,2O,434.201580695358,-943.5761970824182,2194.082389927749,False
+full,V-J@0.5,exact-hit,2P,0,0,0,False
+full,V-J@0.5,exact-hit,2U,0,0,0,False
+full,V-J@0.5,exact-hit,5O,798.8508098400192,-1276.606809134991,1133.612714601924,False
+full,V-J@0.5,exact-hit,5P,0,0,0,False
+full,V-J@0.5,exact-hit,5U,0,0,0,False
+full,V-J@0.5,exact-hit,6O,0,0,0,False
+full,V-J@0.5,exact-hit,6P,573.1065290124945,-186.9985499670938,900.3294871613728,False
+full,V-J@0.5,exact-hit,6U,0,0,0,False
+full,V-J@0.5,last-negative,1O,289.9613600415782,210.3073368376113,395.6297621970111,False
+full,V-J@0.5,last-negative,1P,740.8405821208167,-740.8405821208167,740.8405821208167,False
+full,V-J@0.5,last-negative,1U,-460.8689258295504,-508.4195932783492,-460.8689258295504,False
+full,V-J@0.5,last-negative,2O,434.201580695358,-943.5761970824182,2194.082389927749,False
+full,V-J@0.5,last-negative,2P,0,0,0,False
+full,V-J@0.5,last-negative,2U,0,0,0,False
+full,V-J@0.5,last-negative,5O,798.8508098400192,-1276.606809134991,1133.612714601924,False
+full,V-J@0.5,last-negative,5P,0,0,0,False
+full,V-J@0.5,last-negative,5U,0,0,0,False
+full,V-J@0.5,last-negative,6O,0,0,0,False
+full,V-J@0.5,last-negative,6P,573.1065290124945,-186.9985499670938,900.3294871613728,False
+full,V-J@0.5,last-negative,6U,0,0,0,False
+full,V-J@1,exact-hit,1O,492.7105435398453,492.7105435398453,492.7105435398453,False
+full,V-J@1,exact-hit,1P,0,0,0,False
+full,V-J@1,exact-hit,1U,0,0,0,False
+full,V-J@1,exact-hit,2O,229.4541919693189,-581.1842091688492,1046.390900971915,False
+full,V-J@1,exact-hit,2P,862.1266573692548,261.4541056196103,862.1266573692548,False
+full,V-J@1,exact-hit,2U,1973.303315594555,-1973.303315594555,1973.303315594555,False
+full,V-J@1,exact-hit,5O,3697.32977911606,-709.3445351893855,4032.091683877965,False
+full,V-J@1,exact-hit,5P,91.08770544715007,-91.08770544715007,91.08770544715007,False
+full,V-J@1,exact-hit,5U,1094.949402381308,1094.949402381308,1094.949402381308,False
+full,V-J@1,exact-hit,6O,46.61849910983316,-46.61849910983316,46.61849910983316,False
+full,V-J@1,exact-hit,6P,0,0,0,False
+full,V-J@1,exact-hit,6U,1521.071691992449,1521.071691992449,1521.071691992449,False
+full,V-J@1,last-negative,1O,492.7105435398453,492.7105435398453,492.7105435398453,False
+full,V-J@1,last-negative,1P,0,0,0,False
+full,V-J@1,last-negative,1U,0,0,0,False
+full,V-J@1,last-negative,2O,229.4541919693189,-581.1842091688492,1046.390900971915,False
+full,V-J@1,last-negative,2P,862.1266573692548,261.4541056196103,862.1266573692548,False
+full,V-J@1,last-negative,2U,1973.303315594555,-1973.303315594555,1973.303315594555,False
+full,V-J@1,last-negative,5O,3697.32977911606,-709.3445351893855,4032.091683877965,False
+full,V-J@1,last-negative,5P,91.08770544715007,-91.08770544715007,91.08770544715007,False
+full,V-J@1,last-negative,5U,1094.949402381308,1094.949402381308,1094.949402381308,False
+full,V-J@1,last-negative,6O,46.61849910983316,-46.61849910983316,46.61849910983316,False
+full,V-J@1,last-negative,6P,0,0,0,False
+full,V-J@1,last-negative,6U,1521.071691992449,1521.071691992449,1521.071691992449,False
+full,V-J@2,exact-hit,1O,0,0,0,False
+full,V-J@2,exact-hit,1P,0,0,0,False
+full,V-J@2,exact-hit,1U,0,0,0,False
+full,V-J@2,exact-hit,2O,327.4957155653331,285.3874186189666,327.4957155653331,False
+full,V-J@2,exact-hit,2P,0,0,0,False
+full,V-J@2,exact-hit,2U,0,0,0,False
+full,V-J@2,exact-hit,5O,5798.85080984002,2784.750146066073,6133.612714601923,False
+full,V-J@2,exact-hit,5P,0,0,0,False
+full,V-J@2,exact-hit,5U,941.821871087217,941.821871087217,941.821871087217,False
+full,V-J@2,exact-hit,6O,0,0,0,False
+full,V-J@2,exact-hit,6P,0,0,0,False
+full,V-J@2,exact-hit,6U,0,0,0,False
+full,V-J@2,last-negative,1O,0,0,0,False
+full,V-J@2,last-negative,1P,0,0,0,False
+full,V-J@2,last-negative,1U,0,0,0,False
+full,V-J@2,last-negative,2O,327.4957155653331,285.3874186189666,327.4957155653331,False
+full,V-J@2,last-negative,2P,0,0,0,False
+full,V-J@2,last-negative,2U,0,0,0,False
+full,V-J@2,last-negative,5O,5798.85080984002,2784.750146066073,6133.612714601923,False
+full,V-J@2,last-negative,5P,0,0,0,False
+full,V-J@2,last-negative,5U,941.821871087217,941.821871087217,941.821871087217,False
+full,V-J@2,last-negative,6O,0,0,0,False
+full,V-J@2,last-negative,6P,0,0,0,False
+full,V-J@2,last-negative,6U,0,0,0,False
+full,VJ@1 - VJ@0.25,exact-hit,1O,227.0855435398453,227.0855435398453,758.3355435398453,False
+full,VJ@1 - VJ@0.25,exact-hit,1P,-72.83810686236666,-72.83810686236666,72.83810686236666,False
+full,VJ@1 - VJ@0.25,exact-hit,1U,0,0,0,False
+full,VJ@1 - VJ@0.25,exact-hit,2O,1907.113507827156,602.7527587445347,2257.907621757866,False
+full,VJ@1 - VJ@0.25,exact-hit,2P,862.1266573692548,261.4541056196103,862.1266573692548,False
+full,VJ@1 - VJ@0.25,exact-hit,2U,1973.303315594555,-1973.303315594555,1973.303315594555,False
+full,VJ@1 - VJ@0.25,exact-hit,5O,3731.812302609374,-266.0710593877278,3731.812302609374,False
+full,VJ@1 - VJ@0.25,exact-hit,5P,91.08770544715007,-91.08770544715007,91.08770544715007,False
+full,VJ@1 - VJ@0.25,exact-hit,5U,1094.949402381308,1094.949402381308,1094.949402381308,False
+full,VJ@1 - VJ@0.25,exact-hit,6O,46.61849910983316,-46.61849910983316,46.61849910983316,False
+full,VJ@1 - VJ@0.25,exact-hit,6P,-250.6102487351736,-638.0112033026671,245.1388981604667,False
+full,VJ@1 - VJ@0.25,exact-hit,6U,1521.071691992449,1521.071691992449,1521.071691992449,False
+full,VJ@1 - VJ@0.25,last-negative,1O,227.0855435398453,227.0855435398453,758.3355435398453,False
+full,VJ@1 - VJ@0.25,last-negative,1P,-72.83810686236666,-72.83810686236666,72.83810686236666,False
+full,VJ@1 - VJ@0.25,last-negative,1U,0,0,0,False
+full,VJ@1 - VJ@0.25,last-negative,2O,1907.113507827156,602.7527587445347,2257.907621757866,False
+full,VJ@1 - VJ@0.25,last-negative,2P,862.1266573692548,261.4541056196103,862.1266573692548,False
+full,VJ@1 - VJ@0.25,last-negative,2U,1973.303315594555,-1973.303315594555,1973.303315594555,False
+full,VJ@1 - VJ@0.25,last-negative,5O,3731.812302609374,-266.0710593877278,3731.812302609374,False
+full,VJ@1 - VJ@0.25,last-negative,5P,91.08770544715007,-91.08770544715007,91.08770544715007,False
+full,VJ@1 - VJ@0.25,last-negative,5U,1094.949402381308,1094.949402381308,1094.949402381308,False
+full,VJ@1 - VJ@0.25,last-negative,6O,46.61849910983316,-46.61849910983316,46.61849910983316,False
+full,VJ@1 - VJ@0.25,last-negative,6P,-250.6102487351736,-638.0112033026671,245.1388981604667,False
+full,VJ@1 - VJ@0.25,last-negative,6U,1521.071691992449,1521.071691992449,1521.071691992449,False
+residual,S-J@0.25,exact-hit,1O,201.4063509216239,-201.4063509216239,201.4063509216239,False
+residual,S-J@0.25,exact-hit,1P,341.2482995003484,-341.2482995003484,341.2482995003484,False
+residual,S-J@0.25,exact-hit,1U,0,0,0,False
+residual,S-J@0.25,exact-hit,2O,-1506.799836864707,-1843.164044398482,448.7557186908501,False
+residual,S-J@0.25,exact-hit,2P,0,0,0,False
+residual,S-J@0.25,exact-hit,2U,0,0,0,False
+residual,S-J@0.25,exact-hit,5O,175.6517842731664,-175.6517842731664,175.6517842731664,False
+residual,S-J@0.25,exact-hit,5P,0,0,0,False
+residual,S-J@0.25,exact-hit,5U,0,0,0,False
+residual,S-J@0.25,exact-hit,6O,0,0,0,False
+residual,S-J@0.25,exact-hit,6P,423.5502669695784,-30.67796182737802,423.5502669695784,False
+residual,S-J@0.25,exact-hit,6U,0,0,0,False
+residual,S-J@0.25,last-negative,1O,201.4063509216239,-201.4063509216239,201.4063509216239,False
+residual,S-J@0.25,last-negative,1P,341.2482995003484,-341.2482995003484,341.2482995003484,False
+residual,S-J@0.25,last-negative,1U,0,0,0,False
+residual,S-J@0.25,last-negative,2O,-1506.799836864707,-1843.164044398482,448.7557186908501,False
+residual,S-J@0.25,last-negative,2P,0,0,0,False
+residual,S-J@0.25,last-negative,2U,0,0,0,False
+residual,S-J@0.25,last-negative,5O,175.6517842731664,-175.6517842731664,175.6517842731664,False
+residual,S-J@0.25,last-negative,5P,0,0,0,False
+residual,S-J@0.25,last-negative,5U,0,0,0,False
+residual,S-J@0.25,last-negative,6O,0,0,0,False
+residual,S-J@0.25,last-negative,6P,423.5502669695784,-30.67796182737802,423.5502669695784,False
+residual,S-J@0.25,last-negative,6U,0,0,0,False
+residual,S-J@0.5,exact-hit,1O,326.7717480638039,247.1177248598369,388.1318029181693,False
+residual,S-J@0.5,exact-hit,1P,504.3768959831056,-504.3768959831056,504.3768959831056,False
+residual,S-J@0.5,exact-hit,1U,-360.4173677353007,-360.4173677353007,-360.4173677353007,False
+residual,S-J@0.5,exact-hit,2O,307.1888214377274,-381.7000674511607,1890.136631367755,False
+residual,S-J@0.5,exact-hit,2P,0,0,0,False
+residual,S-J@0.5,exact-hit,2U,0,0,0,False
+residual,S-J@0.5,exact-hit,5O,1001.017052073122,-1001.017052073122,1001.017052073122,False
+residual,S-J@0.5,exact-hit,5P,0,0,0,False
+residual,S-J@0.5,exact-hit,5U,0,0,0,False
+residual,S-J@0.5,exact-hit,6O,0,0,0,False
+residual,S-J@0.5,exact-hit,6P,334.1341807852722,-334.1341807852722,334.1341807852722,False
+residual,S-J@0.5,exact-hit,6U,0,0,0,False
+residual,S-J@0.5,last-negative,1O,326.7717480638039,247.1177248598369,388.1318029181693,False
+residual,S-J@0.5,last-negative,1P,504.3768959831056,-504.3768959831056,504.3768959831056,False
+residual,S-J@0.5,last-negative,1U,-360.4173677353007,-407.9680351840994,-360.4173677353007,False
+residual,S-J@0.5,last-negative,2O,307.1888214377274,-381.7000674511607,1890.136631367755,False
+residual,S-J@0.5,last-negative,2P,0,0,0,False
+residual,S-J@0.5,last-negative,2U,0,0,0,False
+residual,S-J@0.5,last-negative,5O,1001.017052073122,-1001.017052073122,1001.017052073122,False
+residual,S-J@0.5,last-negative,5P,0,0,0,False
+residual,S-J@0.5,last-negative,5U,0,0,0,False
+residual,S-J@0.5,last-negative,6O,0,0,0,False
+residual,S-J@0.5,last-negative,6P,334.1341807852722,-334.1341807852722,334.1341807852722,False
+residual,S-J@0.5,last-negative,6U,0,0,0,False
+residual,S-J@1,exact-hit,1O,0,0,0,False
+residual,S-J@1,exact-hit,1P,0,0,0,False
+residual,S-J@1,exact-hit,1U,0,0,0,False
+residual,S-J@1,exact-hit,2O,-541.3846293990136,-642.5559102087112,-58.95203216634642,False
+residual,S-J@1,exact-hit,2P,0,0,0,False
+residual,S-J@1,exact-hit,2U,941.2447044945116,-941.2447044945116,941.2447044945116,False
+residual,S-J@1,exact-hit,5O,3624.431176099282,-805.0013780305757,3624.431176099282,False
+residual,S-J@1,exact-hit,5P,31.5403619910061,-31.5403619910061,31.5403619910061,False
+residual,S-J@1,exact-hit,5U,766.8919178385744,766.8919178385744,766.8919178385744,False
+residual,S-J@1,exact-hit,6O,5.703832816716992,-5.703832816716992,5.703832816716992,False
+residual,S-J@1,exact-hit,6P,0,0,0,False
+residual,S-J@1,exact-hit,6U,402.3727770629645,402.3727770629645,402.3727770629645,False
+residual,S-J@1,last-negative,1O,0,0,0,False
+residual,S-J@1,last-negative,1P,0,0,0,False
+residual,S-J@1,last-negative,1U,0,0,0,False
+residual,S-J@1,last-negative,2O,-541.3846293990136,-642.5559102087112,-58.95203216634642,False
+residual,S-J@1,last-negative,2P,0,0,0,False
+residual,S-J@1,last-negative,2U,941.2447044945116,-941.2447044945116,941.2447044945116,False
+residual,S-J@1,last-negative,5O,3624.431176099282,-805.0013780305757,3624.431176099282,False
+residual,S-J@1,last-negative,5P,31.5403619910061,-31.5403619910061,31.5403619910061,False
+residual,S-J@1,last-negative,5U,766.8919178385744,766.8919178385744,766.8919178385744,False
+residual,S-J@1,last-negative,6O,5.703832816716992,-5.703832816716992,5.703832816716992,False
+residual,S-J@1,last-negative,6P,0,0,0,False
+residual,S-J@1,last-negative,6U,402.3727770629645,402.3727770629645,402.3727770629645,False
+residual,S-J@2,exact-hit,1O,0,0,0,False
+residual,S-J@2,exact-hit,1P,0,0,0,False
+residual,S-J@2,exact-hit,1U,0,0,0,False
+residual,S-J@2,exact-hit,2O,0,0,0,False
+residual,S-J@2,exact-hit,2P,0,0,0,False
+residual,S-J@2,exact-hit,2U,0,0,0,False
+residual,S-J@2,exact-hit,5O,4727.013119791128,2072.324159912083,4727.013119791128,False
+residual,S-J@2,exact-hit,5P,0,0,0,False
+residual,S-J@2,exact-hit,5U,0,0,0,False
+residual,S-J@2,exact-hit,6O,0,0,0,False
+residual,S-J@2,exact-hit,6P,0,0,0,False
+residual,S-J@2,exact-hit,6U,0,0,0,False
+residual,S-J@2,last-negative,1O,0,0,0,False
+residual,S-J@2,last-negative,1P,0,0,0,False
+residual,S-J@2,last-negative,1U,0,0,0,False
+residual,S-J@2,last-negative,2O,0,0,0,False
+residual,S-J@2,last-negative,2P,0,0,0,False
+residual,S-J@2,last-negative,2U,0,0,0,False
+residual,S-J@2,last-negative,5O,4727.013119791128,2072.324159912083,4727.013119791128,False
+residual,S-J@2,last-negative,5P,0,0,0,False
+residual,S-J@2,last-negative,5U,0,0,0,False
+residual,S-J@2,last-negative,6O,0,0,0,False
+residual,S-J@2,last-negative,6P,0,0,0,False
+residual,S-J@2,last-negative,6U,0,0,0,False
+residual,V-J@0.25,exact-hit,1O,201.4063509216239,-201.4063509216239,201.4063509216239,False
+residual,V-J@0.25,exact-hit,1P,70.41496616701504,-70.41496616701504,70.41496616701504,False
+residual,V-J@0.25,exact-hit,1U,0,0,0,False
+residual,V-J@0.25,exact-hit,2O,-1506.799836864707,-1843.164044398482,448.7557186908501,False
+residual,V-J@0.25,exact-hit,2P,0,0,0,False
+residual,V-J@0.25,exact-hit,2U,0,0,0,False
+residual,V-J@0.25,exact-hit,5O,32.65768974009916,-32.65768974009916,32.65768974009916,False
+residual,V-J@0.25,exact-hit,5P,0,0,0,False
+residual,V-J@0.25,exact-hit,5U,0,0,0,False
+residual,V-J@0.25,exact-hit,6O,0,0,0,False
+residual,V-J@0.25,exact-hit,6P,423.5502669695784,-30.67796182737802,423.5502669695784,False
+residual,V-J@0.25,exact-hit,6U,0,0,0,False
+residual,V-J@0.25,last-negative,1O,201.4063509216239,-201.4063509216239,201.4063509216239,False
+residual,V-J@0.25,last-negative,1P,70.41496616701504,-70.41496616701504,70.41496616701504,False
+residual,V-J@0.25,last-negative,1U,0,0,0,False
+residual,V-J@0.25,last-negative,2O,-1506.799836864707,-1843.164044398482,448.7557186908501,False
+residual,V-J@0.25,last-negative,2P,0,0,0,False
+residual,V-J@0.25,last-negative,2U,0,0,0,False
+residual,V-J@0.25,last-negative,5O,32.65768974009916,-32.65768974009916,32.65768974009916,False
+residual,V-J@0.25,last-negative,5P,0,0,0,False
+residual,V-J@0.25,last-negative,5U,0,0,0,False
+residual,V-J@0.25,last-negative,6O,0,0,0,False
+residual,V-J@0.25,last-negative,6P,423.5502669695784,-30.67796182737802,423.5502669695784,False
+residual,V-J@0.25,last-negative,6U,0,0,0,False
+residual,V-J@0.5,exact-hit,1O,326.7717480638039,247.1177248598369,388.1318029181693,False
+residual,V-J@0.5,exact-hit,1P,273.948542061964,-273.948542061964,273.948542061964,False
+residual,V-J@0.5,exact-hit,1U,-360.4173677353007,-360.4173677353007,-360.4173677353007,False
+residual,V-J@0.5,exact-hit,2O,307.1888214377274,-381.7000674511607,1890.136631367755,False
+residual,V-J@0.5,exact-hit,2P,0,0,0,False
+residual,V-J@0.5,exact-hit,2U,0,0,0,False
+residual,V-J@0.5,exact-hit,5O,858.0229575400548,-858.0229575400548,858.0229575400548,False
+residual,V-J@0.5,exact-hit,5P,0,0,0,False
+residual,V-J@0.5,exact-hit,5U,0,0,0,False
+residual,V-J@0.5,exact-hit,6O,0,0,0,False
+residual,V-J@0.5,exact-hit,6P,178.1109143866478,-178.1109143866478,178.1109143866478,False
+residual,V-J@0.5,exact-hit,6U,0,0,0,False
+residual,V-J@0.5,last-negative,1O,326.7717480638039,247.1177248598369,388.1318029181693,False
+residual,V-J@0.5,last-negative,1P,273.948542061964,-273.948542061964,273.948542061964,False
+residual,V-J@0.5,last-negative,1U,-360.4173677353007,-407.9680351840994,-360.4173677353007,False
+residual,V-J@0.5,last-negative,2O,307.1888214377274,-381.7000674511607,1890.136631367755,False
+residual,V-J@0.5,last-negative,2P,0,0,0,False
+residual,V-J@0.5,last-negative,2U,0,0,0,False
+residual,V-J@0.5,last-negative,5O,858.0229575400548,-858.0229575400548,858.0229575400548,False
+residual,V-J@0.5,last-negative,5P,0,0,0,False
+residual,V-J@0.5,last-negative,5U,0,0,0,False
+residual,V-J@0.5,last-negative,6O,0,0,0,False
+residual,V-J@0.5,last-negative,6P,178.1109143866478,-178.1109143866478,178.1109143866478,False
+residual,V-J@0.5,last-negative,6U,0,0,0,False
+residual,V-J@1,exact-hit,1O,0,0,0,False
+residual,V-J@1,exact-hit,1P,0,0,0,False
+residual,V-J@1,exact-hit,1U,0,0,0,False
+residual,V-J@1,exact-hit,2O,54.47546155352757,0.3198313916630771,59.01475154024471,False
+residual,V-J@1,exact-hit,2P,0,0,0,False
+residual,V-J@1,exact-hit,2U,941.2447044945116,-941.2447044945116,941.2447044945116,False
+residual,V-J@1,exact-hit,5O,3364.899627288833,-831.4580182862613,3364.899627288833,False
+residual,V-J@1,exact-hit,5P,31.5403619910061,-31.5403619910061,31.5403619910061,False
+residual,V-J@1,exact-hit,5U,766.8919178385744,766.8919178385744,766.8919178385744,False
+residual,V-J@1,exact-hit,6O,5.703832816716992,-5.703832816716992,5.703832816716992,False
+residual,V-J@1,exact-hit,6P,0,0,0,False
+residual,V-J@1,exact-hit,6U,352.6872662403395,352.6872662403395,352.6872662403395,False
+residual,V-J@1,last-negative,1O,0,0,0,False
+residual,V-J@1,last-negative,1P,0,0,0,False
+residual,V-J@1,last-negative,1U,0,0,0,False
+residual,V-J@1,last-negative,2O,54.47546155352757,0.3198313916630771,59.01475154024471,False
+residual,V-J@1,last-negative,2P,0,0,0,False
+residual,V-J@1,last-negative,2U,941.2447044945116,-941.2447044945116,941.2447044945116,False
+residual,V-J@1,last-negative,5O,3364.899627288833,-831.4580182862613,3364.899627288833,False
+residual,V-J@1,last-negative,5P,31.5403619910061,-31.5403619910061,31.5403619910061,False
+residual,V-J@1,last-negative,5U,766.8919178385744,766.8919178385744,766.8919178385744,False
+residual,V-J@1,last-negative,6O,5.703832816716992,-5.703832816716992,5.703832816716992,False
+residual,V-J@1,last-negative,6P,0,0,0,False
+residual,V-J@1,last-negative,6U,352.6872662403395,352.6872662403395,352.6872662403395,False
+residual,V-J@2,exact-hit,1O,0,0,0,False
+residual,V-J@2,exact-hit,1P,0,0,0,False
+residual,V-J@2,exact-hit,1U,0,0,0,False
+residual,V-J@2,exact-hit,2O,0,0,0,False
+residual,V-J@2,exact-hit,2P,0,0,0,False
+residual,V-J@2,exact-hit,2U,0,0,0,False
+residual,V-J@2,exact-hit,5O,4584.019025258061,1929.330065379016,4584.019025258061,False
+residual,V-J@2,exact-hit,5P,0,0,0,False
+residual,V-J@2,exact-hit,5U,0,0,0,False
+residual,V-J@2,exact-hit,6O,0,0,0,False
+residual,V-J@2,exact-hit,6P,0,0,0,False
+residual,V-J@2,exact-hit,6U,0,0,0,False
+residual,V-J@2,last-negative,1O,0,0,0,False
+residual,V-J@2,last-negative,1P,0,0,0,False
+residual,V-J@2,last-negative,1U,0,0,0,False
+residual,V-J@2,last-negative,2O,0,0,0,False
+residual,V-J@2,last-negative,2P,0,0,0,False
+residual,V-J@2,last-negative,2U,0,0,0,False
+residual,V-J@2,last-negative,5O,4584.019025258061,1929.330065379016,4584.019025258061,False
+residual,V-J@2,last-negative,5P,0,0,0,False
+residual,V-J@2,last-negative,5U,0,0,0,False
+residual,V-J@2,last-negative,6O,0,0,0,False
+residual,V-J@2,last-negative,6P,0,0,0,False
+residual,V-J@2,last-negative,6U,0,0,0,False
+residual,VJ@1 - VJ@0.25,exact-hit,1O,-201.4063509216239,-201.4063509216239,201.4063509216239,False
+residual,VJ@1 - VJ@0.25,exact-hit,1P,-70.41496616701504,-70.41496616701504,70.41496616701504,False
+residual,VJ@1 - VJ@0.25,exact-hit,1U,0,0,0,False
+residual,VJ@1 - VJ@0.25,exact-hit,2O,1561.275298418235,-448.435887299187,1902.178795938727,False
+residual,VJ@1 - VJ@0.25,exact-hit,2P,0,0,0,False
+residual,VJ@1 - VJ@0.25,exact-hit,2U,941.2447044945116,-941.2447044945116,941.2447044945116,False
+residual,VJ@1 - VJ@0.25,exact-hit,5O,3332.241937548734,-798.8003285461622,3332.241937548734,False
+residual,VJ@1 - VJ@0.25,exact-hit,5P,31.5403619910061,-31.5403619910061,31.5403619910061,False
+residual,VJ@1 - VJ@0.25,exact-hit,5U,766.8919178385744,766.8919178385744,766.8919178385744,False
+residual,VJ@1 - VJ@0.25,exact-hit,6O,5.703832816716992,-5.703832816716992,5.703832816716992,False
+residual,VJ@1 - VJ@0.25,exact-hit,6P,-423.5502669695784,-423.5502669695784,30.67796182737802,False
+residual,VJ@1 - VJ@0.25,exact-hit,6U,352.6872662403395,352.6872662403395,352.6872662403395,False
+residual,VJ@1 - VJ@0.25,last-negative,1O,-201.4063509216239,-201.4063509216239,201.4063509216239,False
+residual,VJ@1 - VJ@0.25,last-negative,1P,-70.41496616701504,-70.41496616701504,70.41496616701504,False
+residual,VJ@1 - VJ@0.25,last-negative,1U,0,0,0,False
+residual,VJ@1 - VJ@0.25,last-negative,2O,1561.275298418235,-448.435887299187,1902.178795938727,False
+residual,VJ@1 - VJ@0.25,last-negative,2P,0,0,0,False
+residual,VJ@1 - VJ@0.25,last-negative,2U,941.2447044945116,-941.2447044945116,941.2447044945116,False
+residual,VJ@1 - VJ@0.25,last-negative,5O,3332.241937548734,-798.8003285461622,3332.241937548734,False
+residual,VJ@1 - VJ@0.25,last-negative,5P,31.5403619910061,-31.5403619910061,31.5403619910061,False
+residual,VJ@1 - VJ@0.25,last-negative,5U,766.8919178385744,766.8919178385744,766.8919178385744,False
+residual,VJ@1 - VJ@0.25,last-negative,6O,5.703832816716992,-5.703832816716992,5.703832816716992,False
+residual,VJ@1 - VJ@0.25,last-negative,6P,-423.5502669695784,-423.5502669695784,30.67796182737802,False
+residual,VJ@1 - VJ@0.25,last-negative,6U,352.6872662403395,352.6872662403395,352.6872662403395,False

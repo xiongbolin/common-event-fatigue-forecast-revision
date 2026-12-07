@@ -1,0 +1,3319 @@
+family,unit,penalty,k,excess,fraction
+A572,MB_01,early twice,2,0.0,0.0
+A572,MB_01,early twice,3,0.0,0.0
+A572,MB_01,early twice,4,0.0,0.0
+A572,MB_01,early twice,5,0.0,0.0
+A572,MB_01,early twice,6,0.0,0.0
+A572,MB_01,equal,2,0.0,0.0
+A572,MB_01,equal,3,0.0,0.0
+A572,MB_01,equal,4,0.0,0.0
+A572,MB_01,equal,5,0.0,0.0
+A572,MB_01,equal,6,0.0,0.0
+A572,MB_01,late twice,2,0.0,0.0
+A572,MB_01,late twice,3,0.0,0.0
+A572,MB_01,late twice,4,0.0,0.0
+A572,MB_01,late twice,5,0.0,0.0
+A572,MB_01,late twice,6,0.0,0.0
+A572,MB_02,early twice,2,0.0,0.0
+A572,MB_02,early twice,3,0.0,0.0
+A572,MB_02,early twice,4,0.0,0.0
+A572,MB_02,early twice,5,0.0,0.0
+A572,MB_02,early twice,6,0.0,0.0
+A572,MB_02,equal,2,0.0,0.0
+A572,MB_02,equal,3,0.0,0.0
+A572,MB_02,equal,4,0.0,0.0
+A572,MB_02,equal,5,0.0,0.0
+A572,MB_02,equal,6,0.0,0.0
+A572,MB_02,late twice,2,0.0,0.0
+A572,MB_02,late twice,3,0.0,0.0
+A572,MB_02,late twice,4,0.0,0.0
+A572,MB_02,late twice,5,0.0,0.0
+A572,MB_02,late twice,6,0.0,0.0
+A572,MB_03,early twice,2,0.0,0.0
+A572,MB_03,early twice,3,0.0,0.0
+A572,MB_03,early twice,4,0.0,0.0
+A572,MB_03,early twice,5,0.0,0.0
+A572,MB_03,early twice,6,0.0,0.0
+A572,MB_03,equal,2,0.0,0.0
+A572,MB_03,equal,3,0.0,0.0
+A572,MB_03,equal,4,0.0,0.0
+A572,MB_03,equal,5,0.0,0.0
+A572,MB_03,equal,6,0.0,0.0
+A572,MB_03,late twice,2,0.0,0.0
+A572,MB_03,late twice,3,0.0,0.0
+A572,MB_03,late twice,4,0.0,0.0
+A572,MB_03,late twice,5,0.0,0.0
+A572,MB_03,late twice,6,0.0,0.0
+A572,MB_04,early twice,2,0.0,0.0
+A572,MB_04,early twice,3,0.0,0.0
+A572,MB_04,early twice,4,0.0,0.0
+A572,MB_04,early twice,5,0.0,0.0
+A572,MB_04,early twice,6,0.0,0.0
+A572,MB_04,equal,2,0.0,0.0
+A572,MB_04,equal,3,0.0,0.0
+A572,MB_04,equal,4,0.0,0.0
+A572,MB_04,equal,5,0.0,0.0
+A572,MB_04,equal,6,0.0,0.0
+A572,MB_04,late twice,2,0.0,0.0
+A572,MB_04,late twice,3,0.0,0.0
+A572,MB_04,late twice,4,0.0,0.0
+A572,MB_04,late twice,5,0.0,0.0
+A572,MB_04,late twice,6,0.0,0.0
+A572,MB_05,early twice,2,0.0,0.0
+A572,MB_05,early twice,3,0.0,0.0
+A572,MB_05,early twice,4,0.0,0.0
+A572,MB_05,early twice,5,0.0,0.0
+A572,MB_05,early twice,6,0.0,0.0
+A572,MB_05,equal,2,2.9103830456733704e-11,4.3286726343026257e-16
+A572,MB_05,equal,3,0.0,0.0
+A572,MB_05,equal,4,2.9103830456733704e-11,4.3286726343026257e-16
+A572,MB_05,equal,5,0.0,0.0
+A572,MB_05,equal,6,0.0,0.0
+A572,MB_05,late twice,2,2.9103830456733704e-11,4.3286726343026257e-16
+A572,MB_05,late twice,3,4.3655745685100555e-11,6.493008951453938e-16
+A572,MB_05,late twice,4,2.9103830456733704e-11,4.3286726343026257e-16
+A572,MB_05,late twice,5,0.0,0.0
+A572,MB_05,late twice,6,0.0,0.0
+A572,MB_06,early twice,2,0.0,0.0
+A572,MB_06,early twice,3,0.0,0.0
+A572,MB_06,early twice,4,0.0,0.0
+A572,MB_06,early twice,5,0.0,0.0
+A572,MB_06,early twice,6,0.0,0.0
+A572,MB_06,equal,2,0.0,0.0
+A572,MB_06,equal,3,0.0,0.0
+A572,MB_06,equal,4,0.0,0.0
+A572,MB_06,equal,5,0.0,0.0
+A572,MB_06,equal,6,0.0,0.0
+A572,MB_06,late twice,2,0.0,0.0
+A572,MB_06,late twice,3,0.0,0.0
+A572,MB_06,late twice,4,0.0,0.0
+A572,MB_06,late twice,5,0.0,0.0
+A572,MB_06,late twice,6,0.0,0.0
+A572,MB_07,early twice,2,0.0,0.0
+A572,MB_07,early twice,3,0.0,0.0
+A572,MB_07,early twice,4,0.0,0.0
+A572,MB_07,early twice,5,0.0,0.0
+A572,MB_07,early twice,6,0.0,0.0
+A572,MB_07,equal,2,0.0,0.0
+A572,MB_07,equal,3,0.0,0.0
+A572,MB_07,equal,4,0.0,0.0
+A572,MB_07,equal,5,0.0,0.0
+A572,MB_07,equal,6,0.0,0.0
+A572,MB_07,late twice,2,0.0,0.0
+A572,MB_07,late twice,3,7.275957614183426e-12,3.835103106780216e-16
+A572,MB_07,late twice,4,0.0,0.0
+A572,MB_07,late twice,5,0.0,0.0
+A572,MB_07,late twice,6,0.0,0.0
+A572,MB_08,early twice,2,0.0,0.0
+A572,MB_08,early twice,3,0.0,0.0
+A572,MB_08,early twice,4,0.0,0.0
+A572,MB_08,early twice,5,0.0,0.0
+A572,MB_08,early twice,6,0.0,0.0
+A572,MB_08,equal,2,7.275957614183426e-12,5.556711176251279e-16
+A572,MB_08,equal,3,0.0,0.0
+A572,MB_08,equal,4,0.0,0.0
+A572,MB_08,equal,5,0.0,0.0
+A572,MB_08,equal,6,0.0,0.0
+A572,MB_08,late twice,2,5.4569682106375694e-12,4.16753338218846e-16
+A572,MB_08,late twice,3,3.637978807091713e-12,2.7783555881256397e-16
+A572,MB_08,late twice,4,0.0,0.0
+A572,MB_08,late twice,5,1.0913936421275139e-11,8.33506676437692e-16
+A572,MB_08,late twice,6,0.0,0.0
+Block DCB,T11B05DEM01,early twice,2,0.0,0.0
+Block DCB,T11B05DEM01,early twice,3,0.0,0.0
+Block DCB,T11B05DEM01,early twice,4,0.0,0.0
+Block DCB,T11B05DEM01,early twice,5,0.0,0.0
+Block DCB,T11B05DEM01,early twice,6,0.0,0.0
+Block DCB,T11B05DEM01,equal,2,0.0,0.0
+Block DCB,T11B05DEM01,equal,3,0.0,0.0
+Block DCB,T11B05DEM01,equal,4,0.0,0.0
+Block DCB,T11B05DEM01,equal,5,0.0,0.0
+Block DCB,T11B05DEM01,equal,6,0.0,0.0
+Block DCB,T11B05DEM01,late twice,2,0.0,0.0
+Block DCB,T11B05DEM01,late twice,3,0.0,0.0
+Block DCB,T11B05DEM01,late twice,4,0.0,0.0
+Block DCB,T11B05DEM01,late twice,5,0.0,0.0
+Block DCB,T11B05DEM01,late twice,6,0.0,0.0
+Block DCB,T12B02DEM02,early twice,2,0.0,0.0
+Block DCB,T12B02DEM02,early twice,3,0.0,0.0
+Block DCB,T12B02DEM02,early twice,4,0.0,0.0
+Block DCB,T12B02DEM02,early twice,5,0.0,0.0
+Block DCB,T12B02DEM02,early twice,6,0.0,0.0
+Block DCB,T12B02DEM02,equal,2,0.0,0.0
+Block DCB,T12B02DEM02,equal,3,0.0,0.0
+Block DCB,T12B02DEM02,equal,4,0.0,0.0
+Block DCB,T12B02DEM02,equal,5,0.0,0.0
+Block DCB,T12B02DEM02,equal,6,0.0,0.0
+Block DCB,T12B02DEM02,late twice,2,0.0,0.0
+Block DCB,T12B02DEM02,late twice,3,0.0,0.0
+Block DCB,T12B02DEM02,late twice,4,0.0,0.0
+Block DCB,T12B02DEM02,late twice,5,0.0,0.0
+Block DCB,T12B02DEM02,late twice,6,0.0,0.0
+Block starts,T11B05DEM01,early twice,2,0.0,0.0
+Block starts,T11B05DEM01,early twice,3,0.0,0.0
+Block starts,T11B05DEM01,early twice,4,0.0,0.0
+Block starts,T11B05DEM01,early twice,5,0.0,0.0
+Block starts,T11B05DEM01,early twice,6,0.0,0.0
+Block starts,T11B05DEM01,equal,2,0.0,0.0
+Block starts,T11B05DEM01,equal,3,0.0,0.0
+Block starts,T11B05DEM01,equal,4,0.0,0.0
+Block starts,T11B05DEM01,equal,5,0.0,0.0
+Block starts,T11B05DEM01,equal,6,0.0,0.0
+Block starts,T11B05DEM01,late twice,2,0.0,0.0
+Block starts,T11B05DEM01,late twice,3,0.0,0.0
+Block starts,T11B05DEM01,late twice,4,0.0,0.0
+Block starts,T11B05DEM01,late twice,5,2.4229507289419416e-12,4.038251214903236e-14
+Block starts,T11B05DEM01,late twice,6,0.0,0.0
+Block starts,T11B05DEM01,early twice,2,0.0,0.0
+Block starts,T11B05DEM01,early twice,3,0.0,0.0
+Block starts,T11B05DEM01,early twice,4,0.0,0.0
+Block starts,T11B05DEM01,early twice,5,0.0,0.0
+Block starts,T11B05DEM01,early twice,6,0.0,0.0
+Block starts,T11B05DEM01,equal,2,0.0,0.0
+Block starts,T11B05DEM01,equal,3,0.0,0.0
+Block starts,T11B05DEM01,equal,4,0.0,0.0
+Block starts,T11B05DEM01,equal,5,0.0,0.0
+Block starts,T11B05DEM01,equal,6,0.0,0.0
+Block starts,T11B05DEM01,late twice,2,0.0,0.0
+Block starts,T11B05DEM01,late twice,3,9.663381206337363e-12,1.380483029476766e-14
+Block starts,T11B05DEM01,late twice,4,0.0,0.0
+Block starts,T11B05DEM01,late twice,5,0.0,0.0
+Block starts,T11B05DEM01,late twice,6,0.0,0.0
+Block starts,T11B05DEM01,early twice,2,0.0,0.0
+Block starts,T11B05DEM01,early twice,3,0.0,0.0
+Block starts,T11B05DEM01,early twice,4,0.0,0.0
+Block starts,T11B05DEM01,early twice,5,0.0,0.0
+Block starts,T11B05DEM01,early twice,6,171.53872226333874,0.1478782088477058
+Block starts,T11B05DEM01,equal,2,0.0,0.0
+Block starts,T11B05DEM01,equal,3,0.0,0.0
+Block starts,T11B05DEM01,equal,4,0.0,0.0
+Block starts,T11B05DEM01,equal,5,0.0,0.0
+Block starts,T11B05DEM01,equal,6,0.0,0.0
+Block starts,T11B05DEM01,late twice,2,0.0,0.0
+Block starts,T11B05DEM01,late twice,3,9.549694368615746e-12,8.232495145358403e-15
+Block starts,T11B05DEM01,late twice,4,0.0,0.0
+Block starts,T11B05DEM01,late twice,5,0.0,0.0
+Block starts,T11B05DEM01,late twice,6,0.0,0.0
+Block starts,T11B05DEM01,early twice,2,0.0,0.0
+Block starts,T11B05DEM01,early twice,3,0.0,0.0
+Block starts,T11B05DEM01,early twice,4,0.0,0.0
+Block starts,T11B05DEM01,early twice,5,0.0,0.0
+Block starts,T11B05DEM01,early twice,6,0.0,0.0
+Block starts,T11B05DEM01,equal,2,0.0,0.0
+Block starts,T11B05DEM01,equal,3,0.0,0.0
+Block starts,T11B05DEM01,equal,4,0.0,0.0
+Block starts,T11B05DEM01,equal,5,0.0,0.0
+Block starts,T11B05DEM01,equal,6,0.0,0.0
+Block starts,T11B05DEM01,late twice,2,9.663381206337363e-12,2.928297335253746e-14
+Block starts,T11B05DEM01,late twice,3,9.777068044058979e-12,2.9627478921390846e-14
+Block starts,T11B05DEM01,late twice,4,9.777068044058979e-12,2.9627478921390846e-14
+Block starts,T11B05DEM01,late twice,5,0.0,0.0
+Block starts,T11B05DEM01,late twice,6,0.0,0.0
+Block starts,T11B05DEM01,early twice,2,0.0,0.0
+Block starts,T11B05DEM01,early twice,3,0.0,0.0
+Block starts,T11B05DEM01,early twice,4,0.0,0.0
+Block starts,T11B05DEM01,early twice,5,0.0,0.0
+Block starts,T11B05DEM01,early twice,6,0.0,0.0
+Block starts,T11B05DEM01,equal,2,0.0,0.0
+Block starts,T11B05DEM01,equal,3,0.0,0.0
+Block starts,T11B05DEM01,equal,4,0.0,0.0
+Block starts,T11B05DEM01,equal,5,0.0,0.0
+Block starts,T11B05DEM01,equal,6,0.0,0.0
+Block starts,T11B05DEM01,late twice,2,0.0,0.0
+Block starts,T11B05DEM01,late twice,3,0.0,0.0
+Block starts,T11B05DEM01,late twice,4,0.0,0.0
+Block starts,T11B05DEM01,late twice,5,0.0,0.0
+Block starts,T11B05DEM01,late twice,6,0.0,0.0
+Block starts,T11B05DEM01,early twice,2,0.0,0.0
+Block starts,T11B05DEM01,early twice,3,0.0,0.0
+Block starts,T11B05DEM01,early twice,4,0.0,0.0
+Block starts,T11B05DEM01,early twice,5,0.0,0.0
+Block starts,T11B05DEM01,early twice,6,0.0,0.0
+Block starts,T11B05DEM01,equal,2,0.0,0.0
+Block starts,T11B05DEM01,equal,3,0.0,0.0
+Block starts,T11B05DEM01,equal,4,0.0,0.0
+Block starts,T11B05DEM01,equal,5,0.0,0.0
+Block starts,T11B05DEM01,equal,6,0.0,0.0
+Block starts,T11B05DEM01,late twice,2,0.0,0.0
+Block starts,T11B05DEM01,late twice,3,0.0,0.0
+Block starts,T11B05DEM01,late twice,4,0.0,0.0
+Block starts,T11B05DEM01,late twice,5,0.0,0.0
+Block starts,T11B05DEM01,late twice,6,0.0,0.0
+Block starts,T11B05DEM01,early twice,2,0.0,0.0
+Block starts,T11B05DEM01,early twice,3,0.0,0.0
+Block starts,T11B05DEM01,early twice,4,0.0,0.0
+Block starts,T11B05DEM01,early twice,5,0.0,0.0
+Block starts,T11B05DEM01,early twice,6,0.0,0.0
+Block starts,T11B05DEM01,equal,2,0.0,0.0
+Block starts,T11B05DEM01,equal,3,0.0,0.0
+Block starts,T11B05DEM01,equal,4,0.0,0.0
+Block starts,T11B05DEM01,equal,5,0.0,0.0
+Block starts,T11B05DEM01,equal,6,0.0,0.0
+Block starts,T11B05DEM01,late twice,2,0.0,0.0
+Block starts,T11B05DEM01,late twice,3,0.0,0.0
+Block starts,T11B05DEM01,late twice,4,9.663381206337363e-12,8.052817671947803e-14
+Block starts,T11B05DEM01,late twice,5,0.0,0.0
+Block starts,T11B05DEM01,late twice,6,0.0,0.0
+Block starts,T11B05DEM01,early twice,2,0.0,0.0
+Block starts,T11B05DEM01,early twice,3,0.0,0.0
+Block starts,T11B05DEM01,early twice,4,0.0,0.0
+Block starts,T11B05DEM01,early twice,5,0.0,0.0
+Block starts,T11B05DEM01,early twice,6,0.0,0.0
+Block starts,T11B05DEM01,equal,2,0.0,0.0
+Block starts,T11B05DEM01,equal,3,0.0,0.0
+Block starts,T11B05DEM01,equal,4,0.0,0.0
+Block starts,T11B05DEM01,equal,5,0.0,0.0
+Block starts,T11B05DEM01,equal,6,0.0,0.0
+Block starts,T11B05DEM01,late twice,2,0.0,0.0
+Block starts,T11B05DEM01,late twice,3,0.0,0.0
+Block starts,T11B05DEM01,late twice,4,0.0,0.0
+Block starts,T11B05DEM01,late twice,5,9.549694368615746e-12,9.455142939223512e-15
+Block starts,T11B05DEM01,late twice,6,0.0,0.0
+Block starts,T11B05DEM01,early twice,2,0.0,0.0
+Block starts,T11B05DEM01,early twice,3,0.0,0.0
+Block starts,T11B05DEM01,early twice,4,0.0,0.0
+Block starts,T11B05DEM01,early twice,5,0.0,0.0
+Block starts,T11B05DEM01,early twice,6,0.0,0.0
+Block starts,T11B05DEM01,equal,2,0.0,0.0
+Block starts,T11B05DEM01,equal,3,0.0,0.0
+Block starts,T11B05DEM01,equal,4,0.0,0.0
+Block starts,T11B05DEM01,equal,5,0.0,0.0
+Block starts,T11B05DEM01,equal,6,0.0,0.0
+Block starts,T11B05DEM01,late twice,2,0.0,0.0
+Block starts,T11B05DEM01,late twice,3,9.777068044058979e-12,6.9836200314707e-14
+Block starts,T11B05DEM01,late twice,4,0.0,0.0
+Block starts,T11B05DEM01,late twice,5,0.0,0.0
+Block starts,T11B05DEM01,late twice,6,0.0,0.0
+Block starts,T11B05DEM01,early twice,2,0.0,0.0
+Block starts,T11B05DEM01,early twice,3,0.0,0.0
+Block starts,T11B05DEM01,early twice,4,0.0,0.0
+Block starts,T11B05DEM01,early twice,5,0.0,0.0
+Block starts,T11B05DEM01,early twice,6,0.0,0.0
+Block starts,T11B05DEM01,equal,2,0.0,0.0
+Block starts,T11B05DEM01,equal,3,0.0,0.0
+Block starts,T11B05DEM01,equal,4,0.0,0.0
+Block starts,T11B05DEM01,equal,5,0.0,0.0
+Block starts,T11B05DEM01,equal,6,0.0,0.0
+Block starts,T11B05DEM01,late twice,2,0.0,0.0
+Block starts,T11B05DEM01,late twice,3,0.0,0.0
+Block starts,T11B05DEM01,late twice,4,9.777068044058979e-12,9.49229907190192e-15
+Block starts,T11B05DEM01,late twice,5,0.0,0.0
+Block starts,T11B05DEM01,late twice,6,0.0,0.0
+Block starts,T11B05DEM01,early twice,2,0.0,0.0
+Block starts,T11B05DEM01,early twice,3,0.0,0.0
+Block starts,T11B05DEM01,early twice,4,0.0,0.0
+Block starts,T11B05DEM01,early twice,5,0.0,0.0
+Block starts,T11B05DEM01,early twice,6,0.0,0.0
+Block starts,T11B05DEM01,equal,2,0.0,0.0
+Block starts,T11B05DEM01,equal,3,0.0,0.0
+Block starts,T11B05DEM01,equal,4,0.0,0.0
+Block starts,T11B05DEM01,equal,5,0.0,0.0
+Block starts,T11B05DEM01,equal,6,0.0,0.0
+Block starts,T11B05DEM01,late twice,2,9.549694368615746e-12,2.3874235921539367e-13
+Block starts,T11B05DEM01,late twice,3,0.0,0.0
+Block starts,T11B05DEM01,late twice,4,9.549694368615746e-12,2.3874235921539367e-13
+Block starts,T11B05DEM01,late twice,5,0.0,0.0
+Block starts,T11B05DEM01,late twice,6,0.0,0.0
+Block starts,T11B05DEM01,early twice,2,0.0,0.0
+Block starts,T11B05DEM01,early twice,3,0.0,0.0
+Block starts,T11B05DEM01,early twice,4,0.0,0.0
+Block starts,T11B05DEM01,early twice,5,0.0,0.0
+Block starts,T11B05DEM01,early twice,6,0.0,0.0
+Block starts,T11B05DEM01,equal,2,0.0,0.0
+Block starts,T11B05DEM01,equal,3,0.0,0.0
+Block starts,T11B05DEM01,equal,4,0.0,0.0
+Block starts,T11B05DEM01,equal,5,0.0,0.0
+Block starts,T11B05DEM01,equal,6,0.0,0.0
+Block starts,T11B05DEM01,late twice,2,0.0,0.0
+Block starts,T11B05DEM01,late twice,3,0.0,0.0
+Block starts,T11B05DEM01,late twice,4,2.3874235921539366e-12,9.947598300641402e-15
+Block starts,T11B05DEM01,late twice,5,0.0,0.0
+Block starts,T11B05DEM01,late twice,6,0.0,0.0
+Block starts,T11B05DEM01,early twice,2,0.0,0.0
+Block starts,T11B05DEM01,early twice,3,0.0,0.0
+Block starts,T11B05DEM01,early twice,4,0.0,0.0
+Block starts,T11B05DEM01,early twice,5,0.0,0.0
+Block starts,T11B05DEM01,early twice,6,0.0,0.0
+Block starts,T11B05DEM01,equal,2,0.0,0.0
+Block starts,T11B05DEM01,equal,3,0.0,0.0
+Block starts,T11B05DEM01,equal,4,0.0,0.0
+Block starts,T11B05DEM01,equal,5,0.0,0.0
+Block starts,T11B05DEM01,equal,6,0.0,0.0
+Block starts,T11B05DEM01,late twice,2,0.0,0.0
+Block starts,T11B05DEM01,late twice,3,0.0,0.0
+Block starts,T11B05DEM01,late twice,4,0.0,0.0
+Block starts,T11B05DEM01,late twice,5,0.0,0.0
+Block starts,T11B05DEM01,late twice,6,0.0,0.0
+Block starts,T11B05DEM01,early twice,2,0.0,0.0
+Block starts,T11B05DEM01,early twice,3,0.0,0.0
+Block starts,T11B05DEM01,early twice,4,0.0,0.0
+Block starts,T11B05DEM01,early twice,5,0.0,0.0
+Block starts,T11B05DEM01,early twice,6,0.0,0.0
+Block starts,T11B05DEM01,equal,2,0.0,0.0
+Block starts,T11B05DEM01,equal,3,0.0,0.0
+Block starts,T11B05DEM01,equal,4,0.0,0.0
+Block starts,T11B05DEM01,equal,5,0.0,0.0
+Block starts,T11B05DEM01,equal,6,0.0,0.0
+Block starts,T11B05DEM01,late twice,2,0.0,0.0
+Block starts,T11B05DEM01,late twice,3,0.0,0.0
+Block starts,T11B05DEM01,late twice,4,0.0,0.0
+Block starts,T11B05DEM01,late twice,5,0.0,0.0
+Block starts,T11B05DEM01,late twice,6,0.0,0.0
+Block starts,T11B05DEM01,early twice,2,0.0,0.0
+Block starts,T11B05DEM01,early twice,3,0.0,0.0
+Block starts,T11B05DEM01,early twice,4,0.0,0.0
+Block starts,T11B05DEM01,early twice,5,0.0,0.0
+Block starts,T11B05DEM01,early twice,6,0.0,0.0
+Block starts,T11B05DEM01,equal,2,0.0,0.0
+Block starts,T11B05DEM01,equal,3,0.0,0.0
+Block starts,T11B05DEM01,equal,4,0.0,0.0
+Block starts,T11B05DEM01,equal,5,0.0,0.0
+Block starts,T11B05DEM01,equal,6,0.0,0.0
+Block starts,T11B05DEM01,late twice,2,0.0,0.0
+Block starts,T11B05DEM01,late twice,3,0.0,0.0
+Block starts,T11B05DEM01,late twice,4,0.0,0.0
+Block starts,T11B05DEM01,late twice,5,0.0,0.0
+Block starts,T11B05DEM01,late twice,6,0.0,0.0
+Block starts,T11B05DEM01,early twice,2,0.0,0.0
+Block starts,T11B05DEM01,early twice,3,0.0,0.0
+Block starts,T11B05DEM01,early twice,4,0.0,0.0
+Block starts,T11B05DEM01,early twice,5,0.0,0.0
+Block starts,T11B05DEM01,early twice,6,0.0,0.0
+Block starts,T11B05DEM01,equal,2,0.0,0.0
+Block starts,T11B05DEM01,equal,3,0.0,0.0
+Block starts,T11B05DEM01,equal,4,0.0,0.0
+Block starts,T11B05DEM01,equal,5,0.0,0.0
+Block starts,T11B05DEM01,equal,6,0.0,0.0
+Block starts,T11B05DEM01,late twice,2,0.0,0.0
+Block starts,T11B05DEM01,late twice,3,0.0,0.0
+Block starts,T11B05DEM01,late twice,4,0.0,0.0
+Block starts,T11B05DEM01,late twice,5,9.777068044058979e-12,1.3036090725411971e-14
+Block starts,T11B05DEM01,late twice,6,0.0,0.0
+Block starts,T11B05DEM01,early twice,2,0.0,0.0
+Block starts,T11B05DEM01,early twice,3,0.0,0.0
+Block starts,T11B05DEM01,equal,2,0.0,0.0
+Block starts,T11B05DEM01,equal,3,0.0,0.0
+Block starts,T11B05DEM01,late twice,2,0.0,0.0
+Block starts,T11B05DEM01,late twice,3,9.663381206337363e-12,5.368545114631868e-14
+Block starts,T11B05DEM01,early twice,2,0.0,0.0
+Block starts,T11B05DEM01,equal,2,0.0,0.0
+Block starts,T11B05DEM01,late twice,2,0.0,0.0
+Block starts,T11B05DEM01,early twice,2,0.0,0.0
+Block starts,T11B05DEM01,early twice,3,0.0,0.0
+Block starts,T11B05DEM01,early twice,4,0.0,0.0
+Block starts,T11B05DEM01,early twice,5,0.0,0.0
+Block starts,T11B05DEM01,early twice,6,0.0,0.0
+Block starts,T11B05DEM01,equal,2,0.0,0.0
+Block starts,T11B05DEM01,equal,3,0.0,0.0
+Block starts,T11B05DEM01,equal,4,0.0,0.0
+Block starts,T11B05DEM01,equal,5,0.0,0.0
+Block starts,T11B05DEM01,equal,6,0.0,0.0
+Block starts,T11B05DEM01,late twice,2,0.0,0.0
+Block starts,T11B05DEM01,late twice,3,0.0,0.0
+Block starts,T11B05DEM01,late twice,4,0.0,0.0
+Block starts,T11B05DEM01,late twice,5,0.0,0.0
+Block starts,T11B05DEM01,late twice,6,0.0,0.0
+Block starts,T11B05DEM01,early twice,2,0.0,0.0
+Block starts,T11B05DEM01,early twice,3,0.0,0.0
+Block starts,T11B05DEM01,early twice,4,0.0,0.0
+Block starts,T11B05DEM01,early twice,5,0.0,0.0
+Block starts,T11B05DEM01,early twice,6,0.0,0.0
+Block starts,T11B05DEM01,equal,2,0.0,0.0
+Block starts,T11B05DEM01,equal,3,0.0,0.0
+Block starts,T11B05DEM01,equal,4,0.0,0.0
+Block starts,T11B05DEM01,equal,5,0.0,0.0
+Block starts,T11B05DEM01,equal,6,0.0,0.0
+Block starts,T11B05DEM01,late twice,2,0.0,0.0
+Block starts,T11B05DEM01,late twice,3,0.0,0.0
+Block starts,T11B05DEM01,late twice,4,4.831690603168681e-12,4.026408835973901e-14
+Block starts,T11B05DEM01,late twice,5,0.0,0.0
+Block starts,T11B05DEM01,late twice,6,0.0,0.0
+Block starts,T11B05DEM01,early twice,2,0.0,0.0
+Block starts,T11B05DEM01,early twice,3,0.0,0.0
+Block starts,T11B05DEM01,early twice,4,0.0,0.0
+Block starts,T11B05DEM01,early twice,5,0.0,0.0
+Block starts,T11B05DEM01,early twice,6,0.0,0.0
+Block starts,T11B05DEM01,equal,2,0.0,0.0
+Block starts,T11B05DEM01,equal,3,0.0,0.0
+Block starts,T11B05DEM01,equal,4,0.0,0.0
+Block starts,T11B05DEM01,equal,5,0.0,0.0
+Block starts,T11B05DEM01,equal,6,0.0,0.0
+Block starts,T11B05DEM01,late twice,2,0.0,0.0
+Block starts,T11B05DEM01,late twice,3,0.0,0.0
+Block starts,T11B05DEM01,late twice,4,0.0,0.0
+Block starts,T11B05DEM01,late twice,5,0.0,0.0
+Block starts,T11B05DEM01,late twice,6,4.774847184307873e-12,1.5402732852606044e-14
+Block starts,T11B05DEM01,early twice,2,0.0,0.0
+Block starts,T11B05DEM01,early twice,3,0.0,0.0
+Block starts,T11B05DEM01,early twice,4,0.0,0.0
+Block starts,T11B05DEM01,early twice,5,0.0,0.0
+Block starts,T11B05DEM01,early twice,6,0.0,0.0
+Block starts,T11B05DEM01,equal,2,0.0,0.0
+Block starts,T11B05DEM01,equal,3,0.0,0.0
+Block starts,T11B05DEM01,equal,4,0.0,0.0
+Block starts,T11B05DEM01,equal,5,0.0,0.0
+Block starts,T11B05DEM01,equal,6,0.0,0.0
+Block starts,T11B05DEM01,late twice,2,0.0,0.0
+Block starts,T11B05DEM01,late twice,3,0.0,0.0
+Block starts,T11B05DEM01,late twice,4,0.0,0.0
+Block starts,T11B05DEM01,late twice,5,0.0,0.0
+Block starts,T11B05DEM01,late twice,6,0.0,0.0
+Block starts,T11B05DEM01,early twice,2,0.0,0.0
+Block starts,T11B05DEM01,early twice,3,0.0,0.0
+Block starts,T11B05DEM01,early twice,4,0.0,0.0
+Block starts,T11B05DEM01,early twice,5,0.0,0.0
+Block starts,T11B05DEM01,early twice,6,0.0,0.0
+Block starts,T11B05DEM01,equal,2,0.0,0.0
+Block starts,T11B05DEM01,equal,3,0.0,0.0
+Block starts,T11B05DEM01,equal,4,0.0,0.0
+Block starts,T11B05DEM01,equal,5,0.0,0.0
+Block starts,T11B05DEM01,equal,6,0.0,0.0
+Block starts,T11B05DEM01,late twice,2,0.0,0.0
+Block starts,T11B05DEM01,late twice,3,0.0,0.0
+Block starts,T11B05DEM01,late twice,4,0.0,0.0
+Block starts,T11B05DEM01,late twice,5,0.0,0.0
+Block starts,T11B05DEM01,late twice,6,0.0,0.0
+Block starts,T11B05DEM01,early twice,2,0.0,0.0
+Block starts,T11B05DEM01,early twice,3,0.0,0.0
+Block starts,T11B05DEM01,early twice,4,0.0,0.0
+Block starts,T11B05DEM01,early twice,5,0.0,0.0
+Block starts,T11B05DEM01,early twice,6,0.0,0.0
+Block starts,T11B05DEM01,equal,2,0.0,0.0
+Block starts,T11B05DEM01,equal,3,0.0,0.0
+Block starts,T11B05DEM01,equal,4,0.0,0.0
+Block starts,T11B05DEM01,equal,5,0.0,0.0
+Block starts,T11B05DEM01,equal,6,0.0,0.0
+Block starts,T11B05DEM01,late twice,2,0.0,0.0
+Block starts,T11B05DEM01,late twice,3,0.0,0.0
+Block starts,T11B05DEM01,late twice,4,0.0,0.0
+Block starts,T11B05DEM01,late twice,5,0.0,0.0
+Block starts,T11B05DEM01,late twice,6,0.0,0.0
+Block starts,T11B05DEM01,early twice,2,0.0,0.0
+Block starts,T11B05DEM01,early twice,3,0.0,0.0
+Block starts,T11B05DEM01,early twice,4,0.0,0.0
+Block starts,T11B05DEM01,early twice,5,0.0,0.0
+Block starts,T11B05DEM01,early twice,6,0.0,0.0
+Block starts,T11B05DEM01,equal,2,0.0,0.0
+Block starts,T11B05DEM01,equal,3,0.0,0.0
+Block starts,T11B05DEM01,equal,4,0.0,0.0
+Block starts,T11B05DEM01,equal,5,0.0,0.0
+Block starts,T11B05DEM01,equal,6,0.0,0.0
+Block starts,T11B05DEM01,late twice,2,0.0,0.0
+Block starts,T11B05DEM01,late twice,3,0.0,0.0
+Block starts,T11B05DEM01,late twice,4,0.0,0.0
+Block starts,T11B05DEM01,late twice,5,0.0,0.0
+Block starts,T11B05DEM01,late twice,6,0.0,0.0
+Block starts,T12B02DEM02,early twice,2,0.0,0.0
+Block starts,T12B02DEM02,early twice,3,0.0,0.0
+Block starts,T12B02DEM02,early twice,4,0.0,0.0
+Block starts,T12B02DEM02,early twice,5,0.0,0.0
+Block starts,T12B02DEM02,early twice,6,0.0,0.0
+Block starts,T12B02DEM02,equal,2,0.0,0.0
+Block starts,T12B02DEM02,equal,3,0.0,0.0
+Block starts,T12B02DEM02,equal,4,0.0,0.0
+Block starts,T12B02DEM02,equal,5,0.0,0.0
+Block starts,T12B02DEM02,equal,6,0.0,0.0
+Block starts,T12B02DEM02,late twice,2,0.0,0.0
+Block starts,T12B02DEM02,late twice,3,0.0,0.0
+Block starts,T12B02DEM02,late twice,4,0.0,0.0
+Block starts,T12B02DEM02,late twice,5,2.4300561562995426e-12,2.4300561562995426e-14
+Block starts,T12B02DEM02,late twice,6,0.0,0.0
+Block starts,T12B02DEM02,early twice,2,0.0,0.0
+Block starts,T12B02DEM02,early twice,3,0.0,0.0
+Block starts,T12B02DEM02,early twice,4,0.0,0.0
+Block starts,T12B02DEM02,early twice,5,0.0,0.0
+Block starts,T12B02DEM02,early twice,6,0.0,0.0
+Block starts,T12B02DEM02,equal,2,0.0,0.0
+Block starts,T12B02DEM02,equal,3,0.0,0.0
+Block starts,T12B02DEM02,equal,4,0.0,0.0
+Block starts,T12B02DEM02,equal,5,0.0,0.0
+Block starts,T12B02DEM02,equal,6,0.0,0.0
+Block starts,T12B02DEM02,late twice,2,0.0,0.0
+Block starts,T12B02DEM02,late twice,3,9.663381206337363e-12,1.271497527149653e-14
+Block starts,T12B02DEM02,late twice,4,9.777068044058979e-12,1.2864563215867078e-14
+Block starts,T12B02DEM02,late twice,5,0.0,0.0
+Block starts,T12B02DEM02,late twice,6,0.0,0.0
+Block starts,T12B02DEM02,early twice,2,0.0,0.0
+Block starts,T12B02DEM02,early twice,3,0.0,0.0
+Block starts,T12B02DEM02,early twice,4,0.0,0.0
+Block starts,T12B02DEM02,early twice,5,0.0,0.0
+Block starts,T12B02DEM02,early twice,6,0.0,0.0
+Block starts,T12B02DEM02,equal,2,0.0,0.0
+Block starts,T12B02DEM02,equal,3,0.0,0.0
+Block starts,T12B02DEM02,equal,4,0.0,0.0
+Block starts,T12B02DEM02,equal,5,0.0,0.0
+Block starts,T12B02DEM02,equal,6,0.0,0.0
+Block starts,T12B02DEM02,late twice,2,0.0,0.0
+Block starts,T12B02DEM02,late twice,3,0.0,0.0
+Block starts,T12B02DEM02,late twice,4,0.0,0.0
+Block starts,T12B02DEM02,late twice,5,9.549694368615746e-12,7.126637588519213e-15
+Block starts,T12B02DEM02,late twice,6,0.0,0.0
+Block starts,T12B02DEM02,early twice,2,0.0,0.0
+Block starts,T12B02DEM02,early twice,3,0.0,0.0
+Block starts,T12B02DEM02,early twice,4,0.0,0.0
+Block starts,T12B02DEM02,early twice,5,0.0,0.0
+Block starts,T12B02DEM02,early twice,6,0.0,0.0
+Block starts,T12B02DEM02,equal,2,0.0,0.0
+Block starts,T12B02DEM02,equal,3,0.0,0.0
+Block starts,T12B02DEM02,equal,4,0.0,0.0
+Block starts,T12B02DEM02,equal,5,0.0,0.0
+Block starts,T12B02DEM02,equal,6,0.0,0.0
+Block starts,T12B02DEM02,late twice,2,9.72022462519817e-12,6.480149750132113e-14
+Block starts,T12B02DEM02,late twice,3,0.0,0.0
+Block starts,T12B02DEM02,late twice,4,0.0,0.0
+Block starts,T12B02DEM02,late twice,5,9.663381206337363e-12,6.442254137558242e-14
+Block starts,T12B02DEM02,late twice,6,9.72022462519817e-12,6.480149750132113e-14
+Block starts,T12B02DEM02,early twice,2,0.0,0.0
+Block starts,T12B02DEM02,early twice,3,0.0,0.0
+Block starts,T12B02DEM02,early twice,4,0.0,0.0
+Block starts,T12B02DEM02,early twice,5,0.0,0.0
+Block starts,T12B02DEM02,early twice,6,0.0,0.0
+Block starts,T12B02DEM02,equal,2,0.0,0.0
+Block starts,T12B02DEM02,equal,3,0.0,0.0
+Block starts,T12B02DEM02,equal,4,0.0,0.0
+Block starts,T12B02DEM02,equal,5,0.0,0.0
+Block starts,T12B02DEM02,equal,6,0.0,0.0
+Block starts,T12B02DEM02,late twice,2,0.0,0.0
+Block starts,T12B02DEM02,late twice,3,0.0,0.0
+Block starts,T12B02DEM02,late twice,4,0.0,0.0
+Block starts,T12B02DEM02,late twice,5,0.0,0.0
+Block starts,T12B02DEM02,late twice,6,0.0,0.0
+Block starts,T12B02DEM02,early twice,2,0.0,0.0
+Block starts,T12B02DEM02,early twice,3,0.0,0.0
+Block starts,T12B02DEM02,early twice,4,0.0,0.0
+Block starts,T12B02DEM02,early twice,5,0.0,0.0
+Block starts,T12B02DEM02,early twice,6,0.0,0.0
+Block starts,T12B02DEM02,equal,2,0.0,0.0
+Block starts,T12B02DEM02,equal,3,0.0,0.0
+Block starts,T12B02DEM02,equal,4,0.0,0.0
+Block starts,T12B02DEM02,equal,5,0.0,0.0
+Block starts,T12B02DEM02,equal,6,0.0,0.0
+Block starts,T12B02DEM02,late twice,2,0.0,0.0
+Block starts,T12B02DEM02,late twice,3,0.0,0.0
+Block starts,T12B02DEM02,late twice,4,0.0,0.0
+Block starts,T12B02DEM02,late twice,5,0.0,0.0
+Block starts,T12B02DEM02,late twice,6,0.0,0.0
+Block starts,T12B02DEM02,early twice,2,0.0,0.0
+Block starts,T12B02DEM02,early twice,3,0.0,0.0
+Block starts,T12B02DEM02,early twice,4,0.0,0.0
+Block starts,T12B02DEM02,early twice,5,0.0,0.0
+Block starts,T12B02DEM02,early twice,6,0.0,0.0
+Block starts,T12B02DEM02,equal,2,0.0,0.0
+Block starts,T12B02DEM02,equal,3,0.0,0.0
+Block starts,T12B02DEM02,equal,4,0.0,0.0
+Block starts,T12B02DEM02,equal,5,0.0,0.0
+Block starts,T12B02DEM02,equal,6,0.0,0.0
+Block starts,T12B02DEM02,late twice,2,0.0,0.0
+Block starts,T12B02DEM02,late twice,3,0.0,0.0
+Block starts,T12B02DEM02,late twice,4,0.0,0.0
+Block starts,T12B02DEM02,late twice,5,0.0,0.0
+Block starts,T12B02DEM02,late twice,6,0.0,0.0
+Block starts,T12B02DEM02,early twice,2,0.0,0.0
+Block starts,T12B02DEM02,early twice,3,0.0,0.0
+Block starts,T12B02DEM02,early twice,4,0.0,0.0
+Block starts,T12B02DEM02,early twice,5,0.0,0.0
+Block starts,T12B02DEM02,early twice,6,0.0,0.0
+Block starts,T12B02DEM02,equal,2,0.0,0.0
+Block starts,T12B02DEM02,equal,3,0.0,0.0
+Block starts,T12B02DEM02,equal,4,0.0,0.0
+Block starts,T12B02DEM02,equal,5,0.0,0.0
+Block starts,T12B02DEM02,equal,6,0.0,0.0
+Block starts,T12B02DEM02,late twice,2,0.0,0.0
+Block starts,T12B02DEM02,late twice,3,9.663381206337363e-12,1.558609871989897e-14
+Block starts,T12B02DEM02,late twice,4,0.0,0.0
+Block starts,T12B02DEM02,late twice,5,0.0,0.0
+Block starts,T12B02DEM02,late twice,6,0.0,0.0
+Block starts,T12B02DEM02,early twice,2,0.0,0.0
+Block starts,T12B02DEM02,early twice,3,0.0,0.0
+Block starts,T12B02DEM02,early twice,4,0.0,0.0
+Block starts,T12B02DEM02,early twice,5,0.0,0.0
+Block starts,T12B02DEM02,early twice,6,0.0,0.0
+Block starts,T12B02DEM02,equal,2,0.0,0.0
+Block starts,T12B02DEM02,equal,3,0.0,0.0
+Block starts,T12B02DEM02,equal,4,0.0,0.0
+Block starts,T12B02DEM02,equal,5,0.0,0.0
+Block starts,T12B02DEM02,equal,6,0.0,0.0
+Block starts,T12B02DEM02,late twice,2,0.0,0.0
+Block starts,T12B02DEM02,late twice,3,9.72022462519817e-12,6.480149750132113e-14
+Block starts,T12B02DEM02,late twice,4,0.0,0.0
+Block starts,T12B02DEM02,late twice,5,0.0,0.0
+Block starts,T12B02DEM02,late twice,6,0.0,0.0
+Block starts,T12B02DEM02,early twice,2,0.0,0.0
+Block starts,T12B02DEM02,early twice,3,0.0,0.0
+Block starts,T12B02DEM02,equal,2,0.0,0.0
+Block starts,T12B02DEM02,equal,3,0.0,0.0
+Block starts,T12B02DEM02,late twice,2,0.0,0.0
+Block starts,T12B02DEM02,late twice,3,9.549694368615746e-12,1.3081773107692803e-14
+Block starts,T12B02DEM02,early twice,2,0.0,0.0
+Block starts,T12B02DEM02,early twice,3,0.0,0.0
+Block starts,T12B02DEM02,early twice,4,0.0,0.0
+Block starts,T12B02DEM02,early twice,5,0.0,0.0
+Block starts,T12B02DEM02,early twice,6,0.0,0.0
+Block starts,T12B02DEM02,equal,2,0.0,0.0
+Block starts,T12B02DEM02,equal,3,0.0,0.0
+Block starts,T12B02DEM02,equal,4,0.0,0.0
+Block starts,T12B02DEM02,equal,5,0.0,0.0
+Block starts,T12B02DEM02,equal,6,0.0,0.0
+Block starts,T12B02DEM02,late twice,2,0.0,0.0
+Block starts,T12B02DEM02,late twice,3,0.0,0.0
+Block starts,T12B02DEM02,late twice,4,0.0,0.0
+Block starts,T12B02DEM02,late twice,5,0.0,0.0
+Block starts,T12B02DEM02,late twice,6,2.5011104298755527e-12,1.389505794375307e-14
+Block starts,T12B02DEM02,early twice,2,0.0,0.0
+Block starts,T12B02DEM02,early twice,3,0.0,0.0
+Block starts,T12B02DEM02,early twice,4,0.0,0.0
+Block starts,T12B02DEM02,early twice,5,0.0,0.0
+Block starts,T12B02DEM02,early twice,6,0.0,0.0
+Block starts,T12B02DEM02,equal,2,0.0,0.0
+Block starts,T12B02DEM02,equal,3,0.0,0.0
+Block starts,T12B02DEM02,equal,4,0.0,0.0
+Block starts,T12B02DEM02,equal,5,0.0,0.0
+Block starts,T12B02DEM02,equal,6,0.0,0.0
+Block starts,T12B02DEM02,late twice,2,0.0,0.0
+Block starts,T12B02DEM02,late twice,3,0.0,0.0
+Block starts,T12B02DEM02,late twice,4,0.0,0.0
+Block starts,T12B02DEM02,late twice,5,0.0,0.0
+Block starts,T12B02DEM02,late twice,6,0.0,0.0
+Block starts,T12B02DEM02,early twice,2,0.0,0.0
+Block starts,T12B02DEM02,early twice,3,0.0,0.0
+Block starts,T12B02DEM02,early twice,4,0.0,0.0
+Block starts,T12B02DEM02,early twice,5,0.0,0.0
+Block starts,T12B02DEM02,early twice,6,0.0,0.0
+Block starts,T12B02DEM02,equal,2,0.0,0.0
+Block starts,T12B02DEM02,equal,3,0.0,0.0
+Block starts,T12B02DEM02,equal,4,0.0,0.0
+Block starts,T12B02DEM02,equal,5,0.0,0.0
+Block starts,T12B02DEM02,equal,6,0.0,0.0
+Block starts,T12B02DEM02,late twice,2,0.0,0.0
+Block starts,T12B02DEM02,late twice,3,0.0,0.0
+Block starts,T12B02DEM02,late twice,4,0.0,0.0
+Block starts,T12B02DEM02,late twice,5,0.0,0.0
+Block starts,T12B02DEM02,late twice,6,0.0,0.0
+Block starts,T12B02DEM02,early twice,2,0.0,0.0
+Block starts,T12B02DEM02,early twice,3,0.0,0.0
+Block starts,T12B02DEM02,early twice,4,0.0,0.0
+Block starts,T12B02DEM02,early twice,5,0.0,0.0
+Block starts,T12B02DEM02,early twice,6,0.0,0.0
+Block starts,T12B02DEM02,equal,2,0.0,0.0
+Block starts,T12B02DEM02,equal,3,0.0,0.0
+Block starts,T12B02DEM02,equal,4,0.0,0.0
+Block starts,T12B02DEM02,equal,5,0.0,0.0
+Block starts,T12B02DEM02,equal,6,0.0,0.0
+Block starts,T12B02DEM02,late twice,2,0.0,0.0
+Block starts,T12B02DEM02,late twice,3,0.0,0.0
+Block starts,T12B02DEM02,late twice,4,0.0,0.0
+Block starts,T12B02DEM02,late twice,5,0.0,0.0
+Block starts,T12B02DEM02,late twice,6,0.0,0.0
+Block starts,T12B02DEM02,early twice,2,0.0,0.0
+Block starts,T12B02DEM02,early twice,3,0.0,0.0
+Block starts,T12B02DEM02,early twice,4,0.0,0.0
+Block starts,T12B02DEM02,early twice,5,0.0,0.0
+Block starts,T12B02DEM02,early twice,6,0.0,0.0
+Block starts,T12B02DEM02,equal,2,0.0,0.0
+Block starts,T12B02DEM02,equal,3,0.0,0.0
+Block starts,T12B02DEM02,equal,4,0.0,0.0
+Block starts,T12B02DEM02,equal,5,0.0,0.0
+Block starts,T12B02DEM02,equal,6,0.0,0.0
+Block starts,T12B02DEM02,late twice,2,0.0,0.0
+Block starts,T12B02DEM02,late twice,3,0.0,0.0
+Block starts,T12B02DEM02,late twice,4,0.0,0.0
+Block starts,T12B02DEM02,late twice,5,0.0,0.0
+Block starts,T12B02DEM02,late twice,6,0.0,0.0
+Block starts,T12B02DEM02,early twice,2,0.0,0.0
+Block starts,T12B02DEM02,early twice,3,0.0,0.0
+Block starts,T12B02DEM02,early twice,4,0.0,0.0
+Block starts,T12B02DEM02,early twice,5,0.0,0.0
+Block starts,T12B02DEM02,early twice,6,0.0,0.0
+Block starts,T12B02DEM02,equal,2,0.0,0.0
+Block starts,T12B02DEM02,equal,3,0.0,0.0
+Block starts,T12B02DEM02,equal,4,0.0,0.0
+Block starts,T12B02DEM02,equal,5,0.0,0.0
+Block starts,T12B02DEM02,equal,6,0.0,0.0
+Block starts,T12B02DEM02,late twice,2,0.0,0.0
+Block starts,T12B02DEM02,late twice,3,0.0,0.0
+Block starts,T12B02DEM02,late twice,4,0.0,0.0
+Block starts,T12B02DEM02,late twice,5,0.0,0.0
+Block starts,T12B02DEM02,late twice,6,0.0,0.0
+Block starts,T12B02DEM02,early twice,2,0.0,0.0
+Block starts,T12B02DEM02,early twice,3,0.0,0.0
+Block starts,T12B02DEM02,early twice,4,0.0,0.0
+Block starts,T12B02DEM02,early twice,5,0.0,0.0
+Block starts,T12B02DEM02,early twice,6,0.0,0.0
+Block starts,T12B02DEM02,equal,2,0.0,0.0
+Block starts,T12B02DEM02,equal,3,0.0,0.0
+Block starts,T12B02DEM02,equal,4,0.0,0.0
+Block starts,T12B02DEM02,equal,5,0.0,0.0
+Block starts,T12B02DEM02,equal,6,0.0,0.0
+Block starts,T12B02DEM02,late twice,2,0.0,0.0
+Block starts,T12B02DEM02,late twice,3,0.0,0.0
+Block starts,T12B02DEM02,late twice,4,0.0,0.0
+Block starts,T12B02DEM02,late twice,5,0.0,0.0
+Block starts,T12B02DEM02,late twice,6,0.0,0.0
+Block starts,T12B02DEM02,early twice,2,0.0,0.0
+Block starts,T12B02DEM02,early twice,3,0.0,0.0
+Block starts,T12B02DEM02,early twice,4,0.0,0.0
+Block starts,T12B02DEM02,early twice,5,0.0,0.0
+Block starts,T12B02DEM02,early twice,6,0.0,0.0
+Block starts,T12B02DEM02,equal,2,0.0,0.0
+Block starts,T12B02DEM02,equal,3,0.0,0.0
+Block starts,T12B02DEM02,equal,4,7.275957614183426e-12,5.554166117697272e-15
+Block starts,T12B02DEM02,equal,5,0.0,0.0
+Block starts,T12B02DEM02,equal,6,0.0,0.0
+Block starts,T12B02DEM02,late twice,2,0.0,0.0
+Block starts,T12B02DEM02,late twice,3,0.0,0.0
+Block starts,T12B02DEM02,late twice,4,0.0,0.0
+Block starts,T12B02DEM02,late twice,5,0.0,0.0
+Block starts,T12B02DEM02,late twice,6,0.0,0.0
+D-8224,N02,early twice,2,0.0,0.0
+D-8224,N02,equal,2,0.0,0.0
+D-8224,N02,late twice,2,0.0,0.0
+D-8224,N03,early twice,2,0.0,0.0
+D-8224,N03,equal,2,0.0,0.0
+D-8224,N03,late twice,2,0.0,0.0
+D-8224,N04,early twice,2,0.0,0.0
+D-8224,N04,equal,2,0.0,0.0
+D-8224,N04,late twice,2,0.0,0.0
+D-8224,N05,early twice,2,0.0,0.0
+D-8224,N05,equal,2,0.0,0.0
+D-8224,N05,late twice,2,0.0,0.0
+D-8224,N06,early twice,2,0.0,0.0
+D-8224,N06,equal,2,0.0,0.0
+D-8224,N06,late twice,2,0.0,0.0
+D-8224,N07,early twice,2,0.0,0.0
+D-8224,N07,equal,2,0.0,0.0
+D-8224,N07,late twice,2,0.0,0.0
+D-8224,N08,early twice,2,0.0,0.0
+D-8224,N08,equal,2,0.0,0.0
+D-8224,N08,late twice,2,0.0,0.0
+D-8224,N09,early twice,2,0.0,0.0
+D-8224,N09,equal,2,0.0,0.0
+D-8224,N09,late twice,2,0.0,0.0
+D-8224,N11,early twice,2,0.0,0.0
+D-8224,N11,equal,2,0.0,0.0
+D-8224,N11,late twice,2,0.0,0.0
+D-8224,N12,early twice,2,0.0,0.0
+D-8224,N12,equal,2,0.0,0.0
+D-8224,N12,late twice,2,0.0,0.0
+D-8224,N13,early twice,2,0.0,0.0
+D-8224,N13,equal,2,0.0,0.0
+D-8224,N13,late twice,2,0.0,0.0
+D-8224,N14,early twice,2,0.0,0.0
+D-8224,N14,equal,2,0.0,0.0
+D-8224,N14,late twice,2,0.0,0.0
+D-8224,N15,early twice,2,0.0,0.0
+D-8224,N15,equal,2,0.0,0.0
+D-8224,N15,late twice,2,0.0,0.0
+D-8224,N16,early twice,2,0.0,0.0
+D-8224,N16,equal,2,0.0,0.0
+D-8224,N16,late twice,2,0.0,0.0
+D-8224,N17,early twice,2,0.0,0.0
+D-8224,N17,equal,2,0.0,0.0
+D-8224,N17,late twice,2,0.0,0.0
+D-8224,N18,early twice,2,0.0,0.0
+D-8224,N18,equal,2,0.0,0.0
+D-8224,N18,late twice,2,0.0,0.0
+D-8224,N19,early twice,2,0.0,0.0
+D-8224,N19,equal,2,0.0,0.0
+D-8224,N19,late twice,2,0.0,0.0
+D-8224,N20,early twice,2,0.0,0.0
+D-8224,N20,equal,2,0.0,0.0
+D-8224,N20,late twice,2,0.0,0.0
+D-8224,N21,early twice,2,0.0,0.0
+D-8224,N21,equal,2,0.0,0.0
+D-8224,N21,late twice,2,0.0,0.0
+D-8224,N22,early twice,2,0.0,0.0
+D-8224,N22,equal,2,0.0,0.0
+D-8224,N22,late twice,2,0.0,0.0
+D-8224,N23,early twice,2,0.0,0.0
+D-8224,N23,equal,2,0.0,0.0
+D-8224,N23,late twice,2,0.0,0.0
+D-8224,N24,early twice,2,0.0,0.0
+D-8224,N24,equal,2,0.0,0.0
+D-8224,N24,late twice,2,0.0,0.0
+D-8224,N25,early twice,2,0.0,0.0
+D-8224,N25,equal,2,0.0,0.0
+D-8224,N25,late twice,2,0.0,0.0
+D-8224,N26,early twice,2,0.0,0.0
+D-8224,N26,equal,2,0.0,0.0
+D-8224,N26,late twice,2,0.0,0.0
+D-8224,N27,early twice,2,0.0,0.0
+D-8224,N27,equal,2,0.0,0.0
+D-8224,N27,late twice,2,0.0,0.0
+D-8224,N28,early twice,2,0.0,0.0
+D-8224,N28,equal,2,0.0,0.0
+D-8224,N28,late twice,2,0.0,0.0
+D-8224,N29,early twice,2,0.0,0.0
+D-8224,N29,equal,2,0.0,0.0
+D-8224,N29,late twice,2,0.0,0.0
+D-8224,N30,early twice,2,0.0,0.0
+D-8224,N30,equal,2,0.0,0.0
+D-8224,N30,late twice,2,0.0,0.0
+D-8224,N31,early twice,2,0.0,0.0
+D-8224,N31,equal,2,0.0,0.0
+D-8224,N31,late twice,2,0.0,0.0
+D-8224,N32,early twice,2,0.0,0.0
+D-8224,N32,equal,2,0.0,0.0
+D-8224,N32,late twice,2,0.0,0.0
+D-8224,N33,early twice,2,0.0,0.0
+D-8224,N33,equal,2,0.0,0.0
+D-8224,N33,late twice,2,0.0,0.0
+D-8224,N34,early twice,2,0.0,0.0
+D-8224,N34,equal,2,0.0,0.0
+D-8224,N34,late twice,2,0.0,0.0
+D-8224,N35,early twice,2,0.0,0.0
+D-8224,N35,equal,2,0.0,0.0
+D-8224,N35,late twice,2,0.0,0.0
+D-8224,N36,early twice,2,0.0,0.0
+D-8224,N36,equal,2,0.0,0.0
+D-8224,N36,late twice,2,0.0,0.0
+D-8224,N37,early twice,2,0.0,0.0
+D-8224,N37,equal,2,0.0,0.0
+D-8224,N37,late twice,2,0.0,0.0
+D-8224,N38,early twice,2,0.0,0.0
+D-8224,N38,equal,2,0.0,0.0
+D-8224,N38,late twice,2,0.0,0.0
+D-8224,N39,early twice,2,0.0,0.0
+D-8224,N39,equal,2,0.0,0.0
+D-8224,N39,late twice,2,0.0,0.0
+D-8224,N40,early twice,2,0.0,0.0
+D-8224,N40,equal,2,0.0,0.0
+D-8224,N40,late twice,2,0.0,0.0
+D-8224,N41,early twice,2,0.0,0.0
+D-8224,N41,equal,2,0.0,0.0
+D-8224,N41,late twice,2,0.0,0.0
+D-8224,N42,early twice,2,0.0,0.0
+D-8224,N42,equal,2,0.0,0.0
+D-8224,N42,late twice,2,0.0,0.0
+Delft CA,D1,early twice,2,0.0,0.0
+Delft CA,D1,early twice,3,0.0,0.0
+Delft CA,D1,early twice,4,0.0,0.0
+Delft CA,D1,early twice,5,0.0,0.0
+Delft CA,D1,early twice,6,0.0,0.0
+Delft CA,D1,equal,2,0.0,0.0
+Delft CA,D1,equal,3,0.0,0.0
+Delft CA,D1,equal,4,0.0,0.0
+Delft CA,D1,equal,5,0.0,0.0
+Delft CA,D1,equal,6,0.0,0.0
+Delft CA,D1,late twice,2,0.0,0.0
+Delft CA,D1,late twice,3,0.0,0.0
+Delft CA,D1,late twice,4,0.0,0.0
+Delft CA,D1,late twice,5,0.0,0.0
+Delft CA,D1,late twice,6,0.0,0.0
+Delft CA,D2,early twice,2,0.0,0.0
+Delft CA,D2,early twice,3,0.0,0.0
+Delft CA,D2,early twice,4,0.0,0.0
+Delft CA,D2,early twice,5,0.0,0.0
+Delft CA,D2,early twice,6,0.0,0.0
+Delft CA,D2,equal,2,0.0,0.0
+Delft CA,D2,equal,3,0.0,0.0
+Delft CA,D2,equal,4,0.0,0.0
+Delft CA,D2,equal,5,0.0,0.0
+Delft CA,D2,equal,6,0.0,0.0
+Delft CA,D2,late twice,2,0.0,0.0
+Delft CA,D2,late twice,3,0.0,0.0
+Delft CA,D2,late twice,4,0.0,0.0
+Delft CA,D2,late twice,5,0.0,0.0
+Delft CA,D2,late twice,6,0.0,0.0
+Delft CA,D3,early twice,2,0.0,0.0
+Delft CA,D3,early twice,3,0.0,0.0
+Delft CA,D3,early twice,4,0.0,0.0
+Delft CA,D3,early twice,5,0.0,0.0
+Delft CA,D3,early twice,6,0.0,0.0
+Delft CA,D3,equal,2,0.0,0.0
+Delft CA,D3,equal,3,0.0,0.0
+Delft CA,D3,equal,4,0.0,0.0
+Delft CA,D3,equal,5,0.0,0.0
+Delft CA,D3,equal,6,0.0,0.0
+Delft CA,D3,late twice,2,0.0,0.0
+Delft CA,D3,late twice,3,0.0,0.0
+Delft CA,D3,late twice,4,0.0,0.0
+Delft CA,D3,late twice,5,0.0,0.0
+Delft CA,D3,late twice,6,0.0,0.0
+Delft CA,D4,early twice,2,0.0,0.0
+Delft CA,D4,early twice,3,1.8189894035458565e-11,6.360102809600897e-16
+Delft CA,D4,early twice,4,1.8189894035458565e-11,6.360102809600897e-16
+Delft CA,D4,early twice,5,1.8189894035458565e-11,6.360102809600897e-16
+Delft CA,D4,early twice,6,1.8189894035458565e-11,6.360102809600897e-16
+Delft CA,D4,equal,2,0.0,0.0
+Delft CA,D4,equal,3,1.4551915228366852e-11,5.088082247680717e-16
+Delft CA,D4,equal,4,1.4551915228366852e-11,5.088082247680717e-16
+Delft CA,D4,equal,5,1.4551915228366852e-11,5.088082247680717e-16
+Delft CA,D4,equal,6,1.4551915228366852e-11,5.088082247680717e-16
+Delft CA,D4,late twice,2,0.0,0.0
+Delft CA,D4,late twice,3,0.0,0.0
+Delft CA,D4,late twice,4,0.0,0.0
+Delft CA,D4,late twice,5,0.0,0.0
+Delft CA,D4,late twice,6,0.0,0.0
+Delft CA,D5,early twice,2,0.0,0.0
+Delft CA,D5,early twice,3,0.0,0.0
+Delft CA,D5,early twice,4,0.0,0.0
+Delft CA,D5,early twice,5,0.0,0.0
+Delft CA,D5,early twice,6,0.0,0.0
+Delft CA,D5,equal,2,0.0,0.0
+Delft CA,D5,equal,3,0.0,0.0
+Delft CA,D5,equal,4,0.0,0.0
+Delft CA,D5,equal,5,0.0,0.0
+Delft CA,D5,equal,6,0.0,0.0
+Delft CA,D5,late twice,2,0.0,0.0
+Delft CA,D5,late twice,3,0.0,0.0
+Delft CA,D5,late twice,4,0.0,0.0
+Delft CA,D5,late twice,5,0.0,0.0
+Delft CA,D5,late twice,6,0.0,0.0
+Delft OL,D6,early twice,2,0.0,0.0
+Delft OL,D6,early twice,3,0.0,0.0
+Delft OL,D6,early twice,4,0.0,0.0
+Delft OL,D6,early twice,5,0.0,0.0
+Delft OL,D6,early twice,6,0.0,0.0
+Delft OL,D6,equal,2,0.0,0.0
+Delft OL,D6,equal,3,0.0,0.0
+Delft OL,D6,equal,4,0.0,0.0
+Delft OL,D6,equal,5,0.0,0.0
+Delft OL,D6,equal,6,0.0,0.0
+Delft OL,D6,late twice,2,0.0,0.0
+Delft OL,D6,late twice,3,0.0,0.0
+Delft OL,D6,late twice,4,0.0,0.0
+Delft OL,D6,late twice,5,0.0,0.0
+Delft OL,D6,late twice,6,0.0,0.0
+Delft OL,D7,early twice,2,0.0,0.0
+Delft OL,D7,early twice,3,0.0,0.0
+Delft OL,D7,early twice,4,0.0,0.0
+Delft OL,D7,early twice,5,0.0,0.0
+Delft OL,D7,early twice,6,0.0,0.0
+Delft OL,D7,equal,2,0.0,0.0
+Delft OL,D7,equal,3,0.0,0.0
+Delft OL,D7,equal,4,0.0,0.0
+Delft OL,D7,equal,5,0.0,0.0
+Delft OL,D7,equal,6,0.0,0.0
+Delft OL,D7,late twice,2,0.0,0.0
+Delft OL,D7,late twice,3,0.0,0.0
+Delft OL,D7,late twice,4,0.0,0.0
+Delft OL,D7,late twice,5,0.0,0.0
+Delft OL,D7,late twice,6,0.0,0.0
+FM94,G-002,early twice,2,0.0,0.0
+FM94,G-002,equal,2,0.0,0.0
+FM94,G-002,late twice,2,0.0,0.0
+FM94,G-006,early twice,2,0.0,0.0
+FM94,G-006,early twice,3,0.0,0.0
+FM94,G-006,equal,2,0.0,0.0
+FM94,G-006,equal,3,0.0,0.0
+FM94,G-006,late twice,2,0.0,0.0
+FM94,G-006,late twice,3,0.0,0.0
+FM94,G-008,early twice,2,0.0,0.0
+FM94,G-008,early twice,3,0.0,0.0
+FM94,G-008,early twice,4,0.0,0.0
+FM94,G-008,early twice,5,0.0,0.0
+FM94,G-008,early twice,6,0.0,0.0
+FM94,G-008,equal,2,0.0,0.0
+FM94,G-008,equal,3,0.0,0.0
+FM94,G-008,equal,4,0.0,0.0
+FM94,G-008,equal,5,2.9103830456733704e-11,8.534847641270881e-16
+FM94,G-008,equal,6,0.0,0.0
+FM94,G-008,late twice,2,0.0,0.0
+FM94,G-008,late twice,3,0.0,0.0
+FM94,G-008,late twice,4,0.0,0.0
+FM94,G-008,late twice,5,0.0,0.0
+FM94,G-008,late twice,6,0.0,0.0
+FM94,GF-0-25,early twice,2,0.0,0.0
+FM94,GF-0-25,early twice,3,0.0,0.0
+FM94,GF-0-25,early twice,4,0.0,0.0
+FM94,GF-0-25,equal,2,0.0,0.0
+FM94,GF-0-25,equal,3,0.0,0.0
+FM94,GF-0-25,equal,4,0.0,0.0
+FM94,GF-0-25,late twice,2,0.0,0.0
+FM94,GF-0-25,late twice,3,2.2737367544323206e-13,2.2737367544323206e-16
+FM94,GF-0-25,late twice,4,0.0,0.0
+FM94,GF-0-75,early twice,2,0.0,0.0
+FM94,GF-0-75,early twice,3,0.0,0.0
+FM94,GF-0-75,early twice,4,0.0,0.0
+FM94,GF-0-75,early twice,5,0.0,0.0
+FM94,GF-0-75,equal,2,0.0,0.0
+FM94,GF-0-75,equal,3,1.8189894035458565e-12,6.063298011819521e-16
+FM94,GF-0-75,equal,4,0.0,0.0
+FM94,GF-0-75,equal,5,1.4551915228366852e-11,4.850638409455617e-15
+FM94,GF-0-75,late twice,2,0.0,0.0
+FM94,GF-0-75,late twice,3,9.094947017729282e-13,3.0316490059097607e-16
+FM94,GF-0-75,late twice,4,0.0,0.0
+FM94,GF-0-75,late twice,5,0.0,0.0
+FM94,GF-45-01,early twice,2,0.0,0.0
+FM94,GF-45-01,equal,2,0.0,0.0
+FM94,GF-45-01,late twice,2,0.0,0.0
+FM94,GF-45-25,early twice,2,0.0,0.0
+FM94,GF-45-25,early twice,3,9.094947017729282e-13,3.0316490059097607e-16
+FM94,GF-45-25,equal,2,0.0,0.0
+FM94,GF-45-25,equal,3,1.8189894035458565e-12,6.063298011819521e-16
+FM94,GF-45-25,late twice,2,0.0,0.0
+FM94,GF-45-25,late twice,3,0.0,0.0
+FM94,GF-45-75,early twice,2,0.0,0.0
+FM94,GF-45-75,early twice,3,0.0,0.0
+FM94,GF-45-75,early twice,4,1.4551915228366852e-11,7.275957614183426e-15
+FM94,GF-45-75,early twice,5,0.0,0.0
+FM94,GF-45-75,equal,2,0.0,0.0
+FM94,GF-45-75,equal,3,0.0,0.0
+FM94,GF-45-75,equal,4,1.4551915228366852e-11,7.275957614183426e-15
+FM94,GF-45-75,equal,5,0.0,0.0
+FM94,GF-45-75,late twice,2,0.0,0.0
+FM94,GF-45-75,late twice,3,0.0,0.0
+FM94,GF-45-75,late twice,4,0.0,0.0
+FM94,GF-45-75,late twice,5,0.0,0.0
+FM94,H-002,early twice,2,0.0,0.0
+FM94,H-002,early twice,3,0.0,0.0
+FM94,H-002,early twice,4,0.0,0.0
+FM94,H-002,early twice,5,0.0,0.0
+FM94,H-002,early twice,6,0.0,0.0
+FM94,H-002,equal,2,9.094947017729282e-13,3.7274373023480665e-16
+FM94,H-002,equal,3,0.0,0.0
+FM94,H-002,equal,4,0.0,0.0
+FM94,H-002,equal,5,0.0,0.0
+FM94,H-002,equal,6,0.0,0.0
+FM94,H-002,late twice,2,1.3642420526593924e-12,5.5911559535221e-16
+FM94,H-002,late twice,3,0.0,0.0
+FM94,H-002,late twice,4,0.0,0.0
+FM94,H-002,late twice,5,0.0,0.0
+FM94,H-002,late twice,6,0.0,0.0
+FM94,H-003,early twice,2,0.0,0.0
+FM94,H-003,early twice,3,0.0,0.0
+FM94,H-003,early twice,4,0.0,0.0
+FM94,H-003,early twice,5,0.0,0.0
+FM94,H-003,early twice,6,0.0,0.0
+FM94,H-003,equal,2,0.0,0.0
+FM94,H-003,equal,3,0.0,0.0
+FM94,H-003,equal,4,0.0,0.0
+FM94,H-003,equal,5,0.0,0.0
+FM94,H-003,equal,6,0.0,0.0
+FM94,H-003,late twice,2,0.0,0.0
+FM94,H-003,late twice,3,0.0,0.0
+FM94,H-003,late twice,4,0.0,0.0
+FM94,H-003,late twice,5,0.0,0.0
+FM94,H-003,late twice,6,0.0,0.0
+FM94,H-006,early twice,2,0.0,0.0
+FM94,H-006,early twice,3,0.0,0.0
+FM94,H-006,early twice,4,1.8189894035458565e-11,6.141085089621393e-16
+FM94,H-006,equal,2,0.0,0.0
+FM94,H-006,equal,3,0.0,0.0
+FM94,H-006,equal,4,0.0,0.0
+FM94,H-006,late twice,2,7.275957614183426e-12,2.456434035848557e-16
+FM94,H-006,late twice,3,0.0,0.0
+FM94,H-006,late twice,4,0.0,0.0
+FM94,H-008,early twice,2,0.0,0.0
+FM94,H-008,early twice,3,0.0,0.0
+FM94,H-008,equal,2,0.0,0.0
+FM94,H-008,equal,3,0.0,0.0
+FM94,H-008,late twice,2,0.0,0.0
+FM94,H-008,late twice,3,0.0,0.0
+FM94 80C,T-003,early twice,2,0.0,0.0
+FM94 80C,T-003,early twice,3,0.0,0.0
+FM94 80C,T-003,early twice,4,0.0,0.0
+FM94 80C,T-003,early twice,5,0.0,0.0
+FM94 80C,T-003,equal,2,0.0,0.0
+FM94 80C,T-003,equal,3,0.0,0.0
+FM94 80C,T-003,equal,4,0.0,0.0
+FM94 80C,T-003,equal,5,0.0,0.0
+FM94 80C,T-003,late twice,2,0.0,0.0
+FM94 80C,T-003,late twice,3,0.0,0.0
+FM94 80C,T-003,late twice,4,8.526512829121202e-14,4.179663151530001e-16
+FM94 80C,T-003,late twice,5,0.0,0.0
+FM94 B/C,B-001,early twice,2,0.0,0.0
+FM94 B/C,B-001,early twice,3,0.0,0.0
+FM94 B/C,B-001,early twice,4,0.0,0.0
+FM94 B/C,B-001,early twice,5,0.0,0.0
+FM94 B/C,B-001,early twice,6,0.0,0.0
+FM94 B/C,B-001,equal,2,0.0,0.0
+FM94 B/C,B-001,equal,3,0.0,0.0
+FM94 B/C,B-001,equal,4,0.0,0.0
+FM94 B/C,B-001,equal,5,0.0,0.0
+FM94 B/C,B-001,equal,6,0.0,0.0
+FM94 B/C,B-001,late twice,2,0.0,0.0
+FM94 B/C,B-001,late twice,3,0.0,0.0
+FM94 B/C,B-001,late twice,4,7.105427357601002e-14,7.035076591684161e-16
+FM94 B/C,B-001,late twice,5,0.0,0.0
+FM94 B/C,B-001,late twice,6,0.0,0.0
+FM94 B/C,C-001,early twice,2,2.842170943040401e-14,2.814030636673664e-16
+FM94 B/C,C-001,early twice,3,0.0,0.0
+FM94 B/C,C-001,early twice,4,0.0,0.0
+FM94 B/C,C-001,early twice,5,0.0,0.0
+FM94 B/C,C-001,equal,2,0.0,0.0
+FM94 B/C,C-001,equal,3,5.684341886080802e-14,5.628061273347328e-16
+FM94 B/C,C-001,equal,4,1.1368683772161603e-13,1.1256122546694657e-15
+FM94 B/C,C-001,equal,5,0.0,0.0
+FM94 B/C,C-001,late twice,2,0.0,0.0
+FM94 B/C,C-001,late twice,3,0.0,0.0
+FM94 B/C,C-001,late twice,4,5.684341886080802e-14,5.628061273347328e-16
+FM94 B/C,C-001,late twice,5,0.0,0.0
+FM94 series D/E,E-001,early twice,2,0.0,0.0
+FM94 series D/E,E-001,equal,2,0.0,0.0
+FM94 series D/E,E-001,late twice,2,0.0,0.0
+FM94 series D/E,E-003,early twice,2,0.0,0.0
+FM94 series D/E,E-003,early twice,3,0.0,0.0
+FM94 series D/E,E-003,early twice,4,0.0,0.0
+FM94 series D/E,E-003,early twice,5,0.0,0.0
+FM94 series D/E,E-003,early twice,6,0.0,0.0
+FM94 series D/E,E-003,equal,2,0.0,0.0
+FM94 series D/E,E-003,equal,3,0.0,0.0
+FM94 series D/E,E-003,equal,4,0.0,0.0
+FM94 series D/E,E-003,equal,5,0.0,0.0
+FM94 series D/E,E-003,equal,6,0.0,0.0
+FM94 series D/E,E-003,late twice,2,0.0,0.0
+FM94 series D/E,E-003,late twice,3,0.0,0.0
+FM94 series D/E,E-003,late twice,4,0.0,0.0
+FM94 series D/E,E-003,late twice,5,0.0,0.0
+FM94 series D/E,E-003,late twice,6,2.8421709430404007e-13,9.288140336733336e-16
+Langley +12 mm,AL-2-26,early twice,2,0.0,0.0
+Langley +12 mm,AL-2-26,early twice,3,0.0,0.0
+Langley +12 mm,AL-2-26,early twice,4,0.0,0.0
+Langley +12 mm,AL-2-26,early twice,5,0.0,0.0
+Langley +12 mm,AL-2-26,early twice,6,0.0,0.0
+Langley +12 mm,AL-2-26,equal,2,0.0,0.0
+Langley +12 mm,AL-2-26,equal,3,0.0,0.0
+Langley +12 mm,AL-2-26,equal,4,0.0,0.0
+Langley +12 mm,AL-2-26,equal,5,0.0,0.0
+Langley +12 mm,AL-2-26,equal,6,0.0,0.0
+Langley +12 mm,AL-2-26,late twice,2,0.0,0.0
+Langley +12 mm,AL-2-26,late twice,3,0.0,0.0
+Langley +12 mm,AL-2-26,late twice,4,0.0,0.0
+Langley +12 mm,AL-2-26,late twice,5,0.0,0.0
+Langley +12 mm,AL-2-26,late twice,6,0.0,0.0
+Langley +12 mm,AL-2-27,early twice,2,0.0,0.0
+Langley +12 mm,AL-2-27,early twice,3,0.0,0.0
+Langley +12 mm,AL-2-27,early twice,4,0.0,0.0
+Langley +12 mm,AL-2-27,early twice,5,0.0,0.0
+Langley +12 mm,AL-2-27,early twice,6,0.0,0.0
+Langley +12 mm,AL-2-27,equal,2,0.0,0.0
+Langley +12 mm,AL-2-27,equal,3,0.0,0.0
+Langley +12 mm,AL-2-27,equal,4,0.0,0.0
+Langley +12 mm,AL-2-27,equal,5,0.0,0.0
+Langley +12 mm,AL-2-27,equal,6,0.0,0.0
+Langley +12 mm,AL-2-27,late twice,2,0.0,0.0
+Langley +12 mm,AL-2-27,late twice,3,0.0,0.0
+Langley +12 mm,AL-2-27,late twice,4,0.0,0.0
+Langley +12 mm,AL-2-27,late twice,5,0.0,0.0
+Langley +12 mm,AL-2-27,late twice,6,0.0,0.0
+Langley +12 mm,AL-2-28,early twice,2,0.0,0.0
+Langley +12 mm,AL-2-28,early twice,3,0.0,0.0
+Langley +12 mm,AL-2-28,early twice,4,0.0,0.0
+Langley +12 mm,AL-2-28,early twice,5,0.0,0.0
+Langley +12 mm,AL-2-28,early twice,6,0.0,0.0
+Langley +12 mm,AL-2-28,equal,2,0.0,0.0
+Langley +12 mm,AL-2-28,equal,3,0.0,0.0
+Langley +12 mm,AL-2-28,equal,4,0.0,0.0
+Langley +12 mm,AL-2-28,equal,5,0.0,0.0
+Langley +12 mm,AL-2-28,equal,6,0.0,0.0
+Langley +12 mm,AL-2-28,late twice,2,0.0,0.0
+Langley +12 mm,AL-2-28,late twice,3,0.0,0.0
+Langley +12 mm,AL-2-28,late twice,4,0.0,0.0
+Langley +12 mm,AL-2-28,late twice,5,0.0,0.0
+Langley +12 mm,AL-2-28,late twice,6,0.0,0.0
+Langley +12 mm,AL-7-21,early twice,2,0.0,0.0
+Langley +12 mm,AL-7-21,early twice,3,0.0,0.0
+Langley +12 mm,AL-7-21,early twice,4,0.0,0.0
+Langley +12 mm,AL-7-21,early twice,5,0.0,0.0
+Langley +12 mm,AL-7-21,early twice,6,0.0,0.0
+Langley +12 mm,AL-7-21,equal,2,0.0,0.0
+Langley +12 mm,AL-7-21,equal,3,0.0,0.0
+Langley +12 mm,AL-7-21,equal,4,0.0,0.0
+Langley +12 mm,AL-7-21,equal,5,0.0,0.0
+Langley +12 mm,AL-7-21,equal,6,0.0,0.0
+Langley +12 mm,AL-7-21,late twice,2,0.0,0.0
+Langley +12 mm,AL-7-21,late twice,3,0.0,0.0
+Langley +12 mm,AL-7-21,late twice,4,0.0,0.0
+Langley +12 mm,AL-7-21,late twice,5,0.0,0.0
+Langley +12 mm,AL-7-21,late twice,6,0.0,0.0
+Langley +12 mm,AL-7-22,early twice,2,0.0,0.0
+Langley +12 mm,AL-7-22,early twice,3,0.0,0.0
+Langley +12 mm,AL-7-22,early twice,4,0.0,0.0
+Langley +12 mm,AL-7-22,early twice,5,0.0,0.0
+Langley +12 mm,AL-7-22,early twice,6,0.0,0.0
+Langley +12 mm,AL-7-22,equal,2,0.0,0.0
+Langley +12 mm,AL-7-22,equal,3,0.0,0.0
+Langley +12 mm,AL-7-22,equal,4,0.0,0.0
+Langley +12 mm,AL-7-22,equal,5,0.0,0.0
+Langley +12 mm,AL-7-22,equal,6,0.0,0.0
+Langley +12 mm,AL-7-22,late twice,2,0.0,0.0
+Langley +12 mm,AL-7-22,late twice,3,0.0,0.0
+Langley +12 mm,AL-7-22,late twice,4,0.0,0.0
+Langley +12 mm,AL-7-22,late twice,5,0.0,0.0
+Langley +12 mm,AL-7-22,late twice,6,0.0,0.0
+Langley +12 mm,AL-7-23,early twice,2,0.0,0.0
+Langley +12 mm,AL-7-23,early twice,3,0.0,0.0
+Langley +12 mm,AL-7-23,early twice,4,0.0,0.0
+Langley +12 mm,AL-7-23,early twice,5,0.0,0.0
+Langley +12 mm,AL-7-23,early twice,6,0.0,0.0
+Langley +12 mm,AL-7-23,equal,2,0.0,0.0
+Langley +12 mm,AL-7-23,equal,3,0.0,0.0
+Langley +12 mm,AL-7-23,equal,4,0.0,0.0
+Langley +12 mm,AL-7-23,equal,5,0.0,0.0
+Langley +12 mm,AL-7-23,equal,6,0.0,0.0
+Langley +12 mm,AL-7-23,late twice,2,0.0,0.0
+Langley +12 mm,AL-7-23,late twice,3,0.0,0.0
+Langley +12 mm,AL-7-23,late twice,4,0.0,0.0
+Langley +12 mm,AL-7-23,late twice,5,0.0,0.0
+Langley +12 mm,AL-7-23,late twice,6,0.0,0.0
+Langley +6 mm,AL-2-26,early twice,2,0.0,0.0
+Langley +6 mm,AL-2-26,early twice,3,0.0,0.0
+Langley +6 mm,AL-2-26,early twice,4,0.0,0.0
+Langley +6 mm,AL-2-26,early twice,5,0.0,0.0
+Langley +6 mm,AL-2-26,early twice,6,0.0,0.0
+Langley +6 mm,AL-2-26,equal,2,0.0,0.0
+Langley +6 mm,AL-2-26,equal,3,0.0,0.0
+Langley +6 mm,AL-2-26,equal,4,0.0,0.0
+Langley +6 mm,AL-2-26,equal,5,0.0,0.0
+Langley +6 mm,AL-2-26,equal,6,0.0,0.0
+Langley +6 mm,AL-2-26,late twice,2,0.0,0.0
+Langley +6 mm,AL-2-26,late twice,3,0.0,0.0
+Langley +6 mm,AL-2-26,late twice,4,0.0,0.0
+Langley +6 mm,AL-2-26,late twice,5,0.0,0.0
+Langley +6 mm,AL-2-26,late twice,6,0.0,0.0
+Langley +6 mm,AL-2-27,early twice,2,0.0,0.0
+Langley +6 mm,AL-2-27,early twice,3,0.0,0.0
+Langley +6 mm,AL-2-27,early twice,4,0.0,0.0
+Langley +6 mm,AL-2-27,early twice,5,0.0,0.0
+Langley +6 mm,AL-2-27,early twice,6,0.0,0.0
+Langley +6 mm,AL-2-27,equal,2,0.0,0.0
+Langley +6 mm,AL-2-27,equal,3,0.0,0.0
+Langley +6 mm,AL-2-27,equal,4,0.0,0.0
+Langley +6 mm,AL-2-27,equal,5,0.0,0.0
+Langley +6 mm,AL-2-27,equal,6,0.0,0.0
+Langley +6 mm,AL-2-27,late twice,2,0.0,0.0
+Langley +6 mm,AL-2-27,late twice,3,0.0,0.0
+Langley +6 mm,AL-2-27,late twice,4,0.0,0.0
+Langley +6 mm,AL-2-27,late twice,5,0.0,0.0
+Langley +6 mm,AL-2-27,late twice,6,0.0,0.0
+Langley +6 mm,AL-2-28,early twice,2,0.0,0.0
+Langley +6 mm,AL-2-28,early twice,3,0.0,0.0
+Langley +6 mm,AL-2-28,early twice,4,0.0,0.0
+Langley +6 mm,AL-2-28,early twice,5,0.0,0.0
+Langley +6 mm,AL-2-28,early twice,6,0.0,0.0
+Langley +6 mm,AL-2-28,equal,2,0.0,0.0
+Langley +6 mm,AL-2-28,equal,3,0.0,0.0
+Langley +6 mm,AL-2-28,equal,4,0.0,0.0
+Langley +6 mm,AL-2-28,equal,5,0.0,0.0
+Langley +6 mm,AL-2-28,equal,6,0.0,0.0
+Langley +6 mm,AL-2-28,late twice,2,0.0,0.0
+Langley +6 mm,AL-2-28,late twice,3,0.0,0.0
+Langley +6 mm,AL-2-28,late twice,4,0.0,0.0
+Langley +6 mm,AL-2-28,late twice,5,0.0,0.0
+Langley +6 mm,AL-2-28,late twice,6,0.0,0.0
+Langley +6 mm,AL-7-21,early twice,2,0.0,0.0
+Langley +6 mm,AL-7-21,early twice,3,0.0,0.0
+Langley +6 mm,AL-7-21,early twice,4,0.0,0.0
+Langley +6 mm,AL-7-21,early twice,5,0.0,0.0
+Langley +6 mm,AL-7-21,early twice,6,0.0,0.0
+Langley +6 mm,AL-7-21,equal,2,0.0,0.0
+Langley +6 mm,AL-7-21,equal,3,0.0,0.0
+Langley +6 mm,AL-7-21,equal,4,0.0,0.0
+Langley +6 mm,AL-7-21,equal,5,0.0,0.0
+Langley +6 mm,AL-7-21,equal,6,0.0,0.0
+Langley +6 mm,AL-7-21,late twice,2,0.0,0.0
+Langley +6 mm,AL-7-21,late twice,3,0.0,0.0
+Langley +6 mm,AL-7-21,late twice,4,0.0,0.0
+Langley +6 mm,AL-7-21,late twice,5,0.0,0.0
+Langley +6 mm,AL-7-21,late twice,6,0.0,0.0
+Langley +6 mm,AL-7-22,early twice,2,0.0,0.0
+Langley +6 mm,AL-7-22,early twice,3,0.0,0.0
+Langley +6 mm,AL-7-22,early twice,4,0.0,0.0
+Langley +6 mm,AL-7-22,early twice,5,0.0,0.0
+Langley +6 mm,AL-7-22,early twice,6,0.0,0.0
+Langley +6 mm,AL-7-22,equal,2,0.0,0.0
+Langley +6 mm,AL-7-22,equal,3,0.0,0.0
+Langley +6 mm,AL-7-22,equal,4,0.0,0.0
+Langley +6 mm,AL-7-22,equal,5,0.0,0.0
+Langley +6 mm,AL-7-22,equal,6,0.0,0.0
+Langley +6 mm,AL-7-22,late twice,2,0.0,0.0
+Langley +6 mm,AL-7-22,late twice,3,0.0,0.0
+Langley +6 mm,AL-7-22,late twice,4,0.0,0.0
+Langley +6 mm,AL-7-22,late twice,5,0.0,0.0
+Langley +6 mm,AL-7-22,late twice,6,0.0,0.0
+Langley +6 mm,AL-7-23,early twice,2,0.0,0.0
+Langley +6 mm,AL-7-23,early twice,3,0.0,0.0
+Langley +6 mm,AL-7-23,early twice,4,0.0,0.0
+Langley +6 mm,AL-7-23,early twice,5,0.0,0.0
+Langley +6 mm,AL-7-23,early twice,6,0.0,0.0
+Langley +6 mm,AL-7-23,equal,2,0.0,0.0
+Langley +6 mm,AL-7-23,equal,3,0.0,0.0
+Langley +6 mm,AL-7-23,equal,4,0.0,0.0
+Langley +6 mm,AL-7-23,equal,5,0.0,0.0
+Langley +6 mm,AL-7-23,equal,6,0.0,0.0
+Langley +6 mm,AL-7-23,late twice,2,0.0,0.0
+Langley +6 mm,AL-7-23,late twice,3,0.0,0.0
+Langley +6 mm,AL-7-23,late twice,4,0.0,0.0
+Langley +6 mm,AL-7-23,late twice,5,0.0,0.0
+Langley +6 mm,AL-7-23,late twice,6,0.0,0.0
+Lu-Meeker,L01,early twice,2,0.0,0.0
+Lu-Meeker,L01,early twice,3,0.0,0.0
+Lu-Meeker,L01,early twice,4,0.0,0.0
+Lu-Meeker,L01,equal,2,0.0,0.0
+Lu-Meeker,L01,equal,3,0.0,0.0
+Lu-Meeker,L01,equal,4,0.0,0.0
+Lu-Meeker,L01,late twice,2,0.0,0.0
+Lu-Meeker,L01,late twice,3,0.0,0.0
+Lu-Meeker,L01,late twice,4,0.0,0.0
+Lu-Meeker,L02,early twice,2,0.0,0.0
+Lu-Meeker,L02,early twice,3,0.0,0.0
+Lu-Meeker,L02,early twice,4,0.0,0.0
+Lu-Meeker,L02,equal,2,0.0,0.0
+Lu-Meeker,L02,equal,3,0.0,0.0
+Lu-Meeker,L02,equal,4,0.0,0.0
+Lu-Meeker,L02,late twice,2,0.0,0.0
+Lu-Meeker,L02,late twice,3,0.0,0.0
+Lu-Meeker,L02,late twice,4,0.0,0.0
+Lu-Meeker,L03,early twice,2,0.0,0.0
+Lu-Meeker,L03,early twice,3,0.0,0.0
+Lu-Meeker,L03,early twice,4,0.0,0.0
+Lu-Meeker,L03,early twice,5,0.0,0.0
+Lu-Meeker,L03,equal,2,0.0,0.0
+Lu-Meeker,L03,equal,3,0.0,0.0
+Lu-Meeker,L03,equal,4,0.0,0.0
+Lu-Meeker,L03,equal,5,0.0,0.0
+Lu-Meeker,L03,late twice,2,0.0,0.0
+Lu-Meeker,L03,late twice,3,0.0,0.0
+Lu-Meeker,L03,late twice,4,0.0,0.0
+Lu-Meeker,L03,late twice,5,0.0,0.0
+Lu-Meeker,L04,early twice,2,0.0,0.0
+Lu-Meeker,L04,early twice,3,0.0,0.0
+Lu-Meeker,L04,early twice,4,0.0,0.0
+Lu-Meeker,L04,early twice,5,0.0,0.0
+Lu-Meeker,L04,equal,2,0.0,0.0
+Lu-Meeker,L04,equal,3,0.0,0.0
+Lu-Meeker,L04,equal,4,0.0,0.0
+Lu-Meeker,L04,equal,5,0.0,0.0
+Lu-Meeker,L04,late twice,2,0.0,0.0
+Lu-Meeker,L04,late twice,3,0.0,0.0
+Lu-Meeker,L04,late twice,4,0.0,0.0
+Lu-Meeker,L04,late twice,5,0.0,0.0
+Lu-Meeker,L05,early twice,2,0.0,0.0
+Lu-Meeker,L05,early twice,3,0.0,0.0
+Lu-Meeker,L05,early twice,4,0.0,0.0
+Lu-Meeker,L05,early twice,5,0.0,0.0
+Lu-Meeker,L05,equal,2,0.0,0.0
+Lu-Meeker,L05,equal,3,0.0,0.0
+Lu-Meeker,L05,equal,4,0.0,0.0
+Lu-Meeker,L05,equal,5,0.0,0.0
+Lu-Meeker,L05,late twice,2,0.0,0.0
+Lu-Meeker,L05,late twice,3,0.0,0.0
+Lu-Meeker,L05,late twice,4,0.0,0.0
+Lu-Meeker,L05,late twice,5,0.0,0.0
+Lu-Meeker,L06,early twice,2,0.0,0.0
+Lu-Meeker,L06,early twice,3,0.0,0.0
+Lu-Meeker,L06,early twice,4,0.0,0.0
+Lu-Meeker,L06,early twice,5,0.0,0.0
+Lu-Meeker,L06,equal,2,0.0,0.0
+Lu-Meeker,L06,equal,3,0.0,0.0
+Lu-Meeker,L06,equal,4,0.0,0.0
+Lu-Meeker,L06,equal,5,0.0,0.0
+Lu-Meeker,L06,late twice,2,0.0,0.0
+Lu-Meeker,L06,late twice,3,0.0,0.0
+Lu-Meeker,L06,late twice,4,3.637978807091713e-12,1.2126596023639044e-16
+Lu-Meeker,L06,late twice,5,0.0,0.0
+Lu-Meeker,L07,early twice,2,0.0,0.0
+Lu-Meeker,L07,early twice,3,0.0,0.0
+Lu-Meeker,L07,early twice,4,0.0,0.0
+Lu-Meeker,L07,early twice,5,0.0,0.0
+Lu-Meeker,L07,equal,2,0.0,0.0
+Lu-Meeker,L07,equal,3,0.0,0.0
+Lu-Meeker,L07,equal,4,0.0,0.0
+Lu-Meeker,L07,equal,5,0.0,0.0
+Lu-Meeker,L07,late twice,2,0.0,0.0
+Lu-Meeker,L07,late twice,3,0.0,0.0
+Lu-Meeker,L07,late twice,4,0.0,0.0
+Lu-Meeker,L07,late twice,5,0.0,0.0
+Lu-Meeker,L08,early twice,2,0.0,0.0
+Lu-Meeker,L08,early twice,3,0.0,0.0
+Lu-Meeker,L08,early twice,4,0.0,0.0
+Lu-Meeker,L08,early twice,5,0.0,0.0
+Lu-Meeker,L08,equal,2,0.0,0.0
+Lu-Meeker,L08,equal,3,0.0,0.0
+Lu-Meeker,L08,equal,4,0.0,0.0
+Lu-Meeker,L08,equal,5,0.0,0.0
+Lu-Meeker,L08,late twice,2,0.0,0.0
+Lu-Meeker,L08,late twice,3,0.0,0.0
+Lu-Meeker,L08,late twice,4,0.0,0.0
+Lu-Meeker,L08,late twice,5,0.0,0.0
+Lu-Meeker,L09,early twice,2,0.0,0.0
+Lu-Meeker,L09,early twice,3,0.0,0.0
+Lu-Meeker,L09,early twice,4,0.0,0.0
+Lu-Meeker,L09,early twice,5,0.0,0.0
+Lu-Meeker,L09,equal,2,0.0,0.0
+Lu-Meeker,L09,equal,3,0.0,0.0
+Lu-Meeker,L09,equal,4,0.0,0.0
+Lu-Meeker,L09,equal,5,0.0,0.0
+Lu-Meeker,L09,late twice,2,0.0,0.0
+Lu-Meeker,L09,late twice,3,0.0,0.0
+Lu-Meeker,L09,late twice,4,0.0,0.0
+Lu-Meeker,L09,late twice,5,0.0,0.0
+Lu-Meeker,L10,early twice,2,0.0,0.0
+Lu-Meeker,L10,early twice,3,0.0,0.0
+Lu-Meeker,L10,early twice,4,0.0,0.0
+Lu-Meeker,L10,early twice,5,0.0,0.0
+Lu-Meeker,L10,equal,2,0.0,0.0
+Lu-Meeker,L10,equal,3,0.0,0.0
+Lu-Meeker,L10,equal,4,0.0,0.0
+Lu-Meeker,L10,equal,5,0.0,0.0
+Lu-Meeker,L10,late twice,2,0.0,0.0
+Lu-Meeker,L10,late twice,3,0.0,0.0
+Lu-Meeker,L10,late twice,4,0.0,0.0
+Lu-Meeker,L10,late twice,5,0.0,0.0
+Lu-Meeker,L11,early twice,2,0.0,0.0
+Lu-Meeker,L11,early twice,3,0.0,0.0
+Lu-Meeker,L11,early twice,4,0.0,0.0
+Lu-Meeker,L11,early twice,5,0.0,0.0
+Lu-Meeker,L11,equal,2,0.0,0.0
+Lu-Meeker,L11,equal,3,0.0,0.0
+Lu-Meeker,L11,equal,4,0.0,0.0
+Lu-Meeker,L11,equal,5,0.0,0.0
+Lu-Meeker,L11,late twice,2,0.0,0.0
+Lu-Meeker,L11,late twice,3,0.0,0.0
+Lu-Meeker,L11,late twice,4,0.0,0.0
+Lu-Meeker,L11,late twice,5,0.0,0.0
+Lu-Meeker,L12,early twice,2,0.0,0.0
+Lu-Meeker,L12,early twice,3,0.0,0.0
+Lu-Meeker,L12,early twice,4,0.0,0.0
+Lu-Meeker,L12,equal,2,0.0,0.0
+Lu-Meeker,L12,equal,3,0.0,0.0
+Lu-Meeker,L12,equal,4,0.0,0.0
+Lu-Meeker,L12,late twice,2,0.0,0.0
+Lu-Meeker,L12,late twice,3,0.0,0.0
+Lu-Meeker,L12,late twice,4,0.0,0.0
+Lu-Meeker,L13,early twice,2,0.0,0.0
+Lu-Meeker,L13,early twice,3,0.0,0.0
+Lu-Meeker,L13,early twice,4,0.0,0.0
+Lu-Meeker,L13,early twice,5,1.4551915228366852e-11,3.637978807091713e-16
+Lu-Meeker,L13,equal,2,0.0,0.0
+Lu-Meeker,L13,equal,3,0.0,0.0
+Lu-Meeker,L13,equal,4,0.0,0.0
+Lu-Meeker,L13,equal,5,0.0,0.0
+Lu-Meeker,L13,late twice,2,0.0,0.0
+Lu-Meeker,L13,late twice,3,0.0,0.0
+Lu-Meeker,L13,late twice,4,1.4551915228366852e-11,3.637978807091713e-16
+Lu-Meeker,L13,late twice,5,1.4551915228366852e-11,3.637978807091713e-16
+Lu-Meeker,L14,early twice,2,0.0,0.0
+Lu-Meeker,L14,early twice,3,0.0,0.0
+Lu-Meeker,L14,early twice,4,0.0,0.0
+Lu-Meeker,L14,equal,2,0.0,0.0
+Lu-Meeker,L14,equal,3,0.0,0.0
+Lu-Meeker,L14,equal,4,0.0,0.0
+Lu-Meeker,L14,late twice,2,0.0,0.0
+Lu-Meeker,L14,late twice,3,0.0,0.0
+Lu-Meeker,L14,late twice,4,0.0,0.0
+Lu-Meeker,L15,early twice,2,0.0,0.0
+Lu-Meeker,L15,early twice,3,0.0,0.0
+Lu-Meeker,L15,early twice,4,0.0,0.0
+Lu-Meeker,L15,early twice,5,0.0,0.0
+Lu-Meeker,L15,equal,2,0.0,0.0
+Lu-Meeker,L15,equal,3,0.0,0.0
+Lu-Meeker,L15,equal,4,0.0,0.0
+Lu-Meeker,L15,equal,5,0.0,0.0
+Lu-Meeker,L15,late twice,2,0.0,0.0
+Lu-Meeker,L15,late twice,3,0.0,0.0
+Lu-Meeker,L15,late twice,4,0.0,0.0
+Lu-Meeker,L15,late twice,5,0.0,0.0
+Lu-Meeker,L16,early twice,2,0.0,0.0
+Lu-Meeker,L16,early twice,3,0.0,0.0
+Lu-Meeker,L16,early twice,4,0.0,0.0
+Lu-Meeker,L16,equal,2,0.0,0.0
+Lu-Meeker,L16,equal,3,0.0,0.0
+Lu-Meeker,L16,equal,4,0.0,0.0
+Lu-Meeker,L16,late twice,2,0.0,0.0
+Lu-Meeker,L16,late twice,3,0.0,0.0
+Lu-Meeker,L16,late twice,4,0.0,0.0
+Lu-Meeker,L17,early twice,2,0.0,0.0
+Lu-Meeker,L17,early twice,3,0.0,0.0
+Lu-Meeker,L17,early twice,4,0.0,0.0
+Lu-Meeker,L17,equal,2,0.0,0.0
+Lu-Meeker,L17,equal,3,0.0,0.0
+Lu-Meeker,L17,equal,4,0.0,0.0
+Lu-Meeker,L17,late twice,2,0.0,0.0
+Lu-Meeker,L17,late twice,3,0.0,0.0
+Lu-Meeker,L17,late twice,4,0.0,0.0
+Lu-Meeker,L18,early twice,2,0.0,0.0
+Lu-Meeker,L18,early twice,3,0.0,0.0
+Lu-Meeker,L18,equal,2,0.0,0.0
+Lu-Meeker,L18,equal,3,0.0,0.0
+Lu-Meeker,L18,late twice,2,0.0,0.0
+Lu-Meeker,L18,late twice,3,0.0,0.0
+Lu-Meeker,L19,early twice,2,0.0,0.0
+Lu-Meeker,L19,early twice,3,0.0,0.0
+Lu-Meeker,L19,equal,2,0.0,0.0
+Lu-Meeker,L19,equal,3,0.0,0.0
+Lu-Meeker,L19,late twice,2,0.0,0.0
+Lu-Meeker,L19,late twice,3,0.0,0.0
+Lu-Meeker,L20,early twice,2,0.0,0.0
+Lu-Meeker,L20,early twice,3,0.0,0.0
+Lu-Meeker,L20,equal,2,0.0,0.0
+Lu-Meeker,L20,equal,3,0.0,0.0
+Lu-Meeker,L20,late twice,2,0.0,0.0
+Lu-Meeker,L20,late twice,3,0.0,0.0
+Lu-Meeker,L21,early twice,2,0.0,0.0
+Lu-Meeker,L21,early twice,3,0.0,0.0
+Lu-Meeker,L21,equal,2,0.0,0.0
+Lu-Meeker,L21,equal,3,0.0,0.0
+Lu-Meeker,L21,late twice,2,0.0,0.0
+Lu-Meeker,L21,late twice,3,0.0,0.0
+NASA 7079,1O-1T,early twice,2,0.0,0.0
+NASA 7079,1O-1T,early twice,3,7.275957614183426e-12,3.1634598322536637e-16
+NASA 7079,1O-1T,early twice,4,7.275957614183426e-12,3.1634598322536637e-16
+NASA 7079,1O-1T,early twice,5,7.275957614183426e-12,3.1634598322536637e-16
+NASA 7079,1O-1T,equal,2,0.0,0.0
+NASA 7079,1O-1T,equal,3,0.0,0.0
+NASA 7079,1O-1T,equal,4,0.0,0.0
+NASA 7079,1O-1T,equal,5,0.0,0.0
+NASA 7079,1O-1T,late twice,2,0.0,0.0
+NASA 7079,1O-1T,late twice,3,0.0,0.0
+NASA 7079,1O-1T,late twice,4,0.0,0.0
+NASA 7079,1O-1T,late twice,5,0.0,0.0
+NASA 7079,1O-2L,early twice,2,0.0,0.0
+NASA 7079,1O-2L,equal,2,0.0,0.0
+NASA 7079,1O-2L,late twice,2,0.0,0.0
+NASA 7079,1O-2T,early twice,2,0.0,0.0
+NASA 7079,1O-2T,equal,2,0.0,0.0
+NASA 7079,1O-2T,late twice,2,0.0,0.0
+NASA 7079,1P-1T,early twice,2,0.0,0.0
+NASA 7079,1P-1T,early twice,3,0.0,0.0
+NASA 7079,1P-1T,equal,2,0.0,0.0
+NASA 7079,1P-1T,equal,3,0.0,0.0
+NASA 7079,1P-1T,late twice,2,0.0,0.0
+NASA 7079,1P-1T,late twice,3,0.0,0.0
+NASA 7079,1P-2L,early twice,2,0.0,0.0
+NASA 7079,1P-2L,early twice,3,0.0,0.0
+NASA 7079,1P-2L,equal,2,0.0,0.0
+NASA 7079,1P-2L,equal,3,0.0,0.0
+NASA 7079,1P-2L,late twice,2,0.0,0.0
+NASA 7079,1P-2L,late twice,3,0.0,0.0
+NASA 7079,1U-1L,early twice,2,0.0,0.0
+NASA 7079,1U-1L,equal,2,0.0,0.0
+NASA 7079,1U-1L,late twice,2,0.0,0.0
+NASA 7079,1U-1T,early twice,2,0.0,0.0
+NASA 7079,1U-1T,equal,2,0.0,0.0
+NASA 7079,1U-1T,late twice,2,0.0,0.0
+NASA 7079,1U-2L,early twice,2,0.0,0.0
+NASA 7079,1U-2L,equal,2,0.0,0.0
+NASA 7079,1U-2L,late twice,2,0.0,0.0
+NASA 7079,1U-2T,early twice,2,0.0,0.0
+NASA 7079,1U-2T,early twice,3,0.0,0.0
+NASA 7079,1U-2T,equal,2,0.0,0.0
+NASA 7079,1U-2T,equal,3,0.0,0.0
+NASA 7079,1U-2T,late twice,2,0.0,0.0
+NASA 7079,1U-2T,late twice,3,0.0,0.0
+NASA 7079,2O-1T,early twice,2,0.0,0.0
+NASA 7079,2O-1T,early twice,3,0.0,0.0
+NASA 7079,2O-1T,early twice,4,0.0,0.0
+NASA 7079,2O-1T,early twice,5,0.0,0.0
+NASA 7079,2O-1T,equal,2,0.0,0.0
+NASA 7079,2O-1T,equal,3,0.0,0.0
+NASA 7079,2O-1T,equal,4,0.0,0.0
+NASA 7079,2O-1T,equal,5,0.0,0.0
+NASA 7079,2O-1T,late twice,2,0.0,0.0
+NASA 7079,2O-1T,late twice,3,0.0,0.0
+NASA 7079,2O-1T,late twice,4,0.0,0.0
+NASA 7079,2O-1T,late twice,5,0.0,0.0
+NASA 7079,2O-2T,early twice,2,0.0,0.0
+NASA 7079,2O-2T,early twice,3,0.0,0.0
+NASA 7079,2O-2T,early twice,4,0.0,0.0
+NASA 7079,2O-2T,early twice,5,0.0,0.0
+NASA 7079,2O-2T,equal,2,0.0,0.0
+NASA 7079,2O-2T,equal,3,0.0,0.0
+NASA 7079,2O-2T,equal,4,0.0,0.0
+NASA 7079,2O-2T,equal,5,0.0,0.0
+NASA 7079,2O-2T,late twice,2,0.0,0.0
+NASA 7079,2O-2T,late twice,3,0.0,0.0
+NASA 7079,2O-2T,late twice,4,0.0,0.0
+NASA 7079,2O-2T,late twice,5,0.0,0.0
+NASA 7079,2P-2T,early twice,2,0.0,0.0
+NASA 7079,2P-2T,early twice,3,7.275957614183426e-12,2.4253192047278088e-16
+NASA 7079,2P-2T,early twice,4,7.275957614183426e-12,2.4253192047278088e-16
+NASA 7079,2P-2T,equal,2,0.0,0.0
+NASA 7079,2P-2T,equal,3,7.275957614183426e-12,2.4253192047278088e-16
+NASA 7079,2P-2T,equal,4,7.275957614183426e-12,2.4253192047278088e-16
+NASA 7079,2P-2T,late twice,2,0.0,0.0
+NASA 7079,2P-2T,late twice,3,0.0,0.0
+NASA 7079,2P-2T,late twice,4,0.0,0.0
+NASA 7079,2P-3L,early twice,2,0.0,0.0
+NASA 7079,2P-3L,equal,2,0.0,0.0
+NASA 7079,2P-3L,late twice,2,0.0,0.0
+NASA 7079,2U-1T,early twice,2,0.0,0.0
+NASA 7079,2U-1T,early twice,3,0.0,0.0
+NASA 7079,2U-1T,early twice,4,0.0,0.0
+NASA 7079,2U-1T,equal,2,0.0,0.0
+NASA 7079,2U-1T,equal,3,0.0,0.0
+NASA 7079,2U-1T,equal,4,0.0,0.0
+NASA 7079,2U-1T,late twice,2,0.0,0.0
+NASA 7079,2U-1T,late twice,3,0.0,0.0
+NASA 7079,2U-1T,late twice,4,0.0,0.0
+NASA 7079,2U-3L,early twice,2,0.0,0.0
+NASA 7079,2U-3L,equal,2,0.0,0.0
+NASA 7079,2U-3L,late twice,2,0.0,0.0
+NASA 7079,5O-1T,early twice,2,0.0,0.0
+NASA 7079,5O-1T,early twice,3,0.0,0.0
+NASA 7079,5O-1T,early twice,4,0.0,0.0
+NASA 7079,5O-1T,early twice,5,0.0,0.0
+NASA 7079,5O-1T,equal,2,0.0,0.0
+NASA 7079,5O-1T,equal,3,0.0,0.0
+NASA 7079,5O-1T,equal,4,0.0,0.0
+NASA 7079,5O-1T,equal,5,0.0,0.0
+NASA 7079,5O-1T,late twice,2,0.0,0.0
+NASA 7079,5O-1T,late twice,3,0.0,0.0
+NASA 7079,5O-1T,late twice,4,0.0,0.0
+NASA 7079,5O-1T,late twice,5,0.0,0.0
+NASA 7079,5O-2L,early twice,2,0.0,0.0
+NASA 7079,5O-2L,equal,2,0.0,0.0
+NASA 7079,5O-2L,late twice,2,0.0,0.0
+NASA 7079,5O-2T,early twice,2,0.0,0.0
+NASA 7079,5O-2T,early twice,3,0.0,0.0
+NASA 7079,5O-2T,early twice,4,0.0,0.0
+NASA 7079,5O-2T,equal,2,0.0,0.0
+NASA 7079,5O-2T,equal,3,0.0,0.0
+NASA 7079,5O-2T,equal,4,0.0,0.0
+NASA 7079,5O-2T,late twice,2,0.0,0.0
+NASA 7079,5O-2T,late twice,3,0.0,0.0
+NASA 7079,5O-2T,late twice,4,0.0,0.0
+NASA 7079,5P-1L,early twice,2,0.0,0.0
+NASA 7079,5P-1L,early twice,3,1.8189894035458565e-12,3.0316490059097607e-16
+NASA 7079,5P-1L,equal,2,0.0,0.0
+NASA 7079,5P-1L,equal,3,1.8189894035458565e-12,3.0316490059097607e-16
+NASA 7079,5P-1L,late twice,2,0.0,0.0
+NASA 7079,5P-1L,late twice,3,0.0,0.0
+NASA 7079,5P-1T,early twice,2,0.0,0.0
+NASA 7079,5P-1T,early twice,3,1.4551915228366852e-11,2.9103830456733706e-16
+NASA 7079,5P-1T,early twice,4,1.4551915228366852e-11,2.9103830456733706e-16
+NASA 7079,5P-1T,equal,2,0.0,0.0
+NASA 7079,5P-1T,equal,3,1.4551915228366852e-11,2.9103830456733706e-16
+NASA 7079,5P-1T,equal,4,1.4551915228366852e-11,2.9103830456733706e-16
+NASA 7079,5P-1T,late twice,2,0.0,0.0
+NASA 7079,5P-1T,late twice,3,0.0,0.0
+NASA 7079,5P-1T,late twice,4,0.0,0.0
+NASA 7079,5P-2L,early twice,2,0.0,0.0
+NASA 7079,5P-2L,equal,2,0.0,0.0
+NASA 7079,5P-2L,late twice,2,0.0,0.0
+NASA 7079,5P-2T,early twice,2,0.0,0.0
+NASA 7079,5P-2T,equal,2,0.0,0.0
+NASA 7079,5P-2T,late twice,2,0.0,0.0
+NASA 7079,5P-3L,early twice,2,0.0,0.0
+NASA 7079,5P-3L,equal,2,0.0,0.0
+NASA 7079,5P-3L,late twice,2,0.0,0.0
+NASA 7079,5U-1T,early twice,2,0.0,0.0
+NASA 7079,5U-1T,early twice,3,0.0,0.0
+NASA 7079,5U-1T,early twice,4,0.0,0.0
+NASA 7079,5U-1T,early twice,5,0.0,0.0
+NASA 7079,5U-1T,equal,2,0.0,0.0
+NASA 7079,5U-1T,equal,3,0.0,0.0
+NASA 7079,5U-1T,equal,4,0.0,0.0
+NASA 7079,5U-1T,equal,5,0.0,0.0
+NASA 7079,5U-1T,late twice,2,0.0,0.0
+NASA 7079,5U-1T,late twice,3,0.0,0.0
+NASA 7079,5U-1T,late twice,4,0.0,0.0
+NASA 7079,5U-1T,late twice,5,0.0,0.0
+NASA 7079,5U-2T,early twice,2,0.0,0.0
+NASA 7079,5U-2T,equal,2,0.0,0.0
+NASA 7079,5U-2T,late twice,2,0.0,0.0
+NASA 7079,6O-1T,early twice,2,0.0,0.0
+NASA 7079,6O-1T,early twice,3,0.0,0.0
+NASA 7079,6O-1T,early twice,4,0.0,0.0
+NASA 7079,6O-1T,early twice,5,0.0,0.0
+NASA 7079,6O-1T,equal,2,0.0,0.0
+NASA 7079,6O-1T,equal,3,0.0,0.0
+NASA 7079,6O-1T,equal,4,0.0,0.0
+NASA 7079,6O-1T,equal,5,0.0,0.0
+NASA 7079,6O-1T,late twice,2,0.0,0.0
+NASA 7079,6O-1T,late twice,3,0.0,0.0
+NASA 7079,6O-1T,late twice,4,0.0,0.0
+NASA 7079,6O-1T,late twice,5,0.0,0.0
+NASA 7079,6O-2T,early twice,2,0.0,0.0
+NASA 7079,6O-2T,equal,2,0.0,0.0
+NASA 7079,6O-2T,late twice,2,0.0,0.0
+NASA 7079,6O-3L,early twice,2,0.0,0.0
+NASA 7079,6O-3L,equal,2,0.0,0.0
+NASA 7079,6O-3L,late twice,2,0.0,0.0
+NASA 7079,6P-1L,early twice,2,0.0,0.0
+NASA 7079,6P-1L,equal,2,0.0,0.0
+NASA 7079,6P-1L,late twice,2,0.0,0.0
+NASA 7079,6P-1T,early twice,2,0.0,0.0
+NASA 7079,6P-1T,early twice,3,0.0,0.0
+NASA 7079,6P-1T,early twice,4,0.0,0.0
+NASA 7079,6P-1T,equal,2,0.0,0.0
+NASA 7079,6P-1T,equal,3,0.0,0.0
+NASA 7079,6P-1T,equal,4,0.0,0.0
+NASA 7079,6P-1T,late twice,2,0.0,0.0
+NASA 7079,6P-1T,late twice,3,0.0,0.0
+NASA 7079,6P-1T,late twice,4,0.0,0.0
+NASA 7079,6P-2T,early twice,2,0.0,0.0
+NASA 7079,6P-2T,early twice,3,0.0,0.0
+NASA 7079,6P-2T,early twice,4,0.0,0.0
+NASA 7079,6P-2T,equal,2,0.0,0.0
+NASA 7079,6P-2T,equal,3,0.0,0.0
+NASA 7079,6P-2T,equal,4,0.0,0.0
+NASA 7079,6P-2T,late twice,2,0.0,0.0
+NASA 7079,6P-2T,late twice,3,0.0,0.0
+NASA 7079,6P-2T,late twice,4,0.0,0.0
+NASA 7079,6P-3L,early twice,2,0.0,0.0
+NASA 7079,6P-3L,equal,2,0.0,0.0
+NASA 7079,6P-3L,late twice,2,0.0,0.0
+NASA 7079,6U-1L,early twice,2,0.0,0.0
+NASA 7079,6U-1L,equal,2,0.0,0.0
+NASA 7079,6U-1L,late twice,2,0.0,0.0
+NASA 7079,6U-1T,early twice,2,0.0,0.0
+NASA 7079,6U-1T,early twice,3,0.0,0.0
+NASA 7079,6U-1T,early twice,4,0.0,0.0
+NASA 7079,6U-1T,early twice,5,0.0,0.0
+NASA 7079,6U-1T,early twice,6,0.0,0.0
+NASA 7079,6U-1T,equal,2,0.0,0.0
+NASA 7079,6U-1T,equal,3,0.0,0.0
+NASA 7079,6U-1T,equal,4,0.0,0.0
+NASA 7079,6U-1T,equal,5,0.0,0.0
+NASA 7079,6U-1T,equal,6,0.0,0.0
+NASA 7079,6U-1T,late twice,2,0.0,0.0
+NASA 7079,6U-1T,late twice,3,0.0,0.0
+NASA 7079,6U-1T,late twice,4,0.0,0.0
+NASA 7079,6U-1T,late twice,5,0.0,0.0
+NASA 7079,6U-1T,late twice,6,0.0,0.0
+NASA 7079,6U-3L,early twice,2,0.0,0.0
+NASA 7079,6U-3L,equal,2,0.0,0.0
+NASA 7079,6U-3L,late twice,2,0.0,0.0
+NASA 7079,CNL-1O,early twice,2,0.0,0.0
+NASA 7079,CNL-1O,early twice,3,0.0,0.0
+NASA 7079,CNL-1O,equal,2,0.0,0.0
+NASA 7079,CNL-1O,equal,3,0.0,0.0
+NASA 7079,CNL-1O,late twice,2,0.0,0.0
+NASA 7079,CNL-1O,late twice,3,0.0,0.0
+NASA 7079,CNL-1P,early twice,2,0.0,0.0
+NASA 7079,CNL-1P,early twice,3,0.0,0.0
+NASA 7079,CNL-1P,equal,2,0.0,0.0
+NASA 7079,CNL-1P,equal,3,0.0,0.0
+NASA 7079,CNL-1P,late twice,2,0.0,0.0
+NASA 7079,CNL-1P,late twice,3,0.0,0.0
+NASA 7079,CNL-1U,early twice,2,0.0,0.0
+NASA 7079,CNL-1U,early twice,3,0.0,0.0
+NASA 7079,CNL-1U,early twice,4,0.0,0.0
+NASA 7079,CNL-1U,early twice,5,0.0,0.0
+NASA 7079,CNL-1U,equal,2,0.0,0.0
+NASA 7079,CNL-1U,equal,3,0.0,0.0
+NASA 7079,CNL-1U,equal,4,0.0,0.0
+NASA 7079,CNL-1U,equal,5,0.0,0.0
+NASA 7079,CNL-1U,late twice,2,0.0,0.0
+NASA 7079,CNL-1U,late twice,3,0.0,0.0
+NASA 7079,CNL-1U,late twice,4,0.0,0.0
+NASA 7079,CNL-1U,late twice,5,0.0,0.0
+NASA 7079,CNL-2O,early twice,2,0.0,0.0
+NASA 7079,CNL-2O,early twice,3,0.0,0.0
+NASA 7079,CNL-2O,early twice,4,0.0,0.0
+NASA 7079,CNL-2O,early twice,5,0.0,0.0
+NASA 7079,CNL-2O,equal,2,0.0,0.0
+NASA 7079,CNL-2O,equal,3,0.0,0.0
+NASA 7079,CNL-2O,equal,4,0.0,0.0
+NASA 7079,CNL-2O,equal,5,0.0,0.0
+NASA 7079,CNL-2O,late twice,2,0.0,0.0
+NASA 7079,CNL-2O,late twice,3,0.0,0.0
+NASA 7079,CNL-2O,late twice,4,0.0,0.0
+NASA 7079,CNL-2O,late twice,5,0.0,0.0
+NASA 7079,CNL-2P,early twice,2,0.0,0.0
+NASA 7079,CNL-2P,equal,2,0.0,0.0
+NASA 7079,CNL-2P,late twice,2,0.0,0.0
+NASA 7079,CNL-2U,early twice,2,0.0,0.0
+NASA 7079,CNL-2U,equal,2,0.0,0.0
+NASA 7079,CNL-2U,late twice,2,0.0,0.0
+NASA 7079,CNL-5O,early twice,2,0.0,0.0
+NASA 7079,CNL-5O,equal,2,0.0,0.0
+NASA 7079,CNL-5O,late twice,2,0.0,0.0
+NASA 7079,CNL-5P,early twice,2,0.0,0.0
+NASA 7079,CNL-5P,equal,2,0.0,0.0
+NASA 7079,CNL-5P,late twice,2,0.0,0.0
+NASA 7079,CNL-5U,early twice,2,0.0,0.0
+NASA 7079,CNL-5U,equal,2,0.0,0.0
+NASA 7079,CNL-5U,late twice,2,0.0,0.0
+NASA 7079,CNL-6P,early twice,2,0.0,0.0
+NASA 7079,CNL-6P,equal,2,0.0,0.0
+NASA 7079,CNL-6P,late twice,2,0.0,0.0
+NASA 7079,CNL-6U,early twice,2,0.0,0.0
+NASA 7079,CNL-6U,equal,2,0.0,0.0
+NASA 7079,CNL-6U,late twice,2,0.0,0.0
+Oklahoma MT,MT1,early twice,2,0.0,0.0
+Oklahoma MT,MT1,early twice,3,0.0,0.0
+Oklahoma MT,MT1,early twice,4,0.0,0.0
+Oklahoma MT,MT1,early twice,5,0.0,0.0
+Oklahoma MT,MT1,equal,2,0.0,0.0
+Oklahoma MT,MT1,equal,3,0.0,0.0
+Oklahoma MT,MT1,equal,4,0.0,0.0
+Oklahoma MT,MT1,equal,5,0.0,0.0
+Oklahoma MT,MT1,late twice,2,0.0,0.0
+Oklahoma MT,MT1,late twice,3,0.0,0.0
+Oklahoma MT,MT1,late twice,4,0.0,0.0
+Oklahoma MT,MT1,late twice,5,0.0,0.0
+Oklahoma MT,MT2,early twice,2,0.0,0.0
+Oklahoma MT,MT2,early twice,3,0.0,0.0
+Oklahoma MT,MT2,early twice,4,0.0,0.0
+Oklahoma MT,MT2,early twice,5,0.0,0.0
+Oklahoma MT,MT2,early twice,6,0.0,0.0
+Oklahoma MT,MT2,equal,2,0.0,0.0
+Oklahoma MT,MT2,equal,3,0.0,0.0
+Oklahoma MT,MT2,equal,4,0.0,0.0
+Oklahoma MT,MT2,equal,5,0.0,0.0
+Oklahoma MT,MT2,equal,6,0.0,0.0
+Oklahoma MT,MT2,late twice,2,0.0,0.0
+Oklahoma MT,MT2,late twice,3,0.0,0.0
+Oklahoma MT,MT2,late twice,4,0.0,0.0
+Oklahoma MT,MT2,late twice,5,0.0,0.0
+Oklahoma MT,MT2,late twice,6,0.0,0.0
+Oklahoma MT,MT3,early twice,2,0.0,0.0
+Oklahoma MT,MT3,early twice,3,0.0,0.0
+Oklahoma MT,MT3,early twice,4,0.0,0.0
+Oklahoma MT,MT3,early twice,5,0.0,0.0
+Oklahoma MT,MT3,early twice,6,0.0,0.0
+Oklahoma MT,MT3,equal,2,0.0,0.0
+Oklahoma MT,MT3,equal,3,0.0,0.0
+Oklahoma MT,MT3,equal,4,0.0,0.0
+Oklahoma MT,MT3,equal,5,0.0,0.0
+Oklahoma MT,MT3,equal,6,0.0,0.0
+Oklahoma MT,MT3,late twice,2,0.0,0.0
+Oklahoma MT,MT3,late twice,3,0.0,0.0
+Oklahoma MT,MT3,late twice,4,0.0,0.0
+Oklahoma MT,MT3,late twice,5,0.0,0.0
+Oklahoma MT,MT3,late twice,6,0.0,0.0
+Oklahoma MT,MT4,early twice,2,0.0,0.0
+Oklahoma MT,MT4,early twice,3,0.0,0.0
+Oklahoma MT,MT4,equal,2,0.0,0.0
+Oklahoma MT,MT4,equal,3,0.0,0.0
+Oklahoma MT,MT4,late twice,2,0.0,0.0
+Oklahoma MT,MT4,late twice,3,0.0,0.0
+Oklahoma MT,MT5,early twice,2,0.0,0.0
+Oklahoma MT,MT5,early twice,3,0.0,0.0
+Oklahoma MT,MT5,early twice,4,0.0,0.0
+Oklahoma MT,MT5,early twice,5,0.0,0.0
+Oklahoma MT,MT5,early twice,6,0.0,0.0
+Oklahoma MT,MT5,equal,2,0.0,0.0
+Oklahoma MT,MT5,equal,3,0.0,0.0
+Oklahoma MT,MT5,equal,4,0.0,0.0
+Oklahoma MT,MT5,equal,5,0.0,0.0
+Oklahoma MT,MT5,equal,6,0.0,0.0
+Oklahoma MT,MT5,late twice,2,0.0,0.0
+Oklahoma MT,MT5,late twice,3,0.0,0.0
+Oklahoma MT,MT5,late twice,4,0.0,0.0
+Oklahoma MT,MT5,late twice,5,0.0,0.0
+Oklahoma MT,MT5,late twice,6,0.0,0.0
+S460,CT01,early twice,2,0.0,0.0
+S460,CT01,early twice,3,0.0,0.0
+S460,CT01,early twice,4,0.0,0.0
+S460,CT01,early twice,5,216.37496108226833,0.07212498702742277
+S460,CT01,equal,2,0.0,0.0
+S460,CT01,equal,3,0.0,0.0
+S460,CT01,equal,4,272.510741453003,0.09083691381766766
+S460,CT01,equal,5,850.1581497241023,0.28338604990803407
+S460,CT01,late twice,2,0.0,0.0
+S460,CT01,late twice,3,0.0,0.0
+S460,CT01,late twice,4,0.0,0.0
+S460,CT01,late twice,5,220.39553223466373,0.07346517741155457
+S460,CT02,early twice,2,0.0,0.0
+S460,CT02,early twice,3,0.0,0.0
+S460,CT02,early twice,4,0.0,0.0
+S460,CT02,early twice,5,0.0,0.0
+S460,CT02,equal,2,0.0,0.0
+S460,CT02,equal,3,0.0,0.0
+S460,CT02,equal,4,0.0,0.0
+S460,CT02,equal,5,0.0,0.0
+S460,CT02,late twice,2,0.0,0.0
+S460,CT02,late twice,3,0.0,0.0
+S460,CT02,late twice,4,0.0,0.0
+S460,CT02,late twice,5,0.0,0.0
+S460,CT03,early twice,2,0.0,0.0
+S460,CT03,early twice,3,0.0,0.0
+S460,CT03,early twice,4,0.0,0.0
+S460,CT03,early twice,5,0.0,0.0
+S460,CT03,early twice,6,0.0,0.0
+S460,CT03,equal,2,0.0,0.0
+S460,CT03,equal,3,0.0,0.0
+S460,CT03,equal,4,0.0,0.0
+S460,CT03,equal,5,0.0,0.0
+S460,CT03,equal,6,0.0,0.0
+S460,CT03,late twice,2,0.0,0.0
+S460,CT03,late twice,3,0.0,0.0
+S460,CT03,late twice,4,0.0,0.0
+S460,CT03,late twice,5,0.0,0.0
+S460,CT03,late twice,6,0.0,0.0
+S460,CT04,early twice,2,0.0,0.0
+S460,CT04,early twice,3,0.0,0.0
+S460,CT04,early twice,4,0.0,0.0
+S460,CT04,early twice,5,0.0,0.0
+S460,CT04,equal,2,0.0,0.0
+S460,CT04,equal,3,0.0,0.0
+S460,CT04,equal,4,0.0,0.0
+S460,CT04,equal,5,0.0,0.0
+S460,CT04,late twice,2,0.0,0.0
+S460,CT04,late twice,3,0.0,0.0
+S460,CT04,late twice,4,0.0,0.0
+S460,CT04,late twice,5,0.0,0.0
+S460,CT05,early twice,2,0.0,0.0
+S460,CT05,early twice,3,0.0,0.0
+S460,CT05,early twice,4,0.0,0.0
+S460,CT05,early twice,5,0.0,0.0
+S460,CT05,early twice,6,0.0,0.0
+S460,CT05,equal,2,0.0,0.0
+S460,CT05,equal,3,0.0,0.0
+S460,CT05,equal,4,0.0,0.0
+S460,CT05,equal,5,0.0,0.0
+S460,CT05,equal,6,0.0,0.0
+S460,CT05,late twice,2,0.0,0.0
+S460,CT05,late twice,3,0.0,0.0
+S460,CT05,late twice,4,0.0,0.0
+S460,CT05,late twice,5,0.0,0.0
+S460,CT05,late twice,6,0.0,0.0
+S460,CT06,early twice,2,0.0,0.0
+S460,CT06,early twice,3,0.0,0.0
+S460,CT06,early twice,4,0.0,0.0
+S460,CT06,early twice,5,0.0,0.0
+S460,CT06,early twice,6,0.0,0.0
+S460,CT06,equal,2,0.0,0.0
+S460,CT06,equal,3,0.0,0.0
+S460,CT06,equal,4,0.0,0.0
+S460,CT06,equal,5,0.0,0.0
+S460,CT06,equal,6,0.0,0.0
+S460,CT06,late twice,2,0.0,0.0
+S460,CT06,late twice,3,0.0,0.0
+S460,CT06,late twice,4,0.0,0.0
+S460,CT06,late twice,5,0.0,0.0
+S460,CT06,late twice,6,0.0,0.0
+Virkler,V08,early twice,2,0.0,0.0
+Virkler,V08,early twice,3,0.0,0.0
+Virkler,V08,early twice,4,0.0,0.0
+Virkler,V08,early twice,5,0.0,0.0
+Virkler,V08,early twice,6,0.0,0.0
+Virkler,V08,equal,2,0.0,0.0
+Virkler,V08,equal,3,0.0,0.0
+Virkler,V08,equal,4,0.0,0.0
+Virkler,V08,equal,5,0.0,0.0
+Virkler,V08,equal,6,0.0,0.0
+Virkler,V08,late twice,2,0.0,0.0
+Virkler,V08,late twice,3,0.0,0.0
+Virkler,V08,late twice,4,0.0,0.0
+Virkler,V08,late twice,5,0.0,0.0
+Virkler,V08,late twice,6,0.0,0.0
+Virkler,V09,early twice,2,0.0,0.0
+Virkler,V09,early twice,3,0.0,0.0
+Virkler,V09,early twice,4,0.0,0.0
+Virkler,V09,early twice,5,0.0,0.0
+Virkler,V09,early twice,6,0.0,0.0
+Virkler,V09,equal,2,0.0,0.0
+Virkler,V09,equal,3,0.0,0.0
+Virkler,V09,equal,4,0.0,0.0
+Virkler,V09,equal,5,0.0,0.0
+Virkler,V09,equal,6,0.0,0.0
+Virkler,V09,late twice,2,0.0,0.0
+Virkler,V09,late twice,3,0.0,0.0
+Virkler,V09,late twice,4,0.0,0.0
+Virkler,V09,late twice,5,0.0,0.0
+Virkler,V09,late twice,6,0.0,0.0
+Virkler,V10,early twice,2,0.0,0.0
+Virkler,V10,early twice,3,0.0,0.0
+Virkler,V10,early twice,4,0.0,0.0
+Virkler,V10,early twice,5,0.0,0.0
+Virkler,V10,early twice,6,0.0,0.0
+Virkler,V10,equal,2,0.0,0.0
+Virkler,V10,equal,3,0.0,0.0
+Virkler,V10,equal,4,0.0,0.0
+Virkler,V10,equal,5,0.0,0.0
+Virkler,V10,equal,6,0.0,0.0
+Virkler,V10,late twice,2,0.0,0.0
+Virkler,V10,late twice,3,0.0,0.0
+Virkler,V10,late twice,4,0.0,0.0
+Virkler,V10,late twice,5,0.0,0.0
+Virkler,V10,late twice,6,0.0,0.0
+Virkler,V13,early twice,2,0.0,0.0
+Virkler,V13,early twice,3,0.0,0.0
+Virkler,V13,early twice,4,0.0,0.0
+Virkler,V13,early twice,5,0.0,0.0
+Virkler,V13,early twice,6,0.0,0.0
+Virkler,V13,equal,2,0.0,0.0
+Virkler,V13,equal,3,0.0,0.0
+Virkler,V13,equal,4,0.0,0.0
+Virkler,V13,equal,5,0.0,0.0
+Virkler,V13,equal,6,0.0,0.0
+Virkler,V13,late twice,2,0.0,0.0
+Virkler,V13,late twice,3,0.0,0.0
+Virkler,V13,late twice,4,0.0,0.0
+Virkler,V13,late twice,5,0.0,0.0
+Virkler,V13,late twice,6,0.0,0.0
+Virkler,V16,early twice,2,0.0,0.0
+Virkler,V16,early twice,3,0.0,0.0
+Virkler,V16,early twice,4,0.0,0.0
+Virkler,V16,early twice,5,0.0,0.0
+Virkler,V16,early twice,6,0.0,0.0
+Virkler,V16,equal,2,0.0,0.0
+Virkler,V16,equal,3,2.9103830456733704e-11,3.0557448270984433e-16
+Virkler,V16,equal,4,2.9103830456733704e-11,3.0557448270984433e-16
+Virkler,V16,equal,5,2.9103830456733704e-11,3.0557448270984433e-16
+Virkler,V16,equal,6,2.9103830456733704e-11,3.0557448270984433e-16
+Virkler,V16,late twice,2,0.0,0.0
+Virkler,V16,late twice,3,0.0,0.0
+Virkler,V16,late twice,4,0.0,0.0
+Virkler,V16,late twice,5,0.0,0.0
+Virkler,V16,late twice,6,0.0,0.0
+Virkler,V20,early twice,2,0.0,0.0
+Virkler,V20,early twice,3,0.0,0.0
+Virkler,V20,early twice,4,0.0,0.0
+Virkler,V20,early twice,5,0.0,0.0
+Virkler,V20,early twice,6,0.0,0.0
+Virkler,V20,equal,2,0.0,0.0
+Virkler,V20,equal,3,2.9103830456733704e-11,2.9534742347584966e-16
+Virkler,V20,equal,4,2.9103830456733704e-11,2.9534742347584966e-16
+Virkler,V20,equal,5,2.9103830456733704e-11,2.9534742347584966e-16
+Virkler,V20,equal,6,2.9103830456733704e-11,2.9534742347584966e-16
+Virkler,V20,late twice,2,0.0,0.0
+Virkler,V20,late twice,3,0.0,0.0
+Virkler,V20,late twice,4,0.0,0.0
+Virkler,V20,late twice,5,0.0,0.0
+Virkler,V20,late twice,6,0.0,0.0
+Virkler,V24,early twice,2,0.0,0.0
+Virkler,V24,early twice,3,0.0,0.0
+Virkler,V24,early twice,4,0.0,0.0
+Virkler,V24,early twice,5,0.0,0.0
+Virkler,V24,early twice,6,0.0,0.0
+Virkler,V24,equal,2,0.0,0.0
+Virkler,V24,equal,3,0.0,0.0
+Virkler,V24,equal,4,0.0,0.0
+Virkler,V24,equal,5,0.0,0.0
+Virkler,V24,equal,6,0.0,0.0
+Virkler,V24,late twice,2,0.0,0.0
+Virkler,V24,late twice,3,0.0,0.0
+Virkler,V24,late twice,4,0.0,0.0
+Virkler,V24,late twice,5,0.0,0.0
+Virkler,V24,late twice,6,0.0,0.0
+Virkler,V25,early twice,2,0.0,0.0
+Virkler,V25,early twice,3,0.0,0.0
+Virkler,V25,early twice,4,0.0,0.0
+Virkler,V25,early twice,5,0.0,0.0
+Virkler,V25,early twice,6,0.0,0.0
+Virkler,V25,equal,2,0.0,0.0
+Virkler,V25,equal,3,0.0,0.0
+Virkler,V25,equal,4,0.0,0.0
+Virkler,V25,equal,5,0.0,0.0
+Virkler,V25,equal,6,0.0,0.0
+Virkler,V25,late twice,2,0.0,0.0
+Virkler,V25,late twice,3,0.0,0.0
+Virkler,V25,late twice,4,0.0,0.0
+Virkler,V25,late twice,5,0.0,0.0
+Virkler,V25,late twice,6,0.0,0.0
+Virkler,V26,early twice,2,0.0,0.0
+Virkler,V26,early twice,3,0.0,0.0
+Virkler,V26,early twice,4,0.0,0.0
+Virkler,V26,early twice,5,0.0,0.0
+Virkler,V26,early twice,6,0.0,0.0
+Virkler,V26,equal,2,0.0,0.0
+Virkler,V26,equal,3,0.0,0.0
+Virkler,V26,equal,4,0.0,0.0
+Virkler,V26,equal,5,0.0,0.0
+Virkler,V26,equal,6,0.0,0.0
+Virkler,V26,late twice,2,0.0,0.0
+Virkler,V26,late twice,3,0.0,0.0
+Virkler,V26,late twice,4,0.0,0.0
+Virkler,V26,late twice,5,0.0,0.0
+Virkler,V26,late twice,6,0.0,0.0
+Virkler,V27,early twice,2,0.0,0.0
+Virkler,V27,early twice,3,0.0,0.0
+Virkler,V27,early twice,4,0.0,0.0
+Virkler,V27,early twice,5,0.0,0.0
+Virkler,V27,early twice,6,0.0,0.0
+Virkler,V27,equal,2,0.0,0.0
+Virkler,V27,equal,3,0.0,0.0
+Virkler,V27,equal,4,0.0,0.0
+Virkler,V27,equal,5,0.0,0.0
+Virkler,V27,equal,6,0.0,0.0
+Virkler,V27,late twice,2,0.0,0.0
+Virkler,V27,late twice,3,0.0,0.0
+Virkler,V27,late twice,4,0.0,0.0
+Virkler,V27,late twice,5,0.0,0.0
+Virkler,V27,late twice,6,0.0,0.0
+Virkler,V36,early twice,2,0.0,0.0
+Virkler,V36,early twice,3,0.0,0.0
+Virkler,V36,early twice,4,0.0,0.0
+Virkler,V36,early twice,5,0.0,0.0
+Virkler,V36,early twice,6,0.0,0.0
+Virkler,V36,equal,2,0.0,0.0
+Virkler,V36,equal,3,0.0,0.0
+Virkler,V36,equal,4,0.0,0.0
+Virkler,V36,equal,5,0.0,0.0
+Virkler,V36,equal,6,0.0,0.0
+Virkler,V36,late twice,2,0.0,0.0
+Virkler,V36,late twice,3,0.0,0.0
+Virkler,V36,late twice,4,0.0,0.0
+Virkler,V36,late twice,5,0.0,0.0
+Virkler,V36,late twice,6,0.0,0.0
+Virkler,V39,early twice,2,0.0,0.0
+Virkler,V39,early twice,3,0.0,0.0
+Virkler,V39,early twice,4,0.0,0.0
+Virkler,V39,early twice,5,0.0,0.0
+Virkler,V39,early twice,6,0.0,0.0
+Virkler,V39,equal,2,0.0,0.0
+Virkler,V39,equal,3,0.0,0.0
+Virkler,V39,equal,4,0.0,0.0
+Virkler,V39,equal,5,0.0,0.0
+Virkler,V39,equal,6,0.0,0.0
+Virkler,V39,late twice,2,0.0,0.0
+Virkler,V39,late twice,3,0.0,0.0
+Virkler,V39,late twice,4,0.0,0.0
+Virkler,V39,late twice,5,0.0,0.0
+Virkler,V39,late twice,6,0.0,0.0
+Virkler,V44,early twice,2,0.0,0.0
+Virkler,V44,early twice,3,0.0,0.0
+Virkler,V44,early twice,4,0.0,0.0
+Virkler,V44,early twice,5,0.0,0.0
+Virkler,V44,early twice,6,0.0,0.0
+Virkler,V44,equal,2,0.0,0.0
+Virkler,V44,equal,3,0.0,0.0
+Virkler,V44,equal,4,0.0,0.0
+Virkler,V44,equal,5,0.0,0.0
+Virkler,V44,equal,6,0.0,0.0
+Virkler,V44,late twice,2,0.0,0.0
+Virkler,V44,late twice,3,0.0,0.0
+Virkler,V44,late twice,4,0.0,0.0
+Virkler,V44,late twice,5,0.0,0.0
+Virkler,V44,late twice,6,0.0,0.0
+Virkler,V47,early twice,2,0.0,0.0
+Virkler,V47,early twice,3,2.9103830456733704e-11,3.283189176686074e-16
+Virkler,V47,early twice,4,2.9103830456733704e-11,3.283189176686074e-16
+Virkler,V47,early twice,5,2.9103830456733704e-11,3.283189176686074e-16
+Virkler,V47,early twice,6,2.9103830456733704e-11,3.283189176686074e-16
+Virkler,V47,equal,2,0.0,0.0
+Virkler,V47,equal,3,2.9103830456733704e-11,3.283189176686074e-16
+Virkler,V47,equal,4,2.9103830456733704e-11,3.283189176686074e-16
+Virkler,V47,equal,5,2.9103830456733704e-11,3.283189176686074e-16
+Virkler,V47,equal,6,2.9103830456733704e-11,3.283189176686074e-16
+Virkler,V47,late twice,2,0.0,0.0
+Virkler,V47,late twice,3,0.0,0.0
+Virkler,V47,late twice,4,0.0,0.0
+Virkler,V47,late twice,5,0.0,0.0
+Virkler,V47,late twice,6,0.0,0.0
+Virkler,V49,early twice,2,0.0,0.0
+Virkler,V49,early twice,3,0.0,0.0
+Virkler,V49,early twice,4,0.0,0.0
+Virkler,V49,early twice,5,0.0,0.0
+Virkler,V49,early twice,6,0.0,0.0
+Virkler,V49,equal,2,0.0,0.0
+Virkler,V49,equal,3,0.0,0.0
+Virkler,V49,equal,4,0.0,0.0
+Virkler,V49,equal,5,0.0,0.0
+Virkler,V49,equal,6,0.0,0.0
+Virkler,V49,late twice,2,0.0,0.0
+Virkler,V49,late twice,3,0.0,0.0
+Virkler,V49,late twice,4,0.0,0.0
+Virkler,V49,late twice,5,0.0,0.0
+Virkler,V49,late twice,6,0.0,0.0
+Virkler,V56,early twice,2,0.0,0.0
+Virkler,V56,early twice,3,0.0,0.0
+Virkler,V56,early twice,4,0.0,0.0
+Virkler,V56,early twice,5,0.0,0.0
+Virkler,V56,early twice,6,0.0,0.0
+Virkler,V56,equal,2,0.0,0.0
+Virkler,V56,equal,3,0.0,0.0
+Virkler,V56,equal,4,0.0,0.0
+Virkler,V56,equal,5,0.0,0.0
+Virkler,V56,equal,6,0.0,0.0
+Virkler,V56,late twice,2,0.0,0.0
+Virkler,V56,late twice,3,0.0,0.0
+Virkler,V56,late twice,4,0.0,0.0
+Virkler,V56,late twice,5,0.0,0.0
+Virkler,V56,late twice,6,0.0,0.0
+Virkler,V60,early twice,2,0.0,0.0
+Virkler,V60,early twice,3,0.0,0.0
+Virkler,V60,early twice,4,0.0,0.0
+Virkler,V60,early twice,5,0.0,0.0
+Virkler,V60,early twice,6,0.0,0.0
+Virkler,V60,equal,2,0.0,0.0
+Virkler,V60,equal,3,0.0,0.0
+Virkler,V60,equal,4,0.0,0.0
+Virkler,V60,equal,5,0.0,0.0
+Virkler,V60,equal,6,0.0,0.0
+Virkler,V60,late twice,2,0.0,0.0
+Virkler,V60,late twice,3,0.0,0.0
+Virkler,V60,late twice,4,0.0,0.0
+Virkler,V60,late twice,5,0.0,0.0
+Virkler,V60,late twice,6,0.0,0.0
+Virkler,V64,early twice,2,0.0,0.0
+Virkler,V64,early twice,3,0.0,0.0
+Virkler,V64,early twice,4,0.0,0.0
+Virkler,V64,early twice,5,0.0,0.0
+Virkler,V64,early twice,6,0.0,0.0
+Virkler,V64,equal,2,0.0,0.0
+Virkler,V64,equal,3,0.0,0.0
+Virkler,V64,equal,4,0.0,0.0
+Virkler,V64,equal,5,0.0,0.0
+Virkler,V64,equal,6,0.0,0.0
+Virkler,V64,late twice,2,0.0,0.0
+Virkler,V64,late twice,3,0.0,0.0
+Virkler,V64,late twice,4,0.0,0.0
+Virkler,V64,late twice,5,0.0,0.0
+Virkler,V64,late twice,6,0.0,0.0
+Virkler,V67,early twice,2,0.0,0.0
+Virkler,V67,early twice,3,0.0,0.0
+Virkler,V67,early twice,4,0.0,0.0
+Virkler,V67,early twice,5,0.0,0.0
+Virkler,V67,early twice,6,0.0,0.0
+Virkler,V67,equal,2,0.0,0.0
+Virkler,V67,equal,3,0.0,0.0
+Virkler,V67,equal,4,0.0,0.0
+Virkler,V67,equal,5,0.0,0.0
+Virkler,V67,equal,6,0.0,0.0
+Virkler,V67,late twice,2,0.0,0.0
+Virkler,V67,late twice,3,1.4551915228366852e-11,1.371295654683169e-16
+Virkler,V67,late twice,4,1.4551915228366852e-11,1.371295654683169e-16
+Virkler,V67,late twice,5,1.4551915228366852e-11,1.371295654683169e-16
+Virkler,V67,late twice,6,1.4551915228366852e-11,1.371295654683169e-16
+Virkler,V68,early twice,2,0.0,0.0
+Virkler,V68,early twice,3,0.0,0.0
+Virkler,V68,early twice,4,0.0,0.0
+Virkler,V68,early twice,5,0.0,0.0
+Virkler,V68,early twice,6,0.0,0.0
+Virkler,V68,equal,2,0.0,0.0
+Virkler,V68,equal,3,0.0,0.0
+Virkler,V68,equal,4,0.0,0.0
+Virkler,V68,equal,5,0.0,0.0
+Virkler,V68,equal,6,0.0,0.0
+Virkler,V68,late twice,2,0.0,0.0
+Virkler,V68,late twice,3,0.0,0.0
+Virkler,V68,late twice,4,0.0,0.0
+Virkler,V68,late twice,5,0.0,0.0
+Virkler,V68,late twice,6,0.0,0.0
+Welded A572,FCAW1,early twice,2,0.0,0.0
+Welded A572,FCAW1,early twice,3,0.0,0.0
+Welded A572,FCAW1,early twice,4,0.0,0.0
+Welded A572,FCAW1,early twice,5,0.0,0.0
+Welded A572,FCAW1,early twice,6,0.0,0.0
+Welded A572,FCAW1,equal,2,0.0,0.0
+Welded A572,FCAW1,equal,3,0.0,0.0
+Welded A572,FCAW1,equal,4,0.0,0.0
+Welded A572,FCAW1,equal,5,0.0,0.0
+Welded A572,FCAW1,equal,6,0.0,0.0
+Welded A572,FCAW1,late twice,2,0.0,0.0
+Welded A572,FCAW1,late twice,3,0.0,0.0
+Welded A572,FCAW1,late twice,4,9.094947017729282e-12,2.025600672100063e-14
+Welded A572,FCAW1,late twice,5,0.0,0.0
+Welded A572,FCAW1,late twice,6,0.0,0.0
+Welded A572,FCAW2,early twice,2,0.0,0.0
+Welded A572,FCAW2,early twice,3,0.0,0.0
+Welded A572,FCAW2,early twice,4,0.0,0.0
+Welded A572,FCAW2,early twice,5,0.0,0.0
+Welded A572,FCAW2,early twice,6,0.0,0.0
+Welded A572,FCAW2,equal,2,7.275957614183426e-12,1.1735415506747461e-14
+Welded A572,FCAW2,equal,3,0.0,0.0
+Welded A572,FCAW2,equal,4,0.0,0.0
+Welded A572,FCAW2,equal,5,0.0,0.0
+Welded A572,FCAW2,equal,6,0.0,0.0
+Welded A572,FCAW2,late twice,2,7.275957614183426e-12,1.1735415506747461e-14
+Welded A572,FCAW2,late twice,3,0.0,0.0
+Welded A572,FCAW2,late twice,4,0.0,0.0
+Welded A572,FCAW2,late twice,5,0.0,0.0
+Welded A572,FCAW2,late twice,6,0.0,0.0
+Welded A572,FCAW3,early twice,2,0.0,0.0
+Welded A572,FCAW3,early twice,3,0.0,0.0
+Welded A572,FCAW3,early twice,4,0.0,0.0
+Welded A572,FCAW3,early twice,5,0.0,0.0
+Welded A572,FCAW3,early twice,6,0.0,0.0
+Welded A572,FCAW3,equal,2,0.0,0.0
+Welded A572,FCAW3,equal,3,7.275957614183426e-12,6.382418959810022e-14
+Welded A572,FCAW3,equal,4,0.0,0.0
+Welded A572,FCAW3,equal,5,1.4551915228366852e-11,1.2764837919620045e-13
+Welded A572,FCAW3,equal,6,0.0,0.0
+Welded A572,FCAW3,late twice,2,0.0,0.0
+Welded A572,FCAW3,late twice,3,3.637978807091713e-12,3.191209479905011e-14
+Welded A572,FCAW3,late twice,4,7.275957614183426e-12,6.382418959810022e-14
+Welded A572,FCAW3,late twice,5,9.094947017729282e-12,7.978023699762528e-14
+Welded A572,FCAW3,late twice,6,0.0,0.0
+Welded A572,GMAW1,early twice,2,0.0,0.0
+Welded A572,GMAW1,early twice,3,0.0,0.0
+Welded A572,GMAW1,early twice,4,0.0,0.0
+Welded A572,GMAW1,early twice,5,0.0,0.0
+Welded A572,GMAW1,early twice,6,0.0,0.0
+Welded A572,GMAW1,equal,2,0.0,0.0
+Welded A572,GMAW1,equal,3,3.637978807091713e-12,1.2720205619201794e-14
+Welded A572,GMAW1,equal,4,0.0,0.0
+Welded A572,GMAW1,equal,5,0.0,0.0
+Welded A572,GMAW1,equal,6,0.0,0.0
+Welded A572,GMAW1,late twice,2,0.0,0.0
+Welded A572,GMAW1,late twice,3,1.8189894035458565e-12,6.360102809600897e-15
+Welded A572,GMAW1,late twice,4,7.275957614183426e-12,2.5440411238403587e-14
+Welded A572,GMAW1,late twice,5,1.9326762412674725e-11,6.757609235200952e-14
+Welded A572,GMAW1,late twice,6,0.0,0.0
+Welded A572,GMAW2,early twice,2,0.0,0.0
+Welded A572,GMAW2,early twice,3,0.0,0.0
+Welded A572,GMAW2,early twice,4,0.0,0.0
+Welded A572,GMAW2,early twice,5,0.0,0.0
+Welded A572,GMAW2,early twice,6,0.0,0.0
+Welded A572,GMAW2,equal,2,0.0,0.0
+Welded A572,GMAW2,equal,3,0.0,0.0
+Welded A572,GMAW2,equal,4,0.0,0.0
+Welded A572,GMAW2,equal,5,0.0,0.0
+Welded A572,GMAW2,equal,6,0.0,0.0
+Welded A572,GMAW2,late twice,2,0.0,0.0
+Welded A572,GMAW2,late twice,3,0.0,0.0
+Welded A572,GMAW2,late twice,4,0.0,0.0
+Welded A572,GMAW2,late twice,5,0.0,0.0
+Welded A572,GMAW2,late twice,6,0.0,0.0
+Welded A572,GMAW3,early twice,2,0.0,0.0
+Welded A572,GMAW3,early twice,3,0.0,0.0
+Welded A572,GMAW3,early twice,4,0.0,0.0
+Welded A572,GMAW3,early twice,5,0.0,0.0
+Welded A572,GMAW3,early twice,6,0.0,0.0
+Welded A572,GMAW3,equal,2,0.0,0.0
+Welded A572,GMAW3,equal,3,0.0,0.0
+Welded A572,GMAW3,equal,4,0.0,0.0
+Welded A572,GMAW3,equal,5,0.0,0.0
+Welded A572,GMAW3,equal,6,0.0,0.0
+Welded A572,GMAW3,late twice,2,0.0,0.0
+Welded A572,GMAW3,late twice,3,0.0,0.0
+Welded A572,GMAW3,late twice,4,0.0,0.0
+Welded A572,GMAW3,late twice,5,0.0,0.0
+Welded A572,GMAW3,late twice,6,9.094947017729282e-12,1.0453962089344003e-13
+Zhang,HB#1,early twice,2,0.0,0.0
+Zhang,HB#1,early twice,3,0.0,0.0
+Zhang,HB#1,early twice,4,0.0,0.0
+Zhang,HB#1,equal,2,0.0,0.0
+Zhang,HB#1,equal,3,0.0,0.0
+Zhang,HB#1,equal,4,0.0,0.0
+Zhang,HB#1,late twice,2,0.0,0.0
+Zhang,HB#1,late twice,3,0.0,0.0
+Zhang,HB#1,late twice,4,0.0,0.0
+Zhang,HB#1,early twice,2,0.0,0.0
+Zhang,HB#1,early twice,3,0.0,0.0
+Zhang,HB#1,early twice,4,0.0,0.0
+Zhang,HB#1,equal,2,0.0,0.0
+Zhang,HB#1,equal,3,0.0,0.0
+Zhang,HB#1,equal,4,0.0,0.0
+Zhang,HB#1,late twice,2,0.0,0.0
+Zhang,HB#1,late twice,3,0.0,0.0
+Zhang,HB#1,late twice,4,0.0,0.0
+Zhang,HB#1,early twice,2,0.0,0.0
+Zhang,HB#1,equal,2,0.0,0.0
+Zhang,HB#1,late twice,2,0.0,0.0
+Zhang,HB#1,early twice,2,0.0,0.0
+Zhang,HB#1,early twice,3,0.0,0.0
+Zhang,HB#1,equal,2,0.0,0.0
+Zhang,HB#1,equal,3,0.0,0.0
+Zhang,HB#1,late twice,2,0.0,0.0
+Zhang,HB#1,late twice,3,0.0,0.0
+Zhang,HB#1,early twice,2,0.0,0.0
+Zhang,HB#1,early twice,3,0.0,0.0
+Zhang,HB#1,equal,2,0.0,0.0
+Zhang,HB#1,equal,3,0.0,0.0
+Zhang,HB#1,late twice,2,0.0,0.0
+Zhang,HB#1,late twice,3,0.0,0.0
+Zhang,HB#1,early twice,2,0.0,0.0
+Zhang,HB#1,early twice,3,0.0,0.0
+Zhang,HB#1,equal,2,0.0,0.0
+Zhang,HB#1,equal,3,0.0,0.0
+Zhang,HB#1,late twice,2,0.0,0.0
+Zhang,HB#1,late twice,3,0.0,0.0
+Zhang,HB#1,early twice,2,0.0,0.0
+Zhang,HB#1,early twice,3,0.0,0.0
+Zhang,HB#1,equal,2,0.0,0.0
+Zhang,HB#1,equal,3,0.0,0.0
+Zhang,HB#1,late twice,2,0.0,0.0
+Zhang,HB#1,late twice,3,0.0,0.0
+Zhang,HB#1,early twice,2,0.0,0.0
+Zhang,HB#1,early twice,3,0.0,0.0
+Zhang,HB#1,equal,2,9.094947017729282e-13,1.8189894035458566e-16
+Zhang,HB#1,equal,3,0.0,0.0
+Zhang,HB#1,late twice,2,0.0,0.0
+Zhang,HB#1,late twice,3,0.0,0.0
+Zhang,HB#1,early twice,2,0.0,0.0
+Zhang,HB#1,early twice,3,0.0,0.0
+Zhang,HB#1,equal,2,0.0,0.0
+Zhang,HB#1,equal,3,0.0,0.0
+Zhang,HB#1,late twice,2,0.0,0.0
+Zhang,HB#1,late twice,3,0.0,0.0
+Zhang,HB#1,early twice,2,0.0,0.0
+Zhang,HB#1,early twice,3,0.0,0.0
+Zhang,HB#1,equal,2,0.0,0.0
+Zhang,HB#1,equal,3,0.0,0.0
+Zhang,HB#1,late twice,2,0.0,0.0
+Zhang,HB#1,late twice,3,0.0,0.0
+Zhang,HB#1,early twice,2,0.0,0.0
+Zhang,HB#1,early twice,3,0.0,0.0
+Zhang,HB#1,equal,2,0.0,0.0
+Zhang,HB#1,equal,3,0.0,0.0
+Zhang,HB#1,late twice,2,0.0,0.0
+Zhang,HB#1,late twice,3,0.0,0.0
+Zhang,HB#1,early twice,2,0.0,0.0
+Zhang,HB#1,early twice,3,0.0,0.0
+Zhang,HB#1,equal,2,0.0,0.0
+Zhang,HB#1,equal,3,0.0,0.0
+Zhang,HB#1,late twice,2,0.0,0.0
+Zhang,HB#1,late twice,3,0.0,0.0
+Zhang,HB#1,early twice,2,0.0,0.0
+Zhang,HB#1,equal,2,0.0,0.0
+Zhang,HB#1,late twice,2,0.0,0.0
+Zhang,HB#1,early twice,2,0.0,0.0
+Zhang,HB#1,early twice,3,0.0,0.0
+Zhang,HB#1,equal,2,0.0,0.0
+Zhang,HB#1,equal,3,0.0,0.0
+Zhang,HB#1,late twice,2,0.0,0.0
+Zhang,HB#1,late twice,3,0.0,0.0
+Zhang,HB#1,early twice,2,0.0,0.0
+Zhang,HB#1,equal,2,0.0,0.0
+Zhang,HB#1,late twice,2,0.0,0.0
+Zhang,HB#1,early twice,2,0.0,0.0
+Zhang,HB#1,equal,2,0.0,0.0
+Zhang,HB#1,late twice,2,0.0,0.0
+Zhang,HB#1,early twice,2,0.0,0.0
+Zhang,HB#1,early twice,3,1.8189894035458565e-12,3.637978807091713e-16
+Zhang,HB#1,equal,2,0.0,0.0
+Zhang,HB#1,equal,3,1.8189894035458565e-12,3.637978807091713e-16
+Zhang,HB#1,late twice,2,0.0,0.0
+Zhang,HB#1,late twice,3,9.094947017729282e-13,1.8189894035458566e-16
+Zhang,HB#1,early twice,2,0.0,0.0
+Zhang,HB#1,early twice,3,0.0,0.0
+Zhang,HB#1,equal,2,0.0,0.0
+Zhang,HB#1,equal,3,0.0,0.0
+Zhang,HB#1,late twice,2,0.0,0.0
+Zhang,HB#1,late twice,3,0.0,0.0
+Zhang,HB#1,early twice,2,0.0,0.0
+Zhang,HB#1,equal,2,0.0,0.0
+Zhang,HB#1,late twice,2,0.0,0.0
+Zhang,HB#1,early twice,2,0.0,0.0
+Zhang,HB#1,equal,2,0.0,0.0
+Zhang,HB#1,late twice,2,0.0,0.0
+Zhang,HB#1,early twice,2,0.0,0.0
+Zhang,HB#1,equal,2,0.0,0.0
+Zhang,HB#1,late twice,2,0.0,0.0
+Zhang,HB#1,early twice,2,0.0,0.0
+Zhang,HB#1,equal,2,0.0,0.0
+Zhang,HB#1,late twice,2,0.0,0.0
+Zhang,HB#1,early twice,2,0.0,0.0
+Zhang,HB#1,early twice,3,0.0,0.0
+Zhang,HB#1,equal,2,0.0,0.0
+Zhang,HB#1,equal,3,0.0,0.0
+Zhang,HB#1,late twice,2,0.0,0.0
+Zhang,HB#1,late twice,3,0.0,0.0
+Zhang,HB#1,early twice,2,0.0,0.0
+Zhang,HB#1,equal,2,0.0,0.0
+Zhang,HB#1,late twice,2,0.0,0.0
+Zhang,HB#1,early twice,2,0.0,0.0
+Zhang,HB#1,early twice,3,3.637978807091713e-12,2.598556290779795e-16
+Zhang,HB#1,equal,2,0.0,0.0
+Zhang,HB#1,equal,3,3.637978807091713e-12,2.598556290779795e-16
+Zhang,HB#1,late twice,2,0.0,0.0
+Zhang,HB#1,late twice,3,0.0,0.0
+Zhang,HB#1,early twice,2,0.0,0.0
+Zhang,HB#1,early twice,3,0.0,0.0
+Zhang,HB#1,early twice,4,0.0,0.0
+Zhang,HB#1,equal,2,0.0,0.0
+Zhang,HB#1,equal,3,0.0,0.0
+Zhang,HB#1,equal,4,0.0,0.0
+Zhang,HB#1,late twice,2,0.0,0.0
+Zhang,HB#1,late twice,3,9.094947017729282e-13,1.1368683772161603e-16
+Zhang,HB#1,late twice,4,9.094947017729282e-13,1.1368683772161603e-16
+Zhang,HB#1,early twice,2,0.0,0.0
+Zhang,HB#1,early twice,3,0.0,0.0
+Zhang,HB#1,equal,2,0.0,0.0
+Zhang,HB#1,equal,3,0.0,0.0
+Zhang,HB#1,late twice,2,0.0,0.0
+Zhang,HB#1,late twice,3,0.0,0.0
+Zhang,HB#1,early twice,2,0.0,0.0
+Zhang,HB#1,early twice,3,0.0,0.0
+Zhang,HB#1,equal,2,0.0,0.0
+Zhang,HB#1,equal,3,0.0,0.0
+Zhang,HB#1,late twice,2,0.0,0.0
+Zhang,HB#1,late twice,3,0.0,0.0
+Zhang,HB#1,early twice,2,0.0,0.0
+Zhang,HB#1,early twice,3,0.0,0.0
+Zhang,HB#1,early twice,4,0.0,0.0
+Zhang,HB#1,equal,2,0.0,0.0
+Zhang,HB#1,equal,3,0.0,0.0
+Zhang,HB#1,equal,4,0.0,0.0
+Zhang,HB#1,late twice,2,0.0,0.0
+Zhang,HB#1,late twice,3,0.0,0.0
+Zhang,HB#1,late twice,4,0.0,0.0
+Zhang,HB#1,early twice,2,0.0,0.0
+Zhang,HB#1,early twice,3,0.0,0.0
+Zhang,HB#1,equal,2,0.0,0.0
+Zhang,HB#1,equal,3,0.0,0.0
+Zhang,HB#1,late twice,2,0.0,0.0
+Zhang,HB#1,late twice,3,0.0,0.0
+Zhang,HB#2,early twice,2,0.0,0.0
+Zhang,HB#2,early twice,3,0.0,0.0
+Zhang,HB#2,early twice,4,5.32054400537163e-11,2.6602720026858152e-14
+Zhang,HB#2,equal,2,9.094947017729282e-13,4.547473508864641e-16
+Zhang,HB#2,equal,3,0.0,0.0
+Zhang,HB#2,equal,4,0.0,0.0
+Zhang,HB#2,late twice,2,6.821210263296962e-13,3.410605131648481e-16
+Zhang,HB#2,late twice,3,0.0,0.0
+Zhang,HB#2,late twice,4,0.0,0.0
+Zhang,HB#2,early twice,2,0.0,0.0
+Zhang,HB#2,early twice,3,0.0,0.0
+Zhang,HB#2,equal,2,0.0,0.0
+Zhang,HB#2,equal,3,0.0,0.0
+Zhang,HB#2,late twice,2,0.0,0.0
+Zhang,HB#2,late twice,3,0.0,0.0
+Zhang,HB#2,early twice,2,0.0,0.0
+Zhang,HB#2,equal,2,0.0,0.0
+Zhang,HB#2,late twice,2,0.0,0.0
+Zhang,HB#2,early twice,2,0.0,0.0
+Zhang,HB#2,early twice,3,0.0,0.0
+Zhang,HB#2,equal,2,0.0,0.0
+Zhang,HB#2,equal,3,0.0,0.0
+Zhang,HB#2,late twice,2,0.0,0.0
+Zhang,HB#2,late twice,3,0.0,0.0
+Zhang,HB#2,early twice,2,0.0,0.0
+Zhang,HB#2,early twice,3,0.0,0.0
+Zhang,HB#2,equal,2,0.0,0.0
+Zhang,HB#2,equal,3,0.0,0.0
+Zhang,HB#2,late twice,2,0.0,0.0
+Zhang,HB#2,late twice,3,0.0,0.0
+Zhang,HB#2,early twice,2,0.0,0.0
+Zhang,HB#2,early twice,3,0.0,0.0
+Zhang,HB#2,early twice,4,0.0,0.0
+Zhang,HB#2,equal,2,0.0,0.0
+Zhang,HB#2,equal,3,0.0,0.0
+Zhang,HB#2,equal,4,0.0,0.0
+Zhang,HB#2,late twice,2,0.0,0.0
+Zhang,HB#2,late twice,3,0.0,0.0
+Zhang,HB#2,late twice,4,0.0,0.0
+Zhang,HB#2,early twice,2,0.0,0.0
+Zhang,HB#2,early twice,3,0.0,0.0
+Zhang,HB#2,equal,2,0.0,0.0
+Zhang,HB#2,equal,3,0.0,0.0
+Zhang,HB#2,late twice,2,0.0,0.0
+Zhang,HB#2,late twice,3,0.0,0.0
+Zhang,HB#2,early twice,2,0.0,0.0
+Zhang,HB#2,early twice,3,0.0,0.0
+Zhang,HB#2,early twice,4,0.0,0.0
+Zhang,HB#2,equal,2,0.0,0.0
+Zhang,HB#2,equal,3,0.0,0.0
+Zhang,HB#2,equal,4,0.0,0.0
+Zhang,HB#2,late twice,2,0.0,0.0
+Zhang,HB#2,late twice,3,0.0,0.0
+Zhang,HB#2,late twice,4,0.0,0.0
+Zhang,HB#2,early twice,2,0.0,0.0
+Zhang,HB#2,early twice,3,0.0,0.0
+Zhang,HB#2,equal,2,0.0,0.0
+Zhang,HB#2,equal,3,0.0,0.0
+Zhang,HB#2,late twice,2,0.0,0.0
+Zhang,HB#2,late twice,3,0.0,0.0
+Zhang,HB#2,early twice,2,0.0,0.0
+Zhang,HB#2,early twice,3,0.0,0.0
+Zhang,HB#2,early twice,4,0.0,0.0
+Zhang,HB#2,early twice,5,0.0,0.0
+Zhang,HB#2,equal,2,0.0,0.0
+Zhang,HB#2,equal,3,0.0,0.0
+Zhang,HB#2,equal,4,0.0,0.0
+Zhang,HB#2,equal,5,0.0,0.0
+Zhang,HB#2,late twice,2,0.0,0.0
+Zhang,HB#2,late twice,3,0.0,0.0
+Zhang,HB#2,late twice,4,0.0,0.0
+Zhang,HB#2,late twice,5,0.0,0.0
+Zhang,HB#2,early twice,2,0.0,0.0
+Zhang,HB#2,early twice,3,0.0,0.0
+Zhang,HB#2,equal,2,0.0,0.0
+Zhang,HB#2,equal,3,0.0,0.0
+Zhang,HB#2,late twice,2,0.0,0.0
+Zhang,HB#2,late twice,3,0.0,0.0
+Zhang,HB#2,early twice,2,0.0,0.0
+Zhang,HB#2,early twice,3,0.0,0.0
+Zhang,HB#2,early twice,4,0.0,0.0
+Zhang,HB#2,equal,2,0.0,0.0
+Zhang,HB#2,equal,3,0.0,0.0
+Zhang,HB#2,equal,4,0.0,0.0
+Zhang,HB#2,late twice,2,0.0,0.0
+Zhang,HB#2,late twice,3,0.0,0.0
+Zhang,HB#2,late twice,4,0.0,0.0
+Zhang,HB#2,early twice,2,0.0,0.0
+Zhang,HB#2,early twice,3,0.0,0.0
+Zhang,HB#2,equal,2,0.0,0.0
+Zhang,HB#2,equal,3,0.0,0.0
+Zhang,HB#2,late twice,2,0.0,0.0
+Zhang,HB#2,late twice,3,0.0,0.0
+Zhang,HB#2,early twice,2,0.0,0.0
+Zhang,HB#2,early twice,3,0.0,0.0
+Zhang,HB#2,early twice,4,0.0,0.0
+Zhang,HB#2,equal,2,0.0,0.0
+Zhang,HB#2,equal,3,0.0,0.0
+Zhang,HB#2,equal,4,0.0,0.0
+Zhang,HB#2,late twice,2,0.0,0.0
+Zhang,HB#2,late twice,3,0.0,0.0
+Zhang,HB#2,late twice,4,0.0,0.0
+Zhang,HB#2,early twice,2,0.0,0.0
+Zhang,HB#2,early twice,3,0.0,0.0
+Zhang,HB#2,equal,2,0.0,0.0
+Zhang,HB#2,equal,3,0.0,0.0
+Zhang,HB#2,late twice,2,0.0,0.0
+Zhang,HB#2,late twice,3,0.0,0.0
+Zhang,HB#2,early twice,2,0.0,0.0
+Zhang,HB#2,early twice,3,0.0,0.0
+Zhang,HB#2,equal,2,0.0,0.0
+Zhang,HB#2,equal,3,0.0,0.0
+Zhang,HB#2,late twice,2,0.0,0.0
+Zhang,HB#2,late twice,3,0.0,0.0
+Zhang,HB#2,early twice,2,0.0,0.0
+Zhang,HB#2,early twice,3,0.0,0.0
+Zhang,HB#2,equal,2,0.0,0.0
+Zhang,HB#2,equal,3,0.0,0.0
+Zhang,HB#2,late twice,2,0.0,0.0
+Zhang,HB#2,late twice,3,0.0,0.0
+Zhang,HB#2,early twice,2,0.0,0.0
+Zhang,HB#2,early twice,3,0.0,0.0
+Zhang,HB#2,early twice,4,0.0,0.0
+Zhang,HB#2,equal,2,0.0,0.0
+Zhang,HB#2,equal,3,0.0,0.0
+Zhang,HB#2,equal,4,0.0,0.0
+Zhang,HB#2,late twice,2,0.0,0.0
+Zhang,HB#2,late twice,3,0.0,0.0
+Zhang,HB#2,late twice,4,0.0,0.0
+Zhang,HB#2,early twice,2,0.0,0.0
+Zhang,HB#2,early twice,3,0.0,0.0
+Zhang,HB#2,equal,2,0.0,0.0
+Zhang,HB#2,equal,3,0.0,0.0
+Zhang,HB#2,late twice,2,0.0,0.0
+Zhang,HB#2,late twice,3,0.0,0.0
+Zhang,HB#2,early twice,2,0.0,0.0
+Zhang,HB#2,equal,2,0.0,0.0
+Zhang,HB#2,late twice,2,0.0,0.0
+Zhang,HB#2,early twice,2,0.0,0.0
+Zhang,HB#2,early twice,3,0.0,0.0
+Zhang,HB#2,equal,2,0.0,0.0
+Zhang,HB#2,equal,3,0.0,0.0
+Zhang,HB#2,late twice,2,0.0,0.0
+Zhang,HB#2,late twice,3,0.0,0.0
+Zhang,HB#2,early twice,2,0.0,0.0
+Zhang,HB#2,early twice,3,0.0,0.0
+Zhang,HB#2,equal,2,0.0,0.0
+Zhang,HB#2,equal,3,0.0,0.0
+Zhang,HB#2,late twice,2,0.0,0.0
+Zhang,HB#2,late twice,3,0.0,0.0
+Zhang,HB#2,early twice,2,0.0,0.0
+Zhang,HB#2,early twice,3,0.0,0.0
+Zhang,HB#2,equal,2,0.0,0.0
+Zhang,HB#2,equal,3,0.0,0.0
+Zhang,HB#2,late twice,2,0.0,0.0
+Zhang,HB#2,late twice,3,0.0,0.0
+Zhang,HB#2,early twice,2,0.0,0.0
+Zhang,HB#2,early twice,3,0.0,0.0
+Zhang,HB#2,equal,2,0.0,0.0
+Zhang,HB#2,equal,3,0.0,0.0
+Zhang,HB#2,late twice,2,0.0,0.0
+Zhang,HB#2,late twice,3,0.0,0.0
+Zhang,HB#2,early twice,2,0.0,0.0
+Zhang,HB#2,early twice,3,0.0,0.0
+Zhang,HB#2,equal,2,0.0,0.0
+Zhang,HB#2,equal,3,0.0,0.0
+Zhang,HB#2,late twice,2,0.0,0.0
+Zhang,HB#2,late twice,3,0.0,0.0
+Zhang,HB#2,early twice,2,0.0,0.0
+Zhang,HB#2,equal,2,0.0,0.0
+Zhang,HB#2,late twice,2,0.0,0.0
+Zhang,HB#2,early twice,2,0.0,0.0
+Zhang,HB#2,early twice,3,0.0,0.0
+Zhang,HB#2,equal,2,0.0,0.0
+Zhang,HB#2,equal,3,0.0,0.0
+Zhang,HB#2,late twice,2,0.0,0.0
+Zhang,HB#2,late twice,3,0.0,0.0
+Zhang,HB#2,early twice,2,0.0,0.0
+Zhang,HB#2,equal,2,0.0,0.0
+Zhang,HB#2,late twice,2,0.0,0.0
+Zhang,HB#2,early twice,2,0.0,0.0
+Zhang,HB#2,early twice,3,0.0,0.0
+Zhang,HB#2,early twice,4,0.0,0.0
+Zhang,HB#2,equal,2,0.0,0.0
+Zhang,HB#2,equal,3,0.0,0.0
+Zhang,HB#2,equal,4,0.0,0.0
+Zhang,HB#2,late twice,2,0.0,0.0
+Zhang,HB#2,late twice,3,0.0,0.0
+Zhang,HB#2,late twice,4,1.8189894035458565e-12,1.8189894035458566e-16
+Zhang,HB#2,early twice,2,0.0,0.0
+Zhang,HB#2,early twice,3,0.0,0.0
+Zhang,HB#2,equal,2,0.0,0.0
+Zhang,HB#2,equal,3,0.0,0.0
+Zhang,HB#2,late twice,2,0.0,0.0
+Zhang,HB#2,late twice,3,0.0,0.0
+Zhang,HB#2,early twice,2,0.0,0.0
+Zhang,HB#2,early twice,3,0.0,0.0
+Zhang,HB#2,equal,2,0.0,0.0
+Zhang,HB#2,equal,3,0.0,0.0
+Zhang,HB#2,late twice,2,0.0,0.0
+Zhang,HB#2,late twice,3,0.0,0.0
+Zhang,HB#2,early twice,2,0.0,0.0
+Zhang,HB#2,equal,2,0.0,0.0
+Zhang,HB#2,late twice,2,0.0,0.0
+Zhang,HB#2,early twice,2,0.0,0.0
+Zhang,HB#2,equal,2,0.0,0.0
+Zhang,HB#2,late twice,2,0.0,0.0
+Zhang,HB#2,early twice,2,0.0,0.0
+Zhang,HB#2,equal,2,0.0,0.0
+Zhang,HB#2,late twice,2,0.0,0.0
+Zhang,LB#1,early twice,2,0.0,0.0
+Zhang,LB#1,early twice,3,0.0,0.0
+Zhang,LB#1,early twice,4,0.0,0.0
+Zhang,LB#1,equal,2,0.0,0.0
+Zhang,LB#1,equal,3,0.0,0.0
+Zhang,LB#1,equal,4,0.0,0.0
+Zhang,LB#1,late twice,2,0.0,0.0
+Zhang,LB#1,late twice,3,0.0,0.0
+Zhang,LB#1,late twice,4,0.0,0.0
+Zhang,LB#1,early twice,2,0.0,0.0
+Zhang,LB#1,equal,2,0.0,0.0
+Zhang,LB#1,late twice,2,0.0,0.0
+Zhang,LB#1,early twice,2,0.0,0.0
+Zhang,LB#1,early twice,3,0.0,0.0
+Zhang,LB#1,early twice,4,0.0,0.0
+Zhang,LB#1,equal,2,0.0,0.0
+Zhang,LB#1,equal,3,0.0,0.0
+Zhang,LB#1,equal,4,0.0,0.0
+Zhang,LB#1,late twice,2,0.0,0.0
+Zhang,LB#1,late twice,3,0.0,0.0
+Zhang,LB#1,late twice,4,0.0,0.0
+Zhang,LB#1,early twice,2,0.0,0.0
+Zhang,LB#1,early twice,3,0.0,0.0
+Zhang,LB#1,early twice,4,0.0,0.0
+Zhang,LB#1,early twice,5,0.0,0.0
+Zhang,LB#1,equal,2,0.0,0.0
+Zhang,LB#1,equal,3,1.8189894035458565e-12,2.2737367544323206e-16
+Zhang,LB#1,equal,4,1.8189894035458565e-12,2.2737367544323206e-16
+Zhang,LB#1,equal,5,1.8189894035458565e-12,2.2737367544323206e-16
+Zhang,LB#1,late twice,2,0.0,0.0
+Zhang,LB#1,late twice,3,0.0,0.0
+Zhang,LB#1,late twice,4,0.0,0.0
+Zhang,LB#1,late twice,5,0.0,0.0
+Zhang,LB#1,early twice,2,0.0,0.0
+Zhang,LB#1,early twice,3,0.0,0.0
+Zhang,LB#1,early twice,4,0.0,0.0
+Zhang,LB#1,early twice,5,0.0,0.0
+Zhang,LB#1,equal,2,0.0,0.0
+Zhang,LB#1,equal,3,3.637978807091713e-12,2.2737367544323206e-16
+Zhang,LB#1,equal,4,3.637978807091713e-12,2.2737367544323206e-16
+Zhang,LB#1,equal,5,3.637978807091713e-12,2.2737367544323206e-16
+Zhang,LB#1,late twice,2,0.0,0.0
+Zhang,LB#1,late twice,3,1.8189894035458565e-12,1.1368683772161603e-16
+Zhang,LB#1,late twice,4,1.8189894035458565e-12,1.1368683772161603e-16
+Zhang,LB#1,late twice,5,1.8189894035458565e-12,1.1368683772161603e-16
+Zhang,LB#1,early twice,2,0.0,0.0
+Zhang,LB#1,early twice,3,0.0,0.0
+Zhang,LB#1,early twice,4,0.0,0.0
+Zhang,LB#1,early twice,5,0.0,0.0
+Zhang,LB#1,equal,2,0.0,0.0
+Zhang,LB#1,equal,3,0.0,0.0
+Zhang,LB#1,equal,4,0.0,0.0
+Zhang,LB#1,equal,5,0.0,0.0
+Zhang,LB#1,late twice,2,0.0,0.0
+Zhang,LB#1,late twice,3,0.0,0.0
+Zhang,LB#1,late twice,4,0.0,0.0
+Zhang,LB#1,late twice,5,0.0,0.0
+Zhang,LB#1,early twice,2,0.0,0.0
+Zhang,LB#1,early twice,3,0.0,0.0
+Zhang,LB#1,early twice,4,0.0,0.0
+Zhang,LB#1,equal,2,0.0,0.0
+Zhang,LB#1,equal,3,0.0,0.0
+Zhang,LB#1,equal,4,0.0,0.0
+Zhang,LB#1,late twice,2,0.0,0.0
+Zhang,LB#1,late twice,3,0.0,0.0
+Zhang,LB#1,late twice,4,0.0,0.0
+Zhang,LB#1,early twice,2,0.0,0.0
+Zhang,LB#1,early twice,3,0.0,0.0
+Zhang,LB#1,early twice,4,0.0,0.0
+Zhang,LB#1,early twice,5,0.0,0.0
+Zhang,LB#1,equal,2,0.0,0.0
+Zhang,LB#1,equal,3,0.0,0.0
+Zhang,LB#1,equal,4,0.0,0.0
+Zhang,LB#1,equal,5,0.0,0.0
+Zhang,LB#1,late twice,2,0.0,0.0
+Zhang,LB#1,late twice,3,0.0,0.0
+Zhang,LB#1,late twice,4,0.0,0.0
+Zhang,LB#1,late twice,5,0.0,0.0
+Zhang,LB#1,early twice,2,0.0,0.0
+Zhang,LB#1,early twice,3,0.0,0.0
+Zhang,LB#1,early twice,4,0.0,0.0
+Zhang,LB#1,equal,2,0.0,0.0
+Zhang,LB#1,equal,3,0.0,0.0
+Zhang,LB#1,equal,4,0.0,0.0
+Zhang,LB#1,late twice,2,0.0,0.0
+Zhang,LB#1,late twice,3,0.0,0.0
+Zhang,LB#1,late twice,4,0.0,0.0
+Zhang,LB#1,early twice,2,0.0,0.0
+Zhang,LB#1,early twice,3,0.0,0.0
+Zhang,LB#1,early twice,4,0.0,0.0
+Zhang,LB#1,equal,2,0.0,0.0
+Zhang,LB#1,equal,3,0.0,0.0
+Zhang,LB#1,equal,4,0.0,0.0
+Zhang,LB#1,late twice,2,0.0,0.0
+Zhang,LB#1,late twice,3,0.0,0.0
+Zhang,LB#1,late twice,4,0.0,0.0
+Zhang,LB#1,early twice,2,0.0,0.0
+Zhang,LB#1,early twice,3,0.0,0.0
+Zhang,LB#1,early twice,4,0.0,0.0
+Zhang,LB#1,early twice,5,0.0,0.0
+Zhang,LB#1,equal,2,0.0,0.0
+Zhang,LB#1,equal,3,0.0,0.0
+Zhang,LB#1,equal,4,0.0,0.0
+Zhang,LB#1,equal,5,0.0,0.0
+Zhang,LB#1,late twice,2,0.0,0.0
+Zhang,LB#1,late twice,3,0.0,0.0
+Zhang,LB#1,late twice,4,0.0,0.0
+Zhang,LB#1,late twice,5,0.0,0.0
+Zhang,LB#1,early twice,2,0.0,0.0
+Zhang,LB#1,early twice,3,0.0,0.0
+Zhang,LB#1,equal,2,0.0,0.0
+Zhang,LB#1,equal,3,0.0,0.0
+Zhang,LB#1,late twice,2,0.0,0.0
+Zhang,LB#1,late twice,3,0.0,0.0
+Zhang,LB#1,early twice,2,0.0,0.0
+Zhang,LB#1,equal,2,0.0,0.0
+Zhang,LB#1,late twice,2,0.0,0.0
+Zhang,LB#1,early twice,2,0.0,0.0
+Zhang,LB#1,early twice,3,0.0,0.0
+Zhang,LB#1,early twice,4,0.0,0.0
+Zhang,LB#1,early twice,5,0.0,0.0
+Zhang,LB#1,equal,2,0.0,0.0
+Zhang,LB#1,equal,3,0.0,0.0
+Zhang,LB#1,equal,4,0.0,0.0
+Zhang,LB#1,equal,5,0.0,0.0
+Zhang,LB#1,late twice,2,0.0,0.0
+Zhang,LB#1,late twice,3,0.0,0.0
+Zhang,LB#1,late twice,4,0.0,0.0
+Zhang,LB#1,late twice,5,0.0,0.0
+Zhang,LB#1,early twice,2,0.0,0.0
+Zhang,LB#1,early twice,3,0.0,0.0
+Zhang,LB#1,equal,2,0.0,0.0
+Zhang,LB#1,equal,3,0.0,0.0
+Zhang,LB#1,late twice,2,0.0,0.0
+Zhang,LB#1,late twice,3,0.0,0.0
+Zhang,LB#1,early twice,2,0.0,0.0
+Zhang,LB#1,equal,2,0.0,0.0
+Zhang,LB#1,late twice,2,0.0,0.0
+Zhang,LB#1,early twice,2,0.0,0.0
+Zhang,LB#1,early twice,3,0.0,0.0
+Zhang,LB#1,equal,2,0.0,0.0
+Zhang,LB#1,equal,3,0.0,0.0
+Zhang,LB#1,late twice,2,0.0,0.0
+Zhang,LB#1,late twice,3,0.0,0.0
+Zhang,LB#1,early twice,2,0.0,0.0
+Zhang,LB#1,early twice,3,0.0,0.0
+Zhang,LB#1,equal,2,0.0,0.0
+Zhang,LB#1,equal,3,0.0,0.0
+Zhang,LB#1,late twice,2,0.0,0.0
+Zhang,LB#1,late twice,3,0.0,0.0
+Zhang,LB#1,early twice,2,0.0,0.0
+Zhang,LB#1,early twice,3,0.0,0.0
+Zhang,LB#1,early twice,4,0.0,0.0
+Zhang,LB#1,equal,2,0.0,0.0
+Zhang,LB#1,equal,3,0.0,0.0
+Zhang,LB#1,equal,4,0.0,0.0
+Zhang,LB#1,late twice,2,0.0,0.0
+Zhang,LB#1,late twice,3,0.0,0.0
+Zhang,LB#1,late twice,4,0.0,0.0
+Zhang,LB#1,early twice,2,0.0,0.0
+Zhang,LB#1,early twice,3,0.0,0.0
+Zhang,LB#1,equal,2,0.0,0.0
+Zhang,LB#1,equal,3,0.0,0.0
+Zhang,LB#1,late twice,2,0.0,0.0
+Zhang,LB#1,late twice,3,0.0,0.0
+Zhang,LB#1,early twice,2,0.0,0.0
+Zhang,LB#1,early twice,3,0.0,0.0
+Zhang,LB#1,early twice,4,0.0,0.0
+Zhang,LB#1,equal,2,0.0,0.0
+Zhang,LB#1,equal,3,0.0,0.0
+Zhang,LB#1,equal,4,0.0,0.0
+Zhang,LB#1,late twice,2,0.0,0.0
+Zhang,LB#1,late twice,3,0.0,0.0
+Zhang,LB#1,late twice,4,0.0,0.0
+Zhang,LB#1,early twice,2,0.0,0.0
+Zhang,LB#1,early twice,3,0.0,0.0
+Zhang,LB#1,early twice,4,0.0,0.0
+Zhang,LB#1,equal,2,0.0,0.0
+Zhang,LB#1,equal,3,0.0,0.0
+Zhang,LB#1,equal,4,0.0,0.0
+Zhang,LB#1,late twice,2,0.0,0.0
+Zhang,LB#1,late twice,3,0.0,0.0
+Zhang,LB#1,late twice,4,0.0,0.0
+Zhang,LB#1,early twice,2,0.0,0.0
+Zhang,LB#1,early twice,3,1.8189894035458565e-12,2.2737367544323206e-16
+Zhang,LB#1,equal,2,0.0,0.0
+Zhang,LB#1,equal,3,1.8189894035458565e-12,2.2737367544323206e-16
+Zhang,LB#1,late twice,2,0.0,0.0
+Zhang,LB#1,late twice,3,0.0,0.0
+Zhang,LB#1,early twice,2,0.0,0.0
+Zhang,LB#1,early twice,3,0.0,0.0
+Zhang,LB#1,early twice,4,0.0,0.0
+Zhang,LB#1,early twice,5,0.0,0.0
+Zhang,LB#1,equal,2,0.0,0.0
+Zhang,LB#1,equal,3,0.0,0.0
+Zhang,LB#1,equal,4,0.0,0.0
+Zhang,LB#1,equal,5,0.0,0.0
+Zhang,LB#1,late twice,2,0.0,0.0
+Zhang,LB#1,late twice,3,0.0,0.0
+Zhang,LB#1,late twice,4,0.0,0.0
+Zhang,LB#1,late twice,5,0.0,0.0
+Zhang,LB#1,early twice,2,0.0,0.0
+Zhang,LB#1,early twice,3,0.0,0.0
+Zhang,LB#1,early twice,4,0.0,0.0
+Zhang,LB#1,early twice,5,0.0,0.0
+Zhang,LB#1,equal,2,0.0,0.0
+Zhang,LB#1,equal,3,0.0,0.0
+Zhang,LB#1,equal,4,0.0,0.0
+Zhang,LB#1,equal,5,0.0,0.0
+Zhang,LB#1,late twice,2,0.0,0.0
+Zhang,LB#1,late twice,3,0.0,0.0
+Zhang,LB#1,late twice,4,0.0,0.0
+Zhang,LB#1,late twice,5,0.0,0.0
+Zhang,LB#1,early twice,2,0.0,0.0
+Zhang,LB#1,early twice,3,0.0,0.0
+Zhang,LB#1,early twice,4,0.0,0.0
+Zhang,LB#1,equal,2,0.0,0.0
+Zhang,LB#1,equal,3,0.0,0.0
+Zhang,LB#1,equal,4,0.0,0.0
+Zhang,LB#1,late twice,2,0.0,0.0
+Zhang,LB#1,late twice,3,0.0,0.0
+Zhang,LB#1,late twice,4,0.0,0.0
+Zhang,LB#1,early twice,2,0.0,0.0
+Zhang,LB#1,early twice,3,0.0,0.0
+Zhang,LB#1,early twice,4,0.0,0.0
+Zhang,LB#1,early twice,5,0.0,0.0
+Zhang,LB#1,equal,2,0.0,0.0
+Zhang,LB#1,equal,3,0.0,0.0
+Zhang,LB#1,equal,4,0.0,0.0
+Zhang,LB#1,equal,5,0.0,0.0
+Zhang,LB#1,late twice,2,0.0,0.0
+Zhang,LB#1,late twice,3,0.0,0.0
+Zhang,LB#1,late twice,4,0.0,0.0
+Zhang,LB#1,late twice,5,0.0,0.0
+Zhang,LB#1,early twice,2,0.0,0.0
+Zhang,LB#1,early twice,3,0.0,0.0
+Zhang,LB#1,early twice,4,0.0,0.0
+Zhang,LB#1,equal,2,0.0,0.0
+Zhang,LB#1,equal,3,0.0,0.0
+Zhang,LB#1,equal,4,0.0,0.0
+Zhang,LB#1,late twice,2,0.0,0.0
+Zhang,LB#1,late twice,3,0.0,0.0
+Zhang,LB#1,late twice,4,0.0,0.0
+Zhang,LB#1,early twice,2,9.094947017729282e-13,1.8189894035458566e-16
+Zhang,LB#1,early twice,3,9.094947017729282e-13,1.8189894035458566e-16
+Zhang,LB#1,early twice,4,1.8189894035458565e-12,3.637978807091713e-16
+Zhang,LB#1,equal,2,0.0,0.0
+Zhang,LB#1,equal,3,0.0,0.0
+Zhang,LB#1,equal,4,0.0,0.0
+Zhang,LB#1,late twice,2,0.0,0.0
+Zhang,LB#1,late twice,3,0.0,0.0
+Zhang,LB#1,late twice,4,0.0,0.0
+Zhang,LB#1,early twice,2,0.0,0.0
+Zhang,LB#1,early twice,3,0.0,0.0
+Zhang,LB#1,early twice,4,0.0,0.0
+Zhang,LB#1,equal,2,0.0,0.0
+Zhang,LB#1,equal,3,0.0,0.0
+Zhang,LB#1,equal,4,0.0,0.0
+Zhang,LB#1,late twice,2,0.0,0.0
+Zhang,LB#1,late twice,3,0.0,0.0
+Zhang,LB#1,late twice,4,0.0,0.0
+Zhang,LB#1,early twice,2,0.0,0.0
+Zhang,LB#1,early twice,3,0.0,0.0
+Zhang,LB#1,equal,2,0.0,0.0
+Zhang,LB#1,equal,3,0.0,0.0
+Zhang,LB#1,late twice,2,0.0,0.0
+Zhang,LB#1,late twice,3,0.0,0.0
+Zhang,LB#1,early twice,2,0.0,0.0
+Zhang,LB#1,early twice,3,0.0,0.0
+Zhang,LB#1,early twice,4,0.0,0.0
+Zhang,LB#1,equal,2,0.0,0.0
+Zhang,LB#1,equal,3,0.0,0.0
+Zhang,LB#1,equal,4,0.0,0.0
+Zhang,LB#1,late twice,2,0.0,0.0
+Zhang,LB#1,late twice,3,0.0,0.0
+Zhang,LB#1,late twice,4,0.0,0.0
+Zhang,LB#2,early twice,2,0.0,0.0
+Zhang,LB#2,early twice,3,0.0,0.0
+Zhang,LB#2,equal,2,0.0,0.0
+Zhang,LB#2,equal,3,0.0,0.0
+Zhang,LB#2,late twice,2,0.0,0.0
+Zhang,LB#2,late twice,3,0.0,0.0
+Zhang,LB#2,early twice,2,0.0,0.0
+Zhang,LB#2,early twice,3,0.0,0.0
+Zhang,LB#2,early twice,4,0.0,0.0
+Zhang,LB#2,equal,2,0.0,0.0
+Zhang,LB#2,equal,3,0.0,0.0
+Zhang,LB#2,equal,4,0.0,0.0
+Zhang,LB#2,late twice,2,0.0,0.0
+Zhang,LB#2,late twice,3,0.0,0.0
+Zhang,LB#2,late twice,4,0.0,0.0
+Zhang,LB#2,early twice,2,0.0,0.0
+Zhang,LB#2,early twice,3,0.0,0.0
+Zhang,LB#2,equal,2,0.0,0.0
+Zhang,LB#2,equal,3,0.0,0.0
+Zhang,LB#2,late twice,2,0.0,0.0
+Zhang,LB#2,late twice,3,0.0,0.0
+Zhang,LB#2,early twice,2,0.0,0.0
+Zhang,LB#2,early twice,3,0.0,0.0
+Zhang,LB#2,equal,2,0.0,0.0
+Zhang,LB#2,equal,3,0.0,0.0
+Zhang,LB#2,late twice,2,0.0,0.0
+Zhang,LB#2,late twice,3,0.0,0.0
+Zhang,LB#2,early twice,2,0.0,0.0
+Zhang,LB#2,early twice,3,0.0,0.0
+Zhang,LB#2,equal,2,0.0,0.0
+Zhang,LB#2,equal,3,0.0,0.0
+Zhang,LB#2,late twice,2,0.0,0.0
+Zhang,LB#2,late twice,3,0.0,0.0
+Zhang,LB#2,early twice,2,0.0,0.0
+Zhang,LB#2,early twice,3,0.0,0.0
+Zhang,LB#2,early twice,4,0.0,0.0
+Zhang,LB#2,equal,2,9.094947017729282e-13,4.547473508864641e-16
+Zhang,LB#2,equal,3,0.0,0.0
+Zhang,LB#2,equal,4,0.0,0.0
+Zhang,LB#2,late twice,2,4.547473508864641e-13,2.2737367544323206e-16
+Zhang,LB#2,late twice,3,0.0,0.0
+Zhang,LB#2,late twice,4,0.0,0.0
+Zhang,LB#2,early twice,2,0.0,0.0
+Zhang,LB#2,early twice,3,0.0,0.0
+Zhang,LB#2,early twice,4,0.0,0.0
+Zhang,LB#2,equal,2,0.0,0.0
+Zhang,LB#2,equal,3,0.0,0.0
+Zhang,LB#2,equal,4,0.0,0.0
+Zhang,LB#2,late twice,2,0.0,0.0
+Zhang,LB#2,late twice,3,0.0,0.0
+Zhang,LB#2,late twice,4,0.0,0.0
+Zhang,LB#2,early twice,2,0.0,0.0
+Zhang,LB#2,early twice,3,0.0,0.0
+Zhang,LB#2,early twice,4,0.0,0.0
+Zhang,LB#2,early twice,5,0.0,0.0
+Zhang,LB#2,early twice,6,0.0,0.0
+Zhang,LB#2,equal,2,0.0,0.0
+Zhang,LB#2,equal,3,0.0,0.0
+Zhang,LB#2,equal,4,0.0,0.0
+Zhang,LB#2,equal,5,0.0,0.0
+Zhang,LB#2,equal,6,0.0,0.0
+Zhang,LB#2,late twice,2,0.0,0.0
+Zhang,LB#2,late twice,3,0.0,0.0
+Zhang,LB#2,late twice,4,1.1368683772161603e-12,5.684341886080802e-16
+Zhang,LB#2,late twice,5,0.0,0.0
+Zhang,LB#2,late twice,6,0.0,0.0
+Zhang,LB#2,early twice,2,0.0,0.0
+Zhang,LB#2,early twice,3,0.0,0.0
+Zhang,LB#2,equal,2,0.0,0.0
+Zhang,LB#2,equal,3,0.0,0.0
+Zhang,LB#2,late twice,2,0.0,0.0
+Zhang,LB#2,late twice,3,0.0,0.0
+Zhang,LB#2,early twice,2,0.0,0.0
+Zhang,LB#2,early twice,3,0.0,0.0
+Zhang,LB#2,early twice,4,0.0,0.0
+Zhang,LB#2,early twice,5,1.8189894035458565e-12,4.547473508864641e-16
+Zhang,LB#2,early twice,6,1.8189894035458565e-12,4.547473508864641e-16
+Zhang,LB#2,equal,2,0.0,0.0
+Zhang,LB#2,equal,3,0.0,0.0
+Zhang,LB#2,equal,4,1.8189894035458565e-12,4.547473508864641e-16
+Zhang,LB#2,equal,5,0.0,0.0
+Zhang,LB#2,equal,6,0.0,0.0
+Zhang,LB#2,late twice,2,0.0,0.0
+Zhang,LB#2,late twice,3,0.0,0.0
+Zhang,LB#2,late twice,4,0.0,0.0
+Zhang,LB#2,late twice,5,0.0,0.0
+Zhang,LB#2,late twice,6,0.0,0.0
+Zhang,LB#2,early twice,2,0.0,0.0
+Zhang,LB#2,early twice,3,0.0,0.0
+Zhang,LB#2,early twice,4,0.0,0.0
+Zhang,LB#2,equal,2,0.0,0.0
+Zhang,LB#2,equal,3,0.0,0.0
+Zhang,LB#2,equal,4,0.0,0.0
+Zhang,LB#2,late twice,2,0.0,0.0
+Zhang,LB#2,late twice,3,0.0,0.0
+Zhang,LB#2,late twice,4,0.0,0.0
+Zhang,LB#2,early twice,2,0.0,0.0
+Zhang,LB#2,early twice,3,0.0,0.0
+Zhang,LB#2,early twice,4,0.0,0.0
+Zhang,LB#2,equal,2,0.0,0.0
+Zhang,LB#2,equal,3,0.0,0.0
+Zhang,LB#2,equal,4,0.0,0.0
+Zhang,LB#2,late twice,2,0.0,0.0
+Zhang,LB#2,late twice,3,0.0,0.0
+Zhang,LB#2,late twice,4,0.0,0.0
+Zhang,LB#2,early twice,2,0.0,0.0
+Zhang,LB#2,early twice,3,0.0,0.0
+Zhang,LB#2,early twice,4,0.0,0.0
+Zhang,LB#2,equal,2,0.0,0.0
+Zhang,LB#2,equal,3,0.0,0.0
+Zhang,LB#2,equal,4,0.0,0.0
+Zhang,LB#2,late twice,2,0.0,0.0
+Zhang,LB#2,late twice,3,0.0,0.0
+Zhang,LB#2,late twice,4,0.0,0.0
+Zhang,LB#2,early twice,2,0.0,0.0
+Zhang,LB#2,early twice,3,0.0,0.0
+Zhang,LB#2,early twice,4,0.0,0.0
+Zhang,LB#2,early twice,5,0.0,0.0
+Zhang,LB#2,equal,2,0.0,0.0
+Zhang,LB#2,equal,3,0.0,0.0
+Zhang,LB#2,equal,4,0.0,0.0
+Zhang,LB#2,equal,5,0.0,0.0
+Zhang,LB#2,late twice,2,0.0,0.0
+Zhang,LB#2,late twice,3,0.0,0.0
+Zhang,LB#2,late twice,4,0.0,0.0
+Zhang,LB#2,late twice,5,0.0,0.0
+Zhang,LB#2,early twice,2,0.0,0.0
+Zhang,LB#2,early twice,3,0.0,0.0
+Zhang,LB#2,early twice,4,0.0,0.0
+Zhang,LB#2,early twice,5,0.0,0.0
+Zhang,LB#2,equal,2,0.0,0.0
+Zhang,LB#2,equal,3,0.0,0.0
+Zhang,LB#2,equal,4,0.0,0.0
+Zhang,LB#2,equal,5,0.0,0.0
+Zhang,LB#2,late twice,2,0.0,0.0
+Zhang,LB#2,late twice,3,0.0,0.0
+Zhang,LB#2,late twice,4,0.0,0.0
+Zhang,LB#2,late twice,5,0.0,0.0
+Zhang,LB#2,early twice,2,0.0,0.0
+Zhang,LB#2,early twice,3,0.0,0.0
+Zhang,LB#2,equal,2,1.8189894035458565e-12,4.547473508864641e-16
+Zhang,LB#2,equal,3,0.0,0.0
+Zhang,LB#2,late twice,2,1.3642420526593924e-12,3.410605131648481e-16
+Zhang,LB#2,late twice,3,0.0,0.0
+Zhang,LB#2,early twice,2,0.0,0.0
+Zhang,LB#2,early twice,3,1.8189894035458565e-12,2.2737367544323206e-16
+Zhang,LB#2,early twice,4,1.8189894035458565e-12,2.2737367544323206e-16
+Zhang,LB#2,equal,2,0.0,0.0
+Zhang,LB#2,equal,3,0.0,0.0
+Zhang,LB#2,equal,4,1.8189894035458565e-12,2.2737367544323206e-16
+Zhang,LB#2,late twice,2,0.0,0.0
+Zhang,LB#2,late twice,3,0.0,0.0
+Zhang,LB#2,late twice,4,0.0,0.0
+Zhang,LB#2,early twice,2,0.0,0.0
+Zhang,LB#2,early twice,3,0.0,0.0
+Zhang,LB#2,early twice,4,0.0,0.0
+Zhang,LB#2,equal,2,0.0,0.0
+Zhang,LB#2,equal,3,0.0,0.0
+Zhang,LB#2,equal,4,0.0,0.0
+Zhang,LB#2,late twice,2,0.0,0.0
+Zhang,LB#2,late twice,3,0.0,0.0
+Zhang,LB#2,late twice,4,0.0,0.0
+Zhang,LB#2,early twice,2,0.0,0.0
+Zhang,LB#2,equal,2,0.0,0.0
+Zhang,LB#2,late twice,2,0.0,0.0
+Zhang,LB#2,early twice,2,0.0,0.0
+Zhang,LB#2,early twice,3,0.0,0.0
+Zhang,LB#2,early twice,4,0.0,0.0
+Zhang,LB#2,early twice,5,0.0,0.0
+Zhang,LB#2,equal,2,0.0,0.0
+Zhang,LB#2,equal,3,0.0,0.0
+Zhang,LB#2,equal,4,0.0,0.0
+Zhang,LB#2,equal,5,0.0,0.0
+Zhang,LB#2,late twice,2,0.0,0.0
+Zhang,LB#2,late twice,3,0.0,0.0
+Zhang,LB#2,late twice,4,0.0,0.0
+Zhang,LB#2,late twice,5,0.0,0.0
+Zhang,LB#2,early twice,2,0.0,0.0
+Zhang,LB#2,early twice,3,0.0,0.0
+Zhang,LB#2,early twice,4,2.7284841053187847e-12,3.410605131648481e-16
+Zhang,LB#2,early twice,5,0.0,0.0
+Zhang,LB#2,equal,2,0.0,0.0
+Zhang,LB#2,equal,3,0.0,0.0
+Zhang,LB#2,equal,4,0.0,0.0
+Zhang,LB#2,equal,5,0.0,0.0
+Zhang,LB#2,late twice,2,0.0,0.0
+Zhang,LB#2,late twice,3,0.0,0.0
+Zhang,LB#2,late twice,4,0.0,0.0
+Zhang,LB#2,late twice,5,9.094947017729282e-13,1.1368683772161603e-16
+Zhang,LB#2,early twice,2,0.0,0.0
+Zhang,LB#2,early twice,3,0.0,0.0
+Zhang,LB#2,early twice,4,1.8189894035458565e-12,2.2737367544323206e-16
+Zhang,LB#2,equal,2,0.0,0.0
+Zhang,LB#2,equal,3,0.0,0.0
+Zhang,LB#2,equal,4,1.8189894035458565e-12,2.2737367544323206e-16
+Zhang,LB#2,late twice,2,0.0,0.0
+Zhang,LB#2,late twice,3,0.0,0.0
+Zhang,LB#2,late twice,4,0.0,0.0
+Zhang,LB#2,early twice,2,0.0,0.0
+Zhang,LB#2,early twice,3,0.0,0.0
+Zhang,LB#2,early twice,4,0.0,0.0
+Zhang,LB#2,early twice,5,0.0,0.0
+Zhang,LB#2,equal,2,0.0,0.0
+Zhang,LB#2,equal,3,0.0,0.0
+Zhang,LB#2,equal,4,0.0,0.0
+Zhang,LB#2,equal,5,0.0,0.0
+Zhang,LB#2,late twice,2,0.0,0.0
+Zhang,LB#2,late twice,3,0.0,0.0
+Zhang,LB#2,late twice,4,0.0,0.0
+Zhang,LB#2,late twice,5,0.0,0.0
+Zhang,LB#2,early twice,2,0.0,0.0
+Zhang,LB#2,early twice,3,0.0,0.0
+Zhang,LB#2,early twice,4,0.0,0.0
+Zhang,LB#2,early twice,5,0.0,0.0
+Zhang,LB#2,equal,2,0.0,0.0
+Zhang,LB#2,equal,3,0.0,0.0
+Zhang,LB#2,equal,4,0.0,0.0
+Zhang,LB#2,equal,5,0.0,0.0
+Zhang,LB#2,late twice,2,0.0,0.0
+Zhang,LB#2,late twice,3,0.0,0.0
+Zhang,LB#2,late twice,4,0.0,0.0
+Zhang,LB#2,late twice,5,0.0,0.0
+Zhang,LB#2,early twice,2,0.0,0.0
+Zhang,LB#2,early twice,3,0.0,0.0
+Zhang,LB#2,early twice,4,0.0,0.0
+Zhang,LB#2,equal,2,0.0,0.0
+Zhang,LB#2,equal,3,0.0,0.0
+Zhang,LB#2,equal,4,0.0,0.0
+Zhang,LB#2,late twice,2,0.0,0.0
+Zhang,LB#2,late twice,3,0.0,0.0
+Zhang,LB#2,late twice,4,0.0,0.0
+Zhang,LB#2,early twice,2,9.094947017729282e-13,2.2737367544323206e-16
+Zhang,LB#2,early twice,3,1.3642420526593924e-12,3.410605131648481e-16
+Zhang,LB#2,early twice,4,2.2737367544323206e-12,5.684341886080802e-16
+Zhang,LB#2,early twice,5,2.2737367544323206e-12,5.684341886080802e-16
+Zhang,LB#2,equal,2,1.8189894035458565e-12,4.547473508864641e-16
+Zhang,LB#2,equal,3,1.8189894035458565e-12,4.547473508864641e-16
+Zhang,LB#2,equal,4,0.0,0.0
+Zhang,LB#2,equal,5,0.0,0.0
+Zhang,LB#2,late twice,2,0.0,0.0
+Zhang,LB#2,late twice,3,0.0,0.0
+Zhang,LB#2,late twice,4,0.0,0.0
+Zhang,LB#2,late twice,5,0.0,0.0
+Zhang,LB#2,early twice,2,0.0,0.0
+Zhang,LB#2,early twice,3,0.0,0.0
+Zhang,LB#2,early twice,4,0.0,0.0
+Zhang,LB#2,equal,2,0.0,0.0
+Zhang,LB#2,equal,3,0.0,0.0
+Zhang,LB#2,equal,4,0.0,0.0
+Zhang,LB#2,late twice,2,0.0,0.0
+Zhang,LB#2,late twice,3,0.0,0.0
+Zhang,LB#2,late twice,4,0.0,0.0
+Zhang,LB#2,early twice,2,0.0,0.0
+Zhang,LB#2,early twice,3,0.0,0.0
+Zhang,LB#2,early twice,4,0.0,0.0
+Zhang,LB#2,equal,2,0.0,0.0
+Zhang,LB#2,equal,3,0.0,0.0
+Zhang,LB#2,equal,4,0.0,0.0
+Zhang,LB#2,late twice,2,0.0,0.0
+Zhang,LB#2,late twice,3,0.0,0.0
+Zhang,LB#2,late twice,4,0.0,0.0
+Zhang,LB#2,early twice,2,0.0,0.0
+Zhang,LB#2,early twice,3,0.0,0.0
+Zhang,LB#2,early twice,4,0.0,0.0
+Zhang,LB#2,equal,2,0.0,0.0
+Zhang,LB#2,equal,3,0.0,0.0
+Zhang,LB#2,equal,4,0.0,0.0
+Zhang,LB#2,late twice,2,0.0,0.0
+Zhang,LB#2,late twice,3,0.0,0.0
+Zhang,LB#2,late twice,4,0.0,0.0
+Zhang,LB#2,early twice,2,0.0,0.0
+Zhang,LB#2,early twice,3,0.0,0.0
+Zhang,LB#2,early twice,4,0.0,0.0
+Zhang,LB#2,equal,2,0.0,0.0
+Zhang,LB#2,equal,3,0.0,0.0
+Zhang,LB#2,equal,4,0.0,0.0
+Zhang,LB#2,late twice,2,0.0,0.0
+Zhang,LB#2,late twice,3,0.0,0.0
+Zhang,LB#2,late twice,4,0.0,0.0
+Zhang,LB#2,early twice,2,0.0,0.0
+Zhang,LB#2,early twice,3,0.0,0.0
+Zhang,LB#2,early twice,4,0.0,0.0
+Zhang,LB#2,equal,2,0.0,0.0
+Zhang,LB#2,equal,3,0.0,0.0
+Zhang,LB#2,equal,4,0.0,0.0
+Zhang,LB#2,late twice,2,0.0,0.0
+Zhang,LB#2,late twice,3,0.0,0.0
+Zhang,LB#2,late twice,4,0.0,0.0
+Zhang,LB#2,early twice,2,0.0,0.0
+Zhang,LB#2,early twice,3,0.0,0.0
+Zhang,LB#2,early twice,4,0.0,0.0
+Zhang,LB#2,equal,2,0.0,0.0
+Zhang,LB#2,equal,3,0.0,0.0
+Zhang,LB#2,equal,4,0.0,0.0
+Zhang,LB#2,late twice,2,0.0,0.0
+Zhang,LB#2,late twice,3,0.0,0.0
+Zhang,LB#2,late twice,4,0.0,0.0
+Zhang,LB#2,early twice,2,0.0,0.0
+Zhang,LB#2,early twice,3,0.0,0.0
+Zhang,LB#2,equal,2,0.0,0.0
+Zhang,LB#2,equal,3,0.0,0.0
+Zhang,LB#2,late twice,2,0.0,0.0
+Zhang,LB#2,late twice,3,0.0,0.0
+Zhang,LB#2,early twice,2,0.0,0.0
+Zhang,LB#2,early twice,3,0.0,0.0
+Zhang,LB#2,equal,2,0.0,0.0
+Zhang,LB#2,equal,3,0.0,0.0
+Zhang,LB#2,late twice,2,0.0,0.0
+Zhang,LB#2,late twice,3,0.0,0.0

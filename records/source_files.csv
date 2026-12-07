@@ -1,0 +1,29 @@
+﻿family,source,file,bytes,sha256
+NASA 7079,https://ntrs.nasa.gov/citations/19680006007,R5/previous/sources/nasa7079/verified_prefixes.txt,4406,f67bfe4ad046e081e2184b9cfc9fa2dff772d69745acf6c062bf62bfcc85ad64
+A572,https://doi.org/10.3390/met16121290,inputs/steel_source.zip,1082892,8dfb4b451b615ec7c77844bdd3f1d1a62ec93d688bff83fed842794f2e90eb70
+Welded A572,https://doi.org/10.3390/met16121290,inputs/steel_source.zip,1082892,8dfb4b451b615ec7c77844bdd3f1d1a62ec93d688bff83fed842794f2e90eb70
+Langley +6 mm,https://ntrs.nasa.gov/citations/20050215293,R5/sources/round_robin/NASA_TM_2005_213907.pdf,335887,5c9343708a91a209ba142761e860678c4287796e486d03c818d5b9ace7daa258
+Langley +6 mm,https://ntrs.nasa.gov/citations/20050215293,inputs/raw_four_faces.csv,30513,43bcc7462519f16c2d10ac2a921f4ee61746b7c4e50c1fef68b1d84502dc4921
+Langley +12 mm,https://ntrs.nasa.gov/citations/20050215293,R5/sources/round_robin/NASA_TM_2005_213907.pdf,335887,5c9343708a91a209ba142761e860678c4287796e486d03c818d5b9ace7daa258
+Langley +12 mm,https://ntrs.nasa.gov/citations/20050215293,inputs/raw_four_faces.csv,30513,43bcc7462519f16c2d10ac2a921f4ee61746b7c4e50c1fef68b1d84502dc4921
+Delft CA,https://doi.org/10.1016/j.engfracmech.2021.107841,R5/previous/inherited/baseline/sources/trajectories.csv,1550901,31e4d6dad1892ab0ea42cd0e48f44537bdb3dd0ba9b84dfeeedd860e3d875897
+Delft OL,https://doi.org/10.1016/j.engfracmech.2021.107841,R5/previous/inherited/baseline/sources/trajectories.csv,1550901,31e4d6dad1892ab0ea42cd0e48f44537bdb3dd0ba9b84dfeeedd860e3d875897
+Virkler,https://doi.org/10.1115/1.3443666,R5/previous/inherited/baseline/sources/trajectories.csv,1550901,31e4d6dad1892ab0ea42cd0e48f44537bdb3dd0ba9b84dfeeedd860e3d875897
+D-8224,https://ntrs.nasa.gov/citations/19760023517,R5/previous/inherited/baseline/sources/trajectories.csv,1550901,31e4d6dad1892ab0ea42cd0e48f44537bdb3dd0ba9b84dfeeedd860e3d875897
+Zhang,https://researchdiscovery.drexel.edu/esploro/outputs/doctoral/Fatigue-crack-link-up-in-riveted-lap/991022083453904721,R5/previous/inherited/baseline/sources/trajectories.csv,1550901,31e4d6dad1892ab0ea42cd0e48f44537bdb3dd0ba9b84dfeeedd860e3d875897
+Lu-Meeker,https://doi.org/10.1080/00401706.1993.10485038,R5/previous/inherited/baseline/sources/LuMeeker_surveys.csv,3550,1853758601536d5381e9df8a4b8ec27ad37e6ce64021cf65373966f73befb66e
+S460,https://doi.org/10.17632/ytny53v2fn.2,R5/previous/inherited/sources/S460.xlsx,210307,c80725a36672ca065aac19caed98be1fc2f7375d64ded4eb3052a25f1a0d0e54
+Oklahoma MT,https://doi.org/10.17632/b6tsx983mc.1,R5/previous/inherited/sources/MT/Crack_Growth_1.mat,1161,1d4bfc67c35ec94d034510a41016ac6274131571ff642a8d733ee935a9d8c153
+Oklahoma MT,https://doi.org/10.17632/b6tsx983mc.1,R5/previous/inherited/sources/MT/Crack_Growth_2.mat,1153,7e1f4f9a6e11c2484411441f38cbd6f9013caab7bf10b542448ff3f36196a6f6
+Oklahoma MT,https://doi.org/10.17632/b6tsx983mc.1,R5/previous/inherited/sources/MT/Crack_Growth_3.mat,1174,4fe8c5b4f76d6434d4e5b6350b9f35ca05a4938d2ec4411d2da2141f188afe4d
+Oklahoma MT,https://doi.org/10.17632/b6tsx983mc.1,R5/previous/inherited/sources/MT/Crack_Growth_4.mat,1211,edd9b0db1aac6ee214c711d207241ce78d8a0cd84a29eb0cf8bd6e760123fc53
+Oklahoma MT,https://doi.org/10.17632/b6tsx983mc.1,R5/previous/inherited/sources/MT/Crack_Growth_5.mat,1278,27c9bf7430ab782a98870c5429825ffcd2225cc3dbb70db11218f50139584afd
+FM94,https://doi.org/10.4121/uuid:1495c951-33e2-43ab-9f41-5ed3b57ba02f,R5/previous/inherited/sources/fm94/data.zip,3695993,619e59d9736b4fb5921c6784d7896b15d579c0de8e0e9de1db759d537f52f758
+FM94 series D/E,https://doi.org/10.4121/uuid:ac105275-9dd6-4846-841d-4b0f164e6503,R5/previous/inherited/sources/adhesive_II/data.zip,2479237,4ee24df109aa30c4dce214a2b8d83261a8187b7e6322e76a653e8eaf804888e3
+FM94 80C,https://doi.org/10.4121/uuid:014ac681-e907-45b8-ba57-4d582693b072,R5/previous/inherited/sources/hot/data.zip,1251171,2fe7fd76c26905c2240e49112301f418d47f2a1d6cb1048bb139e286d744ccd1
+FM94 B/C,https://doi.org/10.4121/uuid:a2997418-682b-46f5-a988-ba0c88d7350e,R5/previous/sources/adhesive/data.zip,4550578,5d87c22fc836abb73c81ad34395239caa6e5c8313663c07a2411afa24d913dd0
+Block DCB,https://doi.org/10.17632/gj69dy4pcp.1,R5/previous/sources/blocks/data.zip,248433,64d2d0f93e9d55452b4c4519de15b4e4dbcd7ca023b1b663167779a54d47a24e
+Block starts,https://doi.org/10.17632/gj69dy4pcp.1,R5/previous/sources/blocks/data.zip,248433,64d2d0f93e9d55452b4c4519de15b4e4dbcd7ca023b1b663167779a54d47a24e
+PHM,https://data.nasa.gov/dataset/fatigue-crack-growth-in-aluminum-lap-joint,R5/previous/inherited/baseline/sources/trajectories.csv,1550901,31e4d6dad1892ab0ea42cd0e48f44537bdb3dd0ba9b84dfeeedd860e3d875897
+Frozen growth predictor,"Synthetic prior, tail-weighted checkpoint, seed 61, selected at update 500",inputs/checkpoint/quot_tail_61.pt,90685,ef9847b19a3e53ee37e053f3409b59d736ca32fc20d335d83f477c086b164c15
+Virkler donor and calibration pool,"48 completed development records, with original physical IDs; 24 fitting and 24 calibration records",inputs/checkpoint/Virkler_development.csv.gz,43381,4c5c01c555881f9abf23f47fa1981b9b7c685470dcd10b8437c46acdb12e90cb

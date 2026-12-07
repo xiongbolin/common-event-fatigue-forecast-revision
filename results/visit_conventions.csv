@@ -1,0 +1,20 @@
+family,delivery_lag,all_records,revisits,eligible_at_acquisition,eligible_at_delivery
+A572,0,48,40,40,40
+Block DCB,0,12,10,10,10
+Block starts,0,248,205,195,195
+D-8224,0,81,40,38,38
+Delft CA,500,30,25,25,22
+Delft OL,500,12,10,10,10
+FM94,0,50,37,22,22
+FM94 80C,0,6,4,4,4
+FM94 B/C,0,12,9,9,9
+FM94 series D/E,0,8,6,6,6
+Langley +12 mm,0,36,30,30,30
+Langley +6 mm,0,36,30,30,30
+Lu-Meeker,0,91,70,45,45
+NASA 7079,0,163,92,89,89
+Oklahoma MT,0,26,21,19,19
+S460,0,33,27,27,27
+Virkler,0,120,100,100,100
+Welded A572,0,36,30,30,30
+Zhang,0,455,320,311,311

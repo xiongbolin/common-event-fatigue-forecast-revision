@@ -1,0 +1,4 @@
+penalty,prefixes,clipped,finite_inverse,strict_discount,max_release_difference
+early twice,1106,564,165,280,4.656612873077393e-10
+equal,1106,500,215,313,4.074536263942719e-10
+late twice,1106,371,267,404,5.093170329928398e-10

@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+build/
+artwork/vector/
+artwork/png/
+figure_assets/
+supplement/

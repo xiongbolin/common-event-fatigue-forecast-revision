@@ -1,0 +1,673 @@
+family,window,unit,rule,reference,delta
+A572,all,MB_01,common,free,0
+A572,all,MB_02,common,free,0
+A572,all,MB_03,common,free,0
+A572,all,MB_04,common,free,0
+A572,all,MB_05,common,free,1663.585450995
+A572,all,MB_06,common,free,0
+A572,all,MB_07,common,free,5713.620273464
+A572,all,MB_08,common,free,-10574.92577017
+A572,all,MB_01,common,residual,2852.489400168
+A572,all,MB_02,common,residual,2049.196894057
+A572,all,MB_03,common,residual,1780.113947505
+A572,all,MB_04,common,residual,3676.572620416
+A572,all,MB_05,common,residual,585.8952773016
+A572,all,MB_06,common,residual,1179.55392272
+A572,all,MB_07,common,residual,101.050541299
+A572,all,MB_08,common,residual,-68.8039990144
+A572,all,MB_01,free,free residual,2852.489400168
+A572,all,MB_02,free,free residual,2049.196894057
+A572,all,MB_03,free,free residual,1780.113947505
+A572,all,MB_04,free,free residual,3676.572620416
+A572,all,MB_05,free,free residual,2022.258278904
+A572,all,MB_06,free,free residual,1179.55392272
+A572,all,MB_07,free,free residual,4226.284790971
+A572,all,MB_08,free,free residual,21229.82071619
+A572,all,MB_01,residual,blend,-7263.811306551
+A572,all,MB_02,residual,blend,-4579.715161483
+A572,all,MB_03,residual,blend,-9196.577724079
+A572,all,MB_04,residual,blend,-15959.20066461
+A572,all,MB_05,residual,blend,-13522.03882514
+A572,all,MB_06,residual,blend,1113.482709214
+A572,all,MB_07,residual,blend,357.3812742406
+A572,all,MB_08,residual,blend,-507.9451312874
+A572,all,MB_01,curvature,blend,2803.091790538
+A572,all,MB_02,curvature,blend,4217.79184535
+A572,all,MB_03,curvature,blend,2394.702331169
+A572,all,MB_04,curvature,blend,3310.548752398
+A572,all,MB_05,curvature,blend,2083.091926098
+A572,all,MB_06,curvature,blend,3792.041449594
+A572,all,MB_07,curvature,blend,26.8271362712
+A572,all,MB_08,curvature,blend,137.8986145606
+A572,all,MB_01,common,half,1487.649575165
+A572,all,MB_02,common,half,2198.729650879
+A572,all,MB_03,common,half,942.134607798
+A572,all,MB_04,common,half,1802.19504257
+A572,all,MB_05,common,half,575.3289138936
+A572,all,MB_06,common,half,2474.394592019
+A572,all,MB_07,common,half,50.425243334
+A572,all,MB_08,common,half,-34.0741174346
+NASA 7079,all,1O-1T,common,free,0
+NASA 7079,all,1O-2L,common,free,0
+NASA 7079,all,1O-2T,common,free,0
+NASA 7079,all,1P-1T,common,free,0
+NASA 7079,all,1P-2L,common,free,0
+NASA 7079,all,1U-1L,common,free,0
+NASA 7079,all,1U-1T,common,free,0
+NASA 7079,all,1U-2L,common,free,0
+NASA 7079,all,1U-2T,common,free,0
+NASA 7079,all,2O-1T,common,free,-9799.251788814
+NASA 7079,all,2O-2T,common,free,0
+NASA 7079,all,2P-2T,common,free,-496.2044368955
+NASA 7079,all,2P-3L,common,free,0
+NASA 7079,all,2U-1T,common,free,-1608.085559563
+NASA 7079,all,2U-3L,common,free,0
+NASA 7079,all,5O-1T,common,free,-1895.614395923
+NASA 7079,all,5O-2L,common,free,0
+NASA 7079,all,5O-2T,common,free,-9607.832106492
+NASA 7079,all,5P-1L,common,free,-339.9509243143
+NASA 7079,all,5P-2L,common,free,-881.0572713486
+NASA 7079,all,5P-2T,common,free,0
+NASA 7079,all,5P-3L,common,free,0
+NASA 7079,all,5U-1T,common,free,-4414.105904387
+NASA 7079,all,5U-2T,common,free,0
+NASA 7079,all,6O-1T,common,free,-7176.755401415
+NASA 7079,all,6O-2T,common,free,0
+NASA 7079,all,6O-3L,common,free,0
+NASA 7079,all,6P-1L,common,free,0
+NASA 7079,all,6P-1T,common,free,0
+NASA 7079,all,6P-2T,common,free,0
+NASA 7079,all,6P-3L,common,free,0
+NASA 7079,all,6U-1L,common,free,0
+NASA 7079,all,6U-1T,common,free,-949.861888056
+NASA 7079,all,6U-3L,common,free,0
+NASA 7079,all,CNL-1O,common,free,0
+NASA 7079,all,CNL-1P,common,free,0
+NASA 7079,all,CNL-1U,common,free,0
+NASA 7079,all,CNL-2O,common,free,-2642.399189452
+NASA 7079,all,CNL-2P,common,free,0
+NASA 7079,all,CNL-2U,common,free,0
+NASA 7079,all,CNL-5O,common,free,0
+NASA 7079,all,CNL-5P,common,free,0
+NASA 7079,all,CNL-5U,common,free,0
+NASA 7079,all,CNL-6P,common,free,0
+NASA 7079,all,CNL-6U,common,free,0
+NASA 7079,all,1O-1T,common,residual,1712.309316097
+NASA 7079,all,1O-2L,common,residual,66.3293048217
+NASA 7079,all,1O-2T,common,residual,1195.57061873
+NASA 7079,all,1P-1T,common,residual,1591.106005769
+NASA 7079,all,1P-2L,common,residual,202.5217036066
+NASA 7079,all,1U-1L,common,residual,197.1387492941
+NASA 7079,all,1U-1T,common,residual,330.832477403
+NASA 7079,all,1U-2L,common,residual,797.3774898342
+NASA 7079,all,1U-2T,common,residual,1240.662146192
+NASA 7079,all,2O-1T,common,residual,0
+NASA 7079,all,2O-2T,common,residual,844.8093535243
+NASA 7079,all,2P-2T,common,residual,1674.948736372
+NASA 7079,all,2P-3L,common,residual,279.6670949844
+NASA 7079,all,2U-1T,common,residual,441.3801047713
+NASA 7079,all,2U-3L,common,residual,-164.2956798629
+NASA 7079,all,5O-1T,common,residual,298.1900703288
+NASA 7079,all,5O-2L,common,residual,5.069857345799
+NASA 7079,all,5O-2T,common,residual,236.6885907999
+NASA 7079,all,5P-1L,common,residual,119.5868606563
+NASA 7079,all,5P-2L,common,residual,0
+NASA 7079,all,5P-2T,common,residual,-123.8479310799
+NASA 7079,all,5P-3L,common,residual,262.6463618753
+NASA 7079,all,5U-1T,common,residual,-976.1158448945
+NASA 7079,all,5U-2T,common,residual,367.9741541058
+NASA 7079,all,6O-1T,common,residual,-365.679478529
+NASA 7079,all,6O-2T,common,residual,867.9612082141
+NASA 7079,all,6O-3L,common,residual,30.4540026817
+NASA 7079,all,6P-1L,common,residual,75.721263882
+NASA 7079,all,6P-1T,common,residual,1472.403036165
+NASA 7079,all,6P-2T,common,residual,497.3764534642
+NASA 7079,all,6P-3L,common,residual,-6.004287396421
+NASA 7079,all,6U-1L,common,residual,68.2313802673
+NASA 7079,all,6U-1T,common,residual,778.4741365176
+NASA 7079,all,6U-3L,common,residual,215.3281905903
+NASA 7079,all,CNL-1O,common,residual,800.3063669066
+NASA 7079,all,CNL-1P,common,residual,522.7948080713
+NASA 7079,all,CNL-1U,common,residual,-241.0995933613
+NASA 7079,all,CNL-2O,common,residual,-354.3327812007
+NASA 7079,all,CNL-2P,common,residual,473.1618283285
+NASA 7079,all,CNL-2U,common,residual,249.7678842021
+NASA 7079,all,CNL-5O,common,residual,-150.0641178203
+NASA 7079,all,CNL-5P,common,residual,468.7471515927
+NASA 7079,all,CNL-5U,common,residual,404.3831461493
+NASA 7079,all,CNL-6P,common,residual,200.4660879558
+NASA 7079,all,CNL-6U,common,residual,170.1966989277
+NASA 7079,all,1O-1T,free,free residual,1712.309316097
+NASA 7079,all,1O-2L,free,free residual,66.3293048217
+NASA 7079,all,1O-2T,free,free residual,1195.57061873
+NASA 7079,all,1P-1T,free,free residual,1591.106005769
+NASA 7079,all,1P-2L,free,free residual,202.5217036066
+NASA 7079,all,1U-1L,free,free residual,197.1387492941
+NASA 7079,all,1U-1T,free,free residual,330.832477403
+NASA 7079,all,1U-2L,free,free residual,797.3774898342
+NASA 7079,all,1U-2T,free,free residual,1240.662146192
+NASA 7079,all,2O-1T,free,free residual,4516.224352362
+NASA 7079,all,2O-2T,free,free residual,844.8093535243
+NASA 7079,all,2P-2T,free,free residual,2171.153173267
+NASA 7079,all,2P-3L,free,free residual,279.6670949844
+NASA 7079,all,2U-1T,free,free residual,2049.465664334
+NASA 7079,all,2U-3L,free,free residual,-164.2956798629
+NASA 7079,all,5O-1T,free,free residual,2193.804466252
+NASA 7079,all,5O-2L,free,free residual,5.069857345799
+NASA 7079,all,5O-2T,free,free residual,4451.857962907
+NASA 7079,all,5P-1L,free,free residual,459.5377849706
+NASA 7079,all,5P-2L,free,free residual,528.0478773722
+NASA 7079,all,5P-2T,free,free residual,-123.8479310799
+NASA 7079,all,5P-3L,free,free residual,262.6463618753
+NASA 7079,all,5U-1T,free,free residual,1075.821326476
+NASA 7079,all,5U-2T,free,free residual,367.9741541058
+NASA 7079,all,6O-1T,free,free residual,3475.558810046
+NASA 7079,all,6O-2T,free,free residual,867.9612082141
+NASA 7079,all,6O-3L,free,free residual,30.4540026817
+NASA 7079,all,6P-1L,free,free residual,75.721263882
+NASA 7079,all,6P-1T,free,free residual,1472.403036165
+NASA 7079,all,6P-2T,free,free residual,497.3764534642
+NASA 7079,all,6P-3L,free,free residual,-6.004287396421
+NASA 7079,all,6U-1L,free,free residual,68.2313802673
+NASA 7079,all,6U-1T,free,free residual,1728.336024574
+NASA 7079,all,6U-3L,free,free residual,215.3281905903
+NASA 7079,all,CNL-1O,free,free residual,800.3063669066
+NASA 7079,all,CNL-1P,free,free residual,522.7948080713
+NASA 7079,all,CNL-1U,free,free residual,-241.0995933613
+NASA 7079,all,CNL-2O,free,free residual,1123.618531141
+NASA 7079,all,CNL-2P,free,free residual,473.1618283285
+NASA 7079,all,CNL-2U,free,free residual,249.7678842021
+NASA 7079,all,CNL-5O,free,free residual,-150.0641178203
+NASA 7079,all,CNL-5P,free,free residual,468.7471515927
+NASA 7079,all,CNL-5U,free,free residual,404.3831461493
+NASA 7079,all,CNL-6P,free,free residual,200.4660879558
+NASA 7079,all,CNL-6U,free,free residual,170.1966989277
+NASA 7079,all,1O-1T,residual,blend,-586.5851250184
+NASA 7079,all,1O-2L,residual,blend,-13.874669951
+NASA 7079,all,1O-2T,residual,blend,844.7618692843
+NASA 7079,all,1P-1T,residual,blend,259.3341077107
+NASA 7079,all,1P-2L,residual,blend,43.1837633723
+NASA 7079,all,1U-1L,residual,blend,-33.57526788307
+NASA 7079,all,1U-1T,residual,blend,-67.8949692394
+NASA 7079,all,1U-2L,residual,blend,111.7804982458
+NASA 7079,all,1U-2T,residual,blend,-392.0887834786
+NASA 7079,all,2O-1T,residual,blend,0
+NASA 7079,all,2O-2T,residual,blend,1753.638986657
+NASA 7079,all,2P-2T,residual,blend,1166.583843834
+NASA 7079,all,2P-3L,residual,blend,233.3928408926
+NASA 7079,all,2U-1T,residual,blend,548.3909051897
+NASA 7079,all,2U-3L,residual,blend,275.460698848
+NASA 7079,all,5O-1T,residual,blend,1547.526430125
+NASA 7079,all,5O-2L,residual,blend,-5.4368939489
+NASA 7079,all,5O-2T,residual,blend,2224.16609754
+NASA 7079,all,5P-1L,residual,blend,428.5040152173
+NASA 7079,all,5P-2L,residual,blend,0
+NASA 7079,all,5P-2T,residual,blend,-157.4074190349
+NASA 7079,all,5P-3L,residual,blend,168.9308267661
+NASA 7079,all,5U-1T,residual,blend,-114.3581620083
+NASA 7079,all,5U-2T,residual,blend,-417.211683244
+NASA 7079,all,6O-1T,residual,blend,-716.4608202832
+NASA 7079,all,6O-2T,residual,blend,846.1734832098
+NASA 7079,all,6O-3L,residual,blend,3.653792548499
+NASA 7079,all,6P-1L,residual,blend,132.8546570324
+NASA 7079,all,6P-1T,residual,blend,-38.27051258563
+NASA 7079,all,6P-2T,residual,blend,376.1343100876
+NASA 7079,all,6P-3L,residual,blend,-14.99984208465
+NASA 7079,all,6U-1L,residual,blend,24.0206836261
+NASA 7079,all,6U-1T,residual,blend,931.678647748
+NASA 7079,all,6U-3L,residual,blend,122.0187902219
+NASA 7079,all,CNL-1O,residual,blend,-201.3493823408
+NASA 7079,all,CNL-1P,residual,blend,-1480.732401536
+NASA 7079,all,CNL-1U,residual,blend,2665.57130349
+NASA 7079,all,CNL-2O,residual,blend,59.1648101641
+NASA 7079,all,CNL-2P,residual,blend,283.6617392707
+NASA 7079,all,CNL-2U,residual,blend,31.0514224107
+NASA 7079,all,CNL-5O,residual,blend,266.6477905906
+NASA 7079,all,CNL-5P,residual,blend,-204.1699053544
+NASA 7079,all,CNL-5U,residual,blend,53.71384517951
+NASA 7079,all,CNL-6P,residual,blend,-157.3609972711
+NASA 7079,all,CNL-6U,residual,blend,304.2369143538
+NASA 7079,all,1O-1T,curvature,blend,1888.229958019
+NASA 7079,all,1O-2L,curvature,blend,113.0773364074
+NASA 7079,all,1O-2T,curvature,blend,1357.864687832
+NASA 7079,all,1P-1T,curvature,blend,1777.527826978
+NASA 7079,all,1P-2L,curvature,blend,222.6238365376
+NASA 7079,all,1U-1L,curvature,blend,192.5991476879
+NASA 7079,all,1U-1T,curvature,blend,323.1274213495
+NASA 7079,all,1U-2L,curvature,blend,822.0272774811
+NASA 7079,all,1U-2T,curvature,blend,1196.25727039
+NASA 7079,all,2O-1T,curvature,blend,0
+NASA 7079,all,2O-2T,curvature,blend,1322.151712447
+NASA 7079,all,2P-2T,curvature,blend,2729.206506377
+NASA 7079,all,2P-3L,curvature,blend,335.2348135367
+NASA 7079,all,2U-1T,curvature,blend,1685.328304237
+NASA 7079,all,2U-3L,curvature,blend,-143.9699316511
+NASA 7079,all,5O-1T,curvature,blend,2154.31043066
+NASA 7079,all,5O-2L,curvature,blend,-5.193966395
+NASA 7079,all,5O-2T,curvature,blend,2505.860683656
+NASA 7079,all,5P-1L,curvature,blend,531.3672974515
+NASA 7079,all,5P-2L,curvature,blend,0
+NASA 7079,all,5P-2T,curvature,blend,-148.8678047626
+NASA 7079,all,5P-3L,curvature,blend,305.6108684814
+NASA 7079,all,5U-1T,curvature,blend,-589.6759921551
+NASA 7079,all,5U-2T,curvature,blend,-481.2959925768
+NASA 7079,all,6O-1T,curvature,blend,-942.2848014828
+NASA 7079,all,6O-2T,curvature,blend,937.8939073858
+NASA 7079,all,6O-3L,curvature,blend,30.8288689208
+NASA 7079,all,6P-1L,curvature,blend,90.555386689
+NASA 7079,all,6P-1T,curvature,blend,764.3506631615
+NASA 7079,all,6P-2T,curvature,blend,1097.200223493
+NASA 7079,all,6P-3L,curvature,blend,-29.06276644856
+NASA 7079,all,6U-1L,curvature,blend,70.4939143618
+NASA 7079,all,6U-1T,curvature,blend,2324.810326575
+NASA 7079,all,6U-3L,curvature,blend,239.8687955157
+NASA 7079,all,CNL-1O,curvature,blend,654.6669543715
+NASA 7079,all,CNL-1P,curvature,blend,440.141085982
+NASA 7079,all,CNL-1U,curvature,blend,-64.2229077265
+NASA 7079,all,CNL-2O,curvature,blend,-43.67760154135
+NASA 7079,all,CNL-2P,curvature,blend,518.3584699652
+NASA 7079,all,CNL-2U,curvature,blend,253.0268866164
+NASA 7079,all,CNL-5O,curvature,blend,-132.6195137848
+NASA 7079,all,CNL-5P,curvature,blend,434.3696295658
+NASA 7079,all,CNL-5U,curvature,blend,412.577891136
+NASA 7079,all,CNL-6P,curvature,blend,-126.5981912943
+NASA 7079,all,CNL-6U,curvature,blend,266.7023951752
+NASA 7079,all,1O-1T,common,half,793.932621161
+NASA 7079,all,1O-2L,common,half,58.2397938686
+NASA 7079,all,1O-2T,common,half,565.9327121426
+NASA 7079,all,1P-1T,common,half,742.9688470804
+NASA 7079,all,1P-2L,common,half,95.92081460559
+NASA 7079,all,1U-1L,common,half,94.9912830067
+NASA 7079,all,1U-1T,common,half,160.4363514867
+NASA 7079,all,1U-2L,common,half,373.8896996611
+NASA 7079,all,1U-2T,common,half,595.2360140472
+NASA 7079,all,2O-1T,common,half,0
+NASA 7079,all,2O-2T,common,half,368.8818891482
+NASA 7079,all,2P-2T,common,half,484.3194409799
+NASA 7079,all,2P-3L,common,half,130.3421942116
+NASA 7079,all,2U-1T,common,half,-134.188734916
+NASA 7079,all,2U-3L,common,half,-80.57382653558
+NASA 7079,all,5O-1T,common,half,-84.604202186
+NASA 7079,all,5O-2L,common,half,12.2837733581
+NASA 7079,all,5O-2T,common,half,702.5226933868
+NASA 7079,all,5P-1L,common,half,-9.83023817655
+NASA 7079,all,5P-2L,common,half,0
+NASA 7079,all,5P-2T,common,half,-59.2458172491
+NASA 7079,all,5P-3L,common,half,121.7054226362
+NASA 7079,all,5U-1T,common,half,-510.1310750455
+NASA 7079,all,5U-2T,common,half,170.4999907449
+NASA 7079,all,6O-1T,common,half,-62.57180598625
+NASA 7079,all,6O-2T,common,half,410.1845402252
+NASA 7079,all,6O-3L,common,half,14.8150224867
+NASA 7079,all,6P-1L,common,half,36.7403118594
+NASA 7079,all,6P-1T,common,half,741.2893693302
+NASA 7079,all,6P-2T,common,half,439.3999264344
+NASA 7079,all,6P-3L,common,half,8.058983818879
+NASA 7079,all,6U-1L,common,half,33.2721222647
+NASA 7079,all,6U-1T,common,half,-179.0397269544
+NASA 7079,all,6U-3L,common,half,101.6265387593
+NASA 7079,all,CNL-1O,common,half,383.0215642177
+NASA 7079,all,CNL-1P,common,half,255.9230677405
+NASA 7079,all,CNL-1U,common,half,-146.916920237
+NASA 7079,all,CNL-2O,common,half,-180.4985117491
+NASA 7079,all,CNL-2P,common,half,226.3221344225
+NASA 7079,all,CNL-2U,common,half,121.423005194
+NASA 7079,all,CNL-5O,common,half,-73.763011215
+NASA 7079,all,CNL-5P,common,half,223.577998866
+NASA 7079,all,CNL-5U,common,half,193.8287107632
+NASA 7079,all,CNL-6P,common,half,92.0596379574
+NASA 7079,all,CNL-6U,common,half,77.0053139815
+Welded A572,all,FCAW1,common,free,-70115.96799117
+Welded A572,all,FCAW2,common,free,-50390.1458019
+Welded A572,all,FCAW3,common,free,-30606.31928881
+Welded A572,all,GMAW1,common,free,-8474.463039953
+Welded A572,all,GMAW2,common,free,-52765.02401648
+Welded A572,all,GMAW3,common,free,-47547.31186008
+Welded A572,all,FCAW1,common,residual,-58.365101531
+Welded A572,all,FCAW2,common,residual,0
+Welded A572,all,FCAW3,common,residual,0
+Welded A572,all,GMAW1,common,residual,-272.8257558686
+Welded A572,all,GMAW2,common,residual,-501.8518131112
+Welded A572,all,GMAW3,common,residual,69.6
+Welded A572,all,FCAW1,free,free residual,76844.94786241
+Welded A572,all,FCAW2,free,free residual,52302.40468735
+Welded A572,all,FCAW3,free,free residual,47145.04007333
+Welded A572,all,GMAW1,free,free residual,-649.1459179405
+Welded A572,all,GMAW2,free,free residual,47168.96871726
+Welded A572,all,GMAW3,free,free residual,40800.54663875
+Welded A572,all,FCAW1,residual,blend,73.06917120471
+Welded A572,all,FCAW2,residual,blend,-99.1597276876
+Welded A572,all,FCAW3,residual,blend,4299.729526436
+Welded A572,all,GMAW1,residual,blend,-1000.674541129
+Welded A572,all,GMAW2,residual,blend,336.1006733491
+Welded A572,all,GMAW3,residual,blend,-8274.329043405
+Welded A572,all,FCAW1,curvature,blend,29.77944283919
+Welded A572,all,FCAW2,curvature,blend,37.6754067344
+Welded A572,all,FCAW3,curvature,blend,-100.1350858232
+Welded A572,all,GMAW1,curvature,blend,-1309.253815384
+Welded A572,all,GMAW2,curvature,blend,651.2899454716
+Welded A572,all,GMAW3,curvature,blend,-8204.729043405
+Welded A572,all,FCAW1,common,half,-28.9171631434
+Welded A572,all,FCAW2,common,half,0
+Welded A572,all,FCAW3,common,half,0
+Welded A572,all,GMAW1,common,half,-200.8385722646
+Welded A572,all,GMAW2,common,half,-501.8518131112
+Welded A572,all,GMAW3,common,half,69.6
+A572,last fifth,MB_01,common,free,0
+A572,last fifth,MB_02,common,free,0
+A572,last fifth,MB_03,common,free,0
+A572,last fifth,MB_04,common,free,0
+A572,last fifth,MB_05,common,free,0
+A572,last fifth,MB_06,common,free,0
+A572,last fifth,MB_07,common,free,0
+A572,last fifth,MB_08,common,free,0
+A572,last fifth,MB_01,common,residual,315.1683888445
+A572,last fifth,MB_02,common,residual,73.17779936301
+A572,last fifth,MB_03,common,residual,-89.87772114051
+A572,last fifth,MB_04,common,residual,35.27960801052
+A572,last fifth,MB_05,common,residual,52.02074915901
+A572,last fifth,MB_06,common,residual,933.6188562003
+A572,last fifth,MB_07,common,residual,252.6263532475
+A572,last fifth,MB_08,common,residual,-172.009997536
+A572,last fifth,MB_01,free,free residual,315.1683888445
+A572,last fifth,MB_02,free,free residual,73.17779936301
+A572,last fifth,MB_03,free,free residual,-89.87772114051
+A572,last fifth,MB_04,free,free residual,35.27960801052
+A572,last fifth,MB_05,free,free residual,52.02074915901
+A572,last fifth,MB_06,free,free residual,933.6188562003
+A572,last fifth,MB_07,free,free residual,252.6263532475
+A572,last fifth,MB_08,free,free residual,-172.009997536
+A572,last fifth,MB_01,residual,blend,-1463.810974118
+A572,last fifth,MB_02,residual,blend,-662.594670958
+A572,last fifth,MB_03,residual,blend,-962.842826269
+A572,last fifth,MB_04,residual,blend,-3652.255037919
+A572,last fifth,MB_05,residual,blend,-3911.30210553
+A572,last fifth,MB_06,residual,blend,-723.0002348223
+A572,last fifth,MB_07,residual,blend,893.4531856015
+A572,last fifth,MB_08,residual,blend,-1269.862828219
+A572,last fifth,MB_01,curvature,blend,426.755907777
+A572,last fifth,MB_02,curvature,blend,260.842251264
+A572,last fifth,MB_03,curvature,blend,364.755518646
+A572,last fifth,MB_04,curvature,blend,402.190766017
+A572,last fifth,MB_05,curvature,blend,279.823818766
+A572,last fifth,MB_06,curvature,blend,-139.4907730113
+A572,last fifth,MB_07,curvature,blend,67.067840678
+A572,last fifth,MB_08,curvature,blend,344.7465364015
+A572,last fifth,MB_01,common,half,155.728424279
+A572,last fifth,MB_02,common,half,36.43165118049
+A572,last fifth,MB_03,common,half,-44.77875443202
+A572,last fifth,MB_04,common,half,17.48568783101
+A572,last fifth,MB_05,common,half,25.60484063899
+A572,last fifth,MB_06,common,half,478.1896160477
+A572,last fifth,MB_07,common,half,126.063108335
+A572,last fifth,MB_08,common,half,-85.1852935865
+NASA 7079,last fifth,1O-1T,common,free,0
+NASA 7079,last fifth,1O-2L,common,free,0
+NASA 7079,last fifth,1O-2T,common,free,0
+NASA 7079,last fifth,1P-1T,common,free,0
+NASA 7079,last fifth,1P-2L,common,free,0
+NASA 7079,last fifth,1U-1T,common,free,0
+NASA 7079,last fifth,1U-2T,common,free,0
+NASA 7079,last fifth,2O-1T,common,free,965.761983947
+NASA 7079,last fifth,2O-2T,common,free,0
+NASA 7079,last fifth,2P-2T,common,free,0
+NASA 7079,last fifth,2P-3L,common,free,0
+NASA 7079,last fifth,2U-1T,common,free,0
+NASA 7079,last fifth,5O-1T,common,free,0
+NASA 7079,last fifth,5O-2L,common,free,0
+NASA 7079,last fifth,5O-2T,common,free,0
+NASA 7079,last fifth,5P-1L,common,free,0
+NASA 7079,last fifth,5P-2T,common,free,0
+NASA 7079,last fifth,5P-3L,common,free,0
+NASA 7079,last fifth,5U-1T,common,free,0
+NASA 7079,last fifth,5U-2T,common,free,0
+NASA 7079,last fifth,6O-1T,common,free,-2424.84397242
+NASA 7079,last fifth,6O-2T,common,free,0
+NASA 7079,last fifth,6O-3L,common,free,0
+NASA 7079,last fifth,6P-1L,common,free,0
+NASA 7079,last fifth,6P-1T,common,free,0
+NASA 7079,last fifth,6P-2T,common,free,0
+NASA 7079,last fifth,6P-3L,common,free,0
+NASA 7079,last fifth,6U-1L,common,free,0
+NASA 7079,last fifth,6U-1T,common,free,-336.7740970357
+NASA 7079,last fifth,6U-3L,common,free,0
+NASA 7079,last fifth,CNL-1O,common,free,0
+NASA 7079,last fifth,CNL-1P,common,free,0
+NASA 7079,last fifth,CNL-1U,common,free,0
+NASA 7079,last fifth,CNL-2O,common,free,-781.3965223158
+NASA 7079,last fifth,CNL-2P,common,free,0
+NASA 7079,last fifth,CNL-2U,common,free,0
+NASA 7079,last fifth,CNL-5O,common,free,0
+NASA 7079,last fifth,CNL-6P,common,free,0
+NASA 7079,last fifth,CNL-6U,common,free,0
+NASA 7079,last fifth,1O-1T,common,residual,72.49479198085
+NASA 7079,last fifth,1O-2L,common,residual,66.3293048217
+NASA 7079,last fifth,1O-2T,common,residual,1195.57061873
+NASA 7079,last fifth,1P-1T,common,residual,-92.04734389181
+NASA 7079,last fifth,1P-2L,common,residual,-14.5388441721
+NASA 7079,last fifth,1U-1T,common,residual,330.832477403
+NASA 7079,last fifth,1U-2T,common,residual,-11.557964444
+NASA 7079,last fifth,2O-1T,common,residual,0
+NASA 7079,last fifth,2O-2T,common,residual,676.195787511
+NASA 7079,last fifth,2P-2T,common,residual,68.7866338244
+NASA 7079,last fifth,2P-3L,common,residual,279.6670949844
+NASA 7079,last fifth,2U-1T,common,residual,-132.6249303441
+NASA 7079,last fifth,5O-1T,common,residual,-212.2951122435
+NASA 7079,last fifth,5O-2L,common,residual,5.069857345799
+NASA 7079,last fifth,5O-2T,common,residual,72.6105672613
+NASA 7079,last fifth,5P-1L,common,residual,-39.041997312
+NASA 7079,last fifth,5P-2T,common,residual,-123.8479310799
+NASA 7079,last fifth,5P-3L,common,residual,262.6463618753
+NASA 7079,last fifth,5U-1T,common,residual,123.131908967
+NASA 7079,last fifth,5U-2T,common,residual,367.9741541058
+NASA 7079,last fifth,6O-1T,common,residual,-245.4879977585
+NASA 7079,last fifth,6O-2T,common,residual,867.9612082141
+NASA 7079,last fifth,6O-3L,common,residual,30.4540026817
+NASA 7079,last fifth,6P-1L,common,residual,75.721263882
+NASA 7079,last fifth,6P-1T,common,residual,770.1757269193
+NASA 7079,last fifth,6P-2T,common,residual,182.9586270973
+NASA 7079,last fifth,6P-3L,common,residual,-6.004287396421
+NASA 7079,last fifth,6U-1L,common,residual,68.2313802673
+NASA 7079,last fifth,6U-1T,common,residual,-467.6889451213
+NASA 7079,last fifth,6U-3L,common,residual,215.3281905903
+NASA 7079,last fifth,CNL-1O,common,residual,177.2333892043
+NASA 7079,last fifth,CNL-1P,common,residual,68.6966244478
+NASA 7079,last fifth,CNL-1U,common,residual,1004.515580942
+NASA 7079,last fifth,CNL-2O,common,residual,-339.4968565854
+NASA 7079,last fifth,CNL-2P,common,residual,473.1618283285
+NASA 7079,last fifth,CNL-2U,common,residual,249.7678842021
+NASA 7079,last fifth,CNL-5O,common,residual,-150.0641178203
+NASA 7079,last fifth,CNL-6P,common,residual,200.4660879558
+NASA 7079,last fifth,CNL-6U,common,residual,170.1966989277
+NASA 7079,last fifth,1O-1T,free,free residual,72.49479198085
+NASA 7079,last fifth,1O-2L,free,free residual,66.3293048217
+NASA 7079,last fifth,1O-2T,free,free residual,1195.57061873
+NASA 7079,last fifth,1P-1T,free,free residual,-92.04734389181
+NASA 7079,last fifth,1P-2L,free,free residual,-14.5388441721
+NASA 7079,last fifth,1U-1T,free,free residual,330.832477403
+NASA 7079,last fifth,1U-2T,free,free residual,-11.557964444
+NASA 7079,last fifth,2O-1T,free,free residual,-105.275489926
+NASA 7079,last fifth,2O-2T,free,free residual,676.195787511
+NASA 7079,last fifth,2P-2T,free,free residual,68.7866338244
+NASA 7079,last fifth,2P-3L,free,free residual,279.6670949844
+NASA 7079,last fifth,2U-1T,free,free residual,-132.6249303441
+NASA 7079,last fifth,5O-1T,free,free residual,-212.2951122435
+NASA 7079,last fifth,5O-2L,free,free residual,5.069857345799
+NASA 7079,last fifth,5O-2T,free,free residual,72.6105672613
+NASA 7079,last fifth,5P-1L,free,free residual,-39.041997312
+NASA 7079,last fifth,5P-2T,free,free residual,-123.8479310799
+NASA 7079,last fifth,5P-3L,free,free residual,262.6463618753
+NASA 7079,last fifth,5U-1T,free,free residual,123.131908967
+NASA 7079,last fifth,5U-2T,free,free residual,367.9741541058
+NASA 7079,last fifth,6O-1T,free,free residual,-531.6910992025
+NASA 7079,last fifth,6O-2T,free,free residual,867.9612082141
+NASA 7079,last fifth,6O-3L,free,free residual,30.4540026817
+NASA 7079,last fifth,6P-1L,free,free residual,75.721263882
+NASA 7079,last fifth,6P-1T,free,free residual,770.1757269193
+NASA 7079,last fifth,6P-2T,free,free residual,182.9586270973
+NASA 7079,last fifth,6P-3L,free,free residual,-6.004287396421
+NASA 7079,last fifth,6U-1L,free,free residual,68.2313802673
+NASA 7079,last fifth,6U-1T,free,free residual,-130.9148480857
+NASA 7079,last fifth,6U-3L,free,free residual,215.3281905903
+NASA 7079,last fifth,CNL-1O,free,free residual,177.2333892043
+NASA 7079,last fifth,CNL-1P,free,free residual,68.6966244478
+NASA 7079,last fifth,CNL-1U,free,free residual,1004.515580942
+NASA 7079,last fifth,CNL-2O,free,free residual,128.0790112569
+NASA 7079,last fifth,CNL-2P,free,free residual,473.1618283285
+NASA 7079,last fifth,CNL-2U,free,free residual,249.7678842021
+NASA 7079,last fifth,CNL-5O,free,free residual,-150.0641178203
+NASA 7079,last fifth,CNL-6P,free,free residual,200.4660879558
+NASA 7079,last fifth,CNL-6U,free,free residual,170.1966989277
+NASA 7079,last fifth,1O-1T,residual,blend,-419.08340274
+NASA 7079,last fifth,1O-2L,residual,blend,-13.874669951
+NASA 7079,last fifth,1O-2T,residual,blend,844.7618692843
+NASA 7079,last fifth,1P-1T,residual,blend,-117.0890263188
+NASA 7079,last fifth,1P-2L,residual,blend,-17.195957125
+NASA 7079,last fifth,1U-1T,residual,blend,-67.8949692394
+NASA 7079,last fifth,1U-2T,residual,blend,-45.31765340129
+NASA 7079,last fifth,2O-1T,residual,blend,0
+NASA 7079,last fifth,2O-2T,residual,blend,1928.992590447
+NASA 7079,last fifth,2P-2T,residual,blend,105.8798578353
+NASA 7079,last fifth,2P-3L,residual,blend,233.3928408926
+NASA 7079,last fifth,2U-1T,residual,blend,-748.1330447209
+NASA 7079,last fifth,5O-1T,residual,blend,-417.0420718895
+NASA 7079,last fifth,5O-2L,residual,blend,-5.4368939489
+NASA 7079,last fifth,5O-2T,residual,blend,-98.7815662636
+NASA 7079,last fifth,5P-1L,residual,blend,139.2108829347
+NASA 7079,last fifth,5P-2T,residual,blend,-157.4074190349
+NASA 7079,last fifth,5P-3L,residual,blend,168.9308267661
+NASA 7079,last fifth,5U-1T,residual,blend,-187.2689639023
+NASA 7079,last fifth,5U-2T,residual,blend,-417.211683244
+NASA 7079,last fifth,6O-1T,residual,blend,-34.2229969005
+NASA 7079,last fifth,6O-2T,residual,blend,846.1734832098
+NASA 7079,last fifth,6O-3L,residual,blend,3.653792548499
+NASA 7079,last fifth,6P-1L,residual,blend,132.8546570324
+NASA 7079,last fifth,6P-1T,residual,blend,-652.3827700795
+NASA 7079,last fifth,6P-2T,residual,blend,-96.1157647599
+NASA 7079,last fifth,6P-3L,residual,blend,-14.99984208465
+NASA 7079,last fifth,6U-1L,residual,blend,24.0206836261
+NASA 7079,last fifth,6U-1T,residual,blend,-449.5987193413
+NASA 7079,last fifth,6U-3L,residual,blend,122.0187902219
+NASA 7079,last fifth,CNL-1O,residual,blend,43.1603268741
+NASA 7079,last fifth,CNL-1P,residual,blend,-626.3074025629
+NASA 7079,last fifth,CNL-1U,residual,blend,1166.197707922
+NASA 7079,last fifth,CNL-2O,residual,blend,50.2714217558
+NASA 7079,last fifth,CNL-2P,residual,blend,283.6617392707
+NASA 7079,last fifth,CNL-2U,residual,blend,31.0514224107
+NASA 7079,last fifth,CNL-5O,residual,blend,266.6477905906
+NASA 7079,last fifth,CNL-6P,residual,blend,-157.3609972711
+NASA 7079,last fifth,CNL-6U,residual,blend,304.2369143538
+NASA 7079,last fifth,1O-1T,curvature,blend,168.9536688422
+NASA 7079,last fifth,1O-2L,curvature,blend,113.0773364074
+NASA 7079,last fifth,1O-2T,curvature,blend,1357.864687832
+NASA 7079,last fifth,1P-1T,curvature,blend,136.8436412871
+NASA 7079,last fifth,1P-2L,curvature,blend,6.659947564998
+NASA 7079,last fifth,1U-1T,curvature,blend,323.1274213495
+NASA 7079,last fifth,1U-2T,curvature,blend,9.543161796508
+NASA 7079,last fifth,2O-1T,curvature,blend,0
+NASA 7079,last fifth,2O-2T,curvature,blend,589.3189951995
+NASA 7079,last fifth,2P-2T,curvature,blend,106.8635861309
+NASA 7079,last fifth,2P-3L,curvature,blend,335.2348135367
+NASA 7079,last fifth,2U-1T,curvature,blend,150.1182955988
+NASA 7079,last fifth,5O-1T,curvature,blend,95.932091169
+NASA 7079,last fifth,5O-2L,curvature,blend,-5.193966395
+NASA 7079,last fifth,5O-2T,curvature,blend,108.8469869464
+NASA 7079,last fifth,5P-1L,curvature,blend,66.7217287783
+NASA 7079,last fifth,5P-2T,curvature,blend,-148.8678047626
+NASA 7079,last fifth,5P-3L,curvature,blend,305.6108684814
+NASA 7079,last fifth,5U-1T,curvature,blend,138.5676385279
+NASA 7079,last fifth,5U-2T,curvature,blend,-481.2959925768
+NASA 7079,last fifth,6O-1T,curvature,blend,0
+NASA 7079,last fifth,6O-2T,curvature,blend,937.8939073858
+NASA 7079,last fifth,6O-3L,curvature,blend,30.8288689208
+NASA 7079,last fifth,6P-1L,curvature,blend,90.555386689
+NASA 7079,last fifth,6P-1T,curvature,blend,-410.0211722753
+NASA 7079,last fifth,6P-2T,curvature,blend,243.5830794786
+NASA 7079,last fifth,6P-3L,curvature,blend,-29.06276644856
+NASA 7079,last fifth,6U-1L,curvature,blend,70.4939143618
+NASA 7079,last fifth,6U-1T,curvature,blend,39.71755133234
+NASA 7079,last fifth,6U-3L,curvature,blend,239.8687955157
+NASA 7079,last fifth,CNL-1O,curvature,blend,-33.513581849
+NASA 7079,last fifth,CNL-1P,curvature,blend,100.545328328
+NASA 7079,last fifth,CNL-1U,curvature,blend,484.8135404515
+NASA 7079,last fifth,CNL-2O,curvature,blend,-49.4404841724
+NASA 7079,last fifth,CNL-2P,curvature,blend,518.3584699652
+NASA 7079,last fifth,CNL-2U,curvature,blend,253.0268866164
+NASA 7079,last fifth,CNL-5O,curvature,blend,-132.6195137848
+NASA 7079,last fifth,CNL-6P,curvature,blend,-126.5981912943
+NASA 7079,last fifth,CNL-6U,curvature,blend,266.7023951752
+NASA 7079,last fifth,1O-1T,common,half,36.03821019535
+NASA 7079,last fifth,1O-2L,common,half,58.2397938686
+NASA 7079,last fifth,1O-2T,common,half,565.9327121426
+NASA 7079,last fifth,1P-1T,common,half,-46.2587745143
+NASA 7079,last fifth,1P-2L,common,half,-7.3249637304
+NASA 7079,last fifth,1U-1T,common,half,160.4363514867
+NASA 7079,last fifth,1U-2T,common,half,-5.808840912199
+NASA 7079,last fifth,2O-1T,common,half,0
+NASA 7079,last fifth,2O-2T,common,half,358.7172747985
+NASA 7079,last fifth,2P-2T,common,half,34.5141393849
+NASA 7079,last fifth,2P-3L,common,half,130.3421942116
+NASA 7079,last fifth,2U-1T,common,half,-66.5217193749
+NASA 7079,last fifth,5O-1T,common,half,-107.221860302
+NASA 7079,last fifth,5O-2L,common,half,12.2837733581
+NASA 7079,last fifth,5O-2T,common,half,36.6236035188
+NASA 7079,last fifth,5P-1L,common,half,-19.6604763531
+NASA 7079,last fifth,5P-2T,common,half,-59.2458172491
+NASA 7079,last fifth,5P-3L,common,half,121.7054226362
+NASA 7079,last fifth,5U-1T,common,half,61.25356318795
+NASA 7079,last fifth,5U-2T,common,half,170.4999907449
+NASA 7079,last fifth,6O-1T,common,half,-125.1436119725
+NASA 7079,last fifth,6O-2T,common,half,410.1845402252
+NASA 7079,last fifth,6O-3L,common,half,14.8150224867
+NASA 7079,last fifth,6P-1L,common,half,36.7403118594
+NASA 7079,last fifth,6P-1T,common,half,432.4700978328
+NASA 7079,last fifth,6P-2T,common,half,89.8663297676
+NASA 7079,last fifth,6P-3L,common,half,8.058983818879
+NASA 7079,last fifth,6U-1L,common,half,33.2721222647
+NASA 7079,last fifth,6U-1T,common,half,-404.2308719627
+NASA 7079,last fifth,6U-3L,common,half,101.6265387593
+NASA 7079,last fifth,CNL-1O,common,half,89.7680124222
+NASA 7079,last fifth,CNL-1P,common,half,34.1691038702
+NASA 7079,last fifth,CNL-1U,common,half,513.6635237765
+NASA 7079,last fifth,CNL-2O,common,half,-172.9641613765
+NASA 7079,last fifth,CNL-2P,common,half,226.3221344225
+NASA 7079,last fifth,CNL-2U,common,half,121.423005194
+NASA 7079,last fifth,CNL-5O,common,half,-73.763011215
+NASA 7079,last fifth,CNL-6P,common,half,92.0596379574
+NASA 7079,last fifth,CNL-6U,common,half,77.0053139815
+Welded A572,last fifth,FCAW1,common,free,5844.501270536
+Welded A572,last fifth,FCAW2,common,free,3488.473328063
+Welded A572,last fifth,FCAW3,common,free,557.267099592
+Welded A572,last fifth,GMAW1,common,free,987.189377451
+Welded A572,last fifth,GMAW2,common,free,-1263.663641489
+Welded A572,last fifth,GMAW3,common,free,-413.925410696
+Welded A572,last fifth,FCAW1,common,residual,-145.9127538275
+Welded A572,last fifth,FCAW2,common,residual,0
+Welded A572,last fifth,FCAW3,common,residual,0
+Welded A572,last fifth,GMAW1,common,residual,-645.376259781
+Welded A572,last fifth,GMAW2,common,residual,-1254.629532778
+Welded A572,last fifth,GMAW3,common,residual,174
+Welded A572,last fifth,FCAW1,free,free residual,-1517.010313209
+Welded A572,last fifth,FCAW2,free,free residual,-1280.258045718
+Welded A572,last fifth,FCAW3,free,free residual,-1994.642300871
+Welded A572,last fifth,GMAW1,free,free residual,-7294.776367795
+Welded A572,last fifth,GMAW2,free,free residual,-1982.209814623
+Welded A572,last fifth,GMAW3,free,free residual,-329.98998491
+Welded A572,last fifth,FCAW1,residual,blend,182.6729280118
+Welded A572,last fifth,FCAW2,residual,blend,-247.899319219
+Welded A572,last fifth,FCAW3,residual,blend,10749.32381609
+Welded A572,last fifth,GMAW1,residual,blend,-1620.124235215
+Welded A572,last fifth,GMAW2,residual,blend,840.2516833728
+Welded A572,last fifth,GMAW3,residual,blend,-4881.0316542
+Welded A572,last fifth,FCAW1,curvature,blend,74.44860709799
+Welded A572,last fifth,FCAW2,curvature,blend,94.18851683599
+Welded A572,last fifth,FCAW3,curvature,blend,-250.337714558
+Welded A572,last fifth,GMAW1,curvature,blend,-2325.089692306
+Welded A572,last fifth,GMAW2,curvature,blend,1628.224863679
+Welded A572,last fifth,GMAW3,curvature,blend,-4707.0316542
+Welded A572,last fifth,FCAW1,common,half,-72.2929078585
+Welded A572,last fifth,FCAW2,common,half,0
+Welded A572,last fifth,FCAW3,common,half,0
+Welded A572,last fifth,GMAW1,common,half,-484.3210418295
+Welded A572,last fifth,GMAW2,common,half,-1254.629532778
+Welded A572,last fifth,GMAW3,common,half,174

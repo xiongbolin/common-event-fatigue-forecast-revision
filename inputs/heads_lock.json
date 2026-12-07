@@ -1,0 +1,14 @@
+{
+  "choice": "full",
+  "archives": [
+    "Delft CA",
+    "Delft OL",
+    "FM94",
+    "Oklahoma MT",
+    "S460",
+    "Virkler"
+  ],
+  "plan": "aa89c538a5a1859781e497e5c650fc0e08c15ccf6b5c63e57a2a7cd32959973c",
+  "implementation": "01fab190f3df18310d3f998062d39fa0f596db997ca502491c73a21d919d2944",
+  "scores": "ff6ab06235becc4cb9475b7ca53dd3cbdabc64793f6f2eee4267d5d78a35654b"
+}

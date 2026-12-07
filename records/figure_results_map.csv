@@ -1,0 +1,19 @@
+figure,script,function,inputs
+1,artwork/native_mechanics.py,first,frozen_equal.csv.gz | release_interval_checks.csv.gz | matched_V_prefix.csv.gz
+2,artwork/native_mechanics.py,inverse,figure02_profiles.csv
+3,artwork/native_mechanics.py,sharp,"Analytic absolute-loss construction, Proposition 2"
+4,artwork/native_mechanics.py,interior,R7_04_profiles.csv
+5,artwork/native_mechanics.py,interface,reconstructed_proposals.csv.gz | release_interval_checks.csv.gz
+6,artwork/native_mechanics.py,samples,raw_four_faces.csv | steel_target_crosswalk.csv | frozen_equal.csv.gz | 7079_acquisitions.txt
+7,artwork/native_release.py,decision_plane,release_interval_checks.csv.gz
+8,artwork/native_release.py,stocks,unit_mae.csv.gz | same_date_stocks.csv | same_date_summary.csv
+9,artwork/native_release.py,attribution,figure09_stock_cells.csv | by_revisit.csv
+10,artwork/native_release.py,timing,interaction_grid.csv | same_date_summary.csv
+11,artwork/native_release.py,paths,release_interval_checks.csv.gz | release_suffix_pairs.csv.gz
+12,artwork/native_policy.py,heads,factorial.csv | unit_mae.csv.gz
+13,artwork/native_policy.py,inverse_counts,inverse_candidates.csv.gz | inverse_prefix_comparison.csv.gz | inverse_flow.csv
+14,artwork/native_policy.py,budget,factorial.csv | release_channels.csv
+15,artwork/native_policy.py,regimes,two_estimands.csv | release_channels.csv
+S1,artwork/native_supplement.py,delft,05_delft.csv | R7_05_heads.csv | delft_electrode.jpeg | frozen_equal.csv.gz
+S2,artwork/native_supplement.py,panel_stocks,frozen_equal.csv.gz
+S3,artwork/native_supplement.py,controls,R7_12_members.csv | R7_12_limits.csv
